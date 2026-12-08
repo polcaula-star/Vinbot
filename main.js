@@ -56,11 +56,11 @@ const copy = {
     menuClose: 'Cerrar menú',
     language: 'Cambiar idioma',
     heroEyebrow: 'TU ASISTENTE PARA VINTED',
-    heroTitle: 'Automatiza tu Vinted. Incluso con el ordenador apagado.',
+    heroTitle: 'Tu armario vende. Tú recuperas tu tiempo.',
     heroDescription: 'Vinbot trabaja por ti las 24 horas: renueva tus anuncios, negocia con compradores y automatiza tus ventas mientras tú te dedicas a lo que realmente importa.',
-    heroPrimary: 'Empieza con Vinbot',
+    heroPrimary: 'Prueba gratis 7 días',
     heroSecondary: 'Descubre cómo funciona',
-    mobileCta: 'Empieza con Vinbot',
+    mobileCta: 'Prueba gratis 7 días',
     heroNote: 'Tú decides qué automatizar y mantienes el control.',
     statusActive: 'Vinbot listo para ayudarte',
     plannerEyebrow: "ENCUENTRA TU PLAN",
@@ -111,7 +111,7 @@ const copy = {
     included: 'Incluida',
     notIncluded: 'No incluida',
     vatIncluded: 'IVA incluido',
-    comparisonAccountLabel: 'Enterprise incluye dos cuentas por 35,00 €/mes durante la oferta Black Friday (antes 69,99 €/mes), IVA incluido. Puedes añadir una tercera cuenta por 29,99 €/mes. La integración del cargo adicional se realizará más adelante.',
+    comparisonAccountLabel: "Enterprise incluye dos cuentas por 69,99 €/mes, IVA incluido. Puedes añadir una tercera cuenta por 29,99 €/mes. La integración del cargo adicional se realizará más adelante.",
     comparisonGroups: [
       { title: 'Cuenta y gestión', rows: [
         { label: 'Cuentas de Vinted incluidas', values: ['1', '1', '2'] },
@@ -262,11 +262,11 @@ const copy = {
     menuClose: 'Tanca el menú',
     language: 'Canvia l’idioma',
     heroEyebrow: 'EL TEU ASSISTENT PER A VINTED',
-    heroTitle: 'Automatitza el teu Vinted. Fins i tot amb l’ordinador apagat.',
+    heroTitle: 'El teu armari ven. Tu recuperes el teu temps.',
     heroDescription: 'Vinbot treballa per tu les 24 hores: renova els teus anuncis, negocia amb compradors i automatitza les vendes mentre tu et dediques al que realment importa.',
-    heroPrimary: 'Comença amb Vinbot',
+    heroPrimary: 'Prova-ho gratis 7 dies',
     heroSecondary: 'Descobreix com funciona',
-    mobileCta: 'Comença amb Vinbot',
+    mobileCta: 'Prova-ho gratis 7 dies',
     heroNote: 'Tu decideixes què automatitzar i en mantens el control.',
     statusActive: 'Vinbot està preparat per ajudar-te',
     plannerEyebrow: "TROBA EL TEU PLA",
@@ -317,7 +317,7 @@ const copy = {
     included: 'Inclosa',
     notIncluded: 'No inclosa',
     vatIncluded: 'IVA inclòs',
-    comparisonAccountLabel: 'Enterprise inclou dos comptes per 35,00 €/mes durant l'oferta Black Friday (abans 69,99 €/mes), IVA inclòs. Pots afegir-hi un tercer compte per 29,99 €/mes. La integració del càrrec addicional es farà més endavant.',
+    comparisonAccountLabel: "Enterprise inclou dos comptes per 69,99 €/mes, IVA inclòs. Pots afegir-hi un tercer compte per 29,99 €/mes. La integració del càrrec addicional es farà més endavant.",
     comparisonGroups: [
       { title: 'Compte i gestió', rows: [
         { label: 'Comptes de Vinted inclosos', values: ['1', '1', '2'] },
@@ -468,11 +468,11 @@ const copy = {
     menuClose: 'Close menu',
     language: 'Change language',
     heroEyebrow: 'YOUR ASSISTANT FOR VINTED',
-    heroTitle: 'Automate your Vinted shop. Even when your computer is off.',
+    heroTitle: 'Your wardrobe sells. You get your time back.',
     heroDescription: 'Vinbot works for you around the clock: renewing listings, negotiating with buyers and automating sales while you focus on what matters most.',
-    heroPrimary: 'Get started with Vinbot',
+    heroPrimary: 'Try free for 7 days',
     heroSecondary: 'Discover how it works',
-    mobileCta: 'Get started with Vinbot',
+    mobileCta: 'Try free for 7 days',
     heroNote: 'You choose what to automate and stay in control.',
     statusActive: 'Vinbot is ready to help',
     plannerEyebrow: "FIND YOUR PLAN",
@@ -523,7 +523,7 @@ const copy = {
     included: 'Included',
     notIncluded: 'Not included',
     vatIncluded: 'VAT included',
-    comparisonAccountLabel: 'Enterprise includes two accounts for €35.00/month during Black Friday (previously €69.99/month), VAT included. Add a third account for €29.99/month. Integration of the additional charge will be handled later.',
+    comparisonAccountLabel: "Enterprise includes two accounts for €69.99/month, VAT included. Add a third account for €29.99/month. Integration of the additional charge will be handled later.",
     comparisonGroups: [
       { title: 'Account and management', rows: [
         { label: 'Included Vinted accounts', values: ['1', '1', '2'] },
@@ -674,11 +674,11 @@ const copy = {
     menuClose: 'Fermer le menu',
     language: 'Changer de langue',
     heroEyebrow: 'VOTRE ASSISTANT POUR VINTED',
-    heroTitle: 'Automatisez votre activité Vinted. Même ordinateur éteint.',
+    heroTitle: 'Votre dressing vend. Vous retrouvez votre temps.',
     heroDescription: 'Vinbot travaille pour vous 24 h/24 : renouvellement des annonces, négociation avec les acheteurs et automatisation des ventes, pendant que vous vous consacrez à l’essentiel.',
-    heroPrimary: 'Commencer avec Vinbot',
+    heroPrimary: 'Essayez gratuitement 7 jours',
     heroSecondary: 'Découvrez comment ça marche',
-    mobileCta: 'Commencer avec Vinbot',
+    mobileCta: 'Essayez gratuitement 7 jours',
     heroNote: 'Vous choisissez quoi automatiser et gardez le contrôle.',
     statusActive: 'Vinbot est prêt à vous aider',
     plannerEyebrow: "TROUVEZ VOTRE OFFRE",
@@ -729,7 +729,7 @@ const copy = {
     included: 'Incluse',
     notIncluded: 'Non incluse',
     vatIncluded: 'TVA incluse',
-    comparisonAccountLabel: 'Enterprise inclut deux comptes pour 35,00 €/mois pendant l'offre Black Friday (au lieu de 69,99 €/mois), TVA incluse. Vous pouvez ajouter un troisième compte pour 29,99 €/mois. L’intégration de la facturation supplémentaire sera réalisée ultérieurement.',
+    comparisonAccountLabel: "Enterprise inclut deux comptes pour 69,99 €/mois, TVA incluse. Vous pouvez ajouter un troisième compte pour 29,99 €/mois. L’intégration de la facturation supplémentaire sera réalisée ultérieurement.",
     comparisonGroups: [
       { title: 'Compte et gestion', rows: [
         { label: 'Comptes Vinted inclus', values: ['1', '1', '2'] },
@@ -1007,7 +1007,7 @@ function screenshotButton(src, alt, copy) {
 
 function blackFridayPrice(regularPrice) {
   const cents = Math.round(Number(regularPrice.replace(',', '.')) * 100);
-  return (Math.round(cents / 2) / 100).toFixed(2).replace('.', ',');
+  return (cents / 100).toFixed(2).replace('.', ',');
 }
 
 function renderPricing(pageCopy, recommendedPlanId = selectedRecommendedPlan) {
@@ -1023,7 +1023,7 @@ function renderPricing(pageCopy, recommendedPlanId = selectedRecommendedPlan) {
     const blackFridayBadge = document.createElement('p');
     blackFridayBadge.className = 'pricing-badge pricing-badge--black-friday';
     blackFridayBadge.textContent = pageCopy.blackFridayBadge;
-    badges.append(blackFridayBadge);
+
     if (plan.id === 'pro') {
       const badge = document.createElement('p');
       badge.className = 'pricing-badge pricing-badge--popular';
@@ -1083,7 +1083,7 @@ function renderPricing(pageCopy, recommendedPlanId = selectedRecommendedPlan) {
     choose.dataset.planId = plan.id;
     choose.setAttribute('aria-label', `${pageCopy.choosePlan}: ${plan.name}`);
     choose.append(document.createTextNode(`${pageCopy.choosePlan} ${plan.name}`), makeIcon('arrow-right'));
-    card.append(badges, title, description, originalPrice, price, taxNote, priceNote, features, choose);
+    card.append(badges, title, description, price, taxNote, priceNote, features, choose);
     return card;
   }));
 }
@@ -1512,9 +1512,22 @@ function setUpMenu(pageCopy) {
   }));
 }
 
+const redesignTranslations = {
+  ca: ['MENYS GESTIÓ. MÉS POSSIBILITATS.','Tot el teu negoci de segona mà, en un sol lloc.','Des del primer anunci fins a la negociació: reuneix les tasques que mouen el teu armari.','VISIBILITAT','Els teus anuncis, sempre en moviment','Programa la republicació d’articles i dedica menys temps a renovar-los un per un.','Renovació programada','Una ajuda intel·ligent per als teus anuncis','Crea títols i descripcions amb IA per preparar les publicacions més ràpid.','Negociació automàtica','Configura les teves regles per gestionar ofertes i contraofertes.','Missatges que acompanyen','Automatitza missatges i mantén les converses organitzades.','Inventari i lots','Organitza articles, edita en bloc i revisa la rendibilitat de les compres.','Dades i multicompte','Consulta estadístiques i gestiona diversos comptes des d’un mateix espai, segons el teu pla.','El teu assistent de vendes','Sempre al teu ritme'],
+  en: ['LESS ADMIN. MORE POSSIBILITIES.','Your entire resale business, in one place.','From the first listing to negotiation: bring the work that moves your wardrobe together.','VISIBILITY','Keep your listings moving','Schedule listing renewals and spend less time updating items one by one.','Scheduled renewal','A smart helping hand for your listings','Create titles and descriptions with AI to prepare listings faster.','Automatic negotiation','Set your rules for handling offers and counteroffers.','Messages that keep up','Automate messages and keep conversations organised.','Inventory and batches','Organise items, edit in bulk and review your purchase profitability.','Insights and multiple accounts','See your statistics and manage multiple accounts from one place, depending on your plan.','Your sales assistant','Always at your pace'],
+  fr: ['MOINS DE GESTION. PLUS DE POSSIBILITÉS.','Toute votre activité de seconde main, au même endroit.','De la première annonce à la négociation : rassemblez les tâches qui font avancer votre dressing.','VISIBILITÉ','Vos annonces toujours en mouvement','Programmez la republication des articles et passez moins de temps à les renouveler un par un.','Renouvellement programmé','Une aide intelligente pour vos annonces','Créez des titres et descriptions avec l’IA pour préparer vos annonces plus rapidement.','Négociation automatique','Définissez vos règles pour gérer les offres et contre-offres.','Des messages qui accompagnent','Automatisez vos messages et organisez vos conversations.','Inventaire et lots','Organisez vos articles, modifiez-les en lot et suivez la rentabilité de vos achats.','Statistiques et multicomptes','Consultez les statistiques et gérez plusieurs comptes au même endroit, selon votre formule.','Votre assistant de vente','Toujours à votre rythme']
+};
+function translateRedesign() {
+  const keys = ['overline','heading','intro','l1','t1','d1','flow','t2','d2','t3','d3','t4','d4','t5','d5','t6','d6','tagTitle','tagText'];
+  const values = redesignTranslations[activeLocale];
+  if (!values) return;
+  keys.forEach((key, index) => document.querySelectorAll(`[data-redesign="${key}"]`).forEach(node => { node.textContent = values[index]; }));
+}
+
 async function loadLanding() {
   const pageCopy = copy[activeLocale];
   applyCopy(pageCopy);
+  translateRedesign();
   renderLanguageSwitchers(pageCopy);
   setUpMenu(pageCopy);
   setUpPlanner(pageCopy);
