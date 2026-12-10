@@ -2787,9 +2787,9 @@ function renderProductFeatures() {
       card.append(description);
       grid.append(card);
     }
-    const images = ['04-negociador.png','01-borradores-ia.png','06-inventario-demo.png','02-renovaciones.png']; 
+    const images = ['04-negociador.png','01-borradores-ia.png','06-inventario-demo.png','02-renovaciones.png','03-respuestas-likes.png']; 
     const groupTitle = group.title.toLowerCase();
-    const imageName = /negoci|vente|sales|vendes|automat/.test(groupTitle) ? images[0] : /anunci|catalog|annonce|listing|catàleg/.test(groupTitle) ? images[1] : /invent|gesti|management|gestion|business/.test(groupTitle) ? images[2] : null;
+    const imageName = /negoci|vente|sales|vendes|automat/.test(groupTitle) ? images[0] : /anunci|catalog|annonce|listing|catàleg/.test(groupTitle) ? images[1] : /invent|gesti|management|gestion|business/.test(groupTitle) ? images[2] : /chat|messag|missatg|convers/.test(groupTitle) ? images[4] : /renov|renew/.test(groupTitle) ? images[3] : null;
     const head = document.createElement('div'); head.className='product-group-heading';
     const number = document.createElement('span'); number.className='product-index'; number.textContent=String(index+1).padStart(2,'0');
     head.append(number,title); section.append(head);
@@ -3294,14 +3294,14 @@ function renderGuides(items, pageCopy) {
       }
       if (videoUrl) {
         const frame = document.createElement('iframe');
-        frame.src = videoUrl;
+        // Source is set only by addVideoConsent after an explicit click.
         frame.title = `${pageCopy.guideVideo}: ${item.title}`;
         frame.loading = 'lazy';
         frame.allow = 'accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
         frame.allowFullscreen = true;
         frame.referrerPolicy = 'strict-origin-when-cross-origin';
         screenshot.classList.add('guide-video-frame');
-        screenshot.append(frame);
+        addVideoConsent(screenshot,frame,videoUrl);
       }
     } else {
       screenshot.append(screenshotButton(item.image, item.title, pageCopy));
@@ -3348,6 +3348,16 @@ function renderGuides(items, pageCopy) {
   }));
 }
 
+function addVideoConsent(container,frame,url) {
+  const d=({es:['Cargar vídeo externo','Al cargarlo, YouTube o Vimeo recibirá datos de conexión y podrá usar cookies.','Retirar permiso y ocultar vídeo'],ca:['Carrega el vídeo extern','En carregar-lo, YouTube o Vimeo rebrà dades de connexió i podrà utilitzar galetes.','Retira el permís i amaga el vídeo'],en:['Load external video','Loading this sends connection data to YouTube or Vimeo, which may use cookies.','Withdraw permission and hide video'],fr:['Charger la vidéo externe','Le chargement transmet des données de connexion à YouTube ou Vimeo, qui peuvent utiliser des cookies.','Retirer l’autorisation et masquer la vidéo']})[activeLocale];
+  const button=document.createElement('button');button.type='button';button.className='video-consent';button.textContent=d[0];
+  const note=document.createElement('p');note.className='video-privacy-notice';note.textContent=d[1];
+  let loaded=false;
+  const unload=()=>{frame.removeAttribute('src');frame.remove();loaded=false;button.textContent=d[0];note.hidden=false;};
+  button.addEventListener('click',()=>{if(loaded){unload();return;}frame.src=url.replace('www.youtube.com/embed/','www.youtube-nocookie.com/embed/');container.insertBefore(frame,button);loaded=true;button.textContent=d[2];note.hidden=true;});
+  document.addEventListener('vinbot:withdraw-media',unload);
+  container.append(note,button);
+}
 function createGuideVideo(item, pageCopy) {
   const section = document.createElement('section');
   section.className = 'guide-video-slot';
@@ -3374,12 +3384,12 @@ function createGuideVideo(item, pageCopy) {
       return section;
     }
     const frame = document.createElement('iframe');
-    frame.src = videoUrl;
+    // Source is set only by addVideoConsent after an explicit click.
     frame.title = `${pageCopy.guideVideo}: ${item.title}`;
     frame.loading = 'lazy';
     frame.allowFullscreen = true;
     frame.referrerPolicy = 'strict-origin-when-cross-origin';
-    section.append(frame);
+    addVideoConsent(section,frame,videoUrl);
   } else {
     const placeholder = document.createElement('p');
     placeholder.textContent = pageCopy.videoUpcoming;
