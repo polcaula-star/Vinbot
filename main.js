@@ -2789,7 +2789,8 @@ async function setUpPresentation() {
     const response = await fetch('/content/presentation.json', {cache:'no-cache'});
     if (!response.ok) return;
     const config = await response.json();
-    const entry = config.videos?.[activeLocale] || config.videos?.es;
+    const videoLocale = config.videos?.[activeLocale]?.src ? activeLocale : 'es';
+    const entry = config.videos?.[videoLocale];
     if (!entry || !entry.src) return;
     const url = new URL(entry.src, location.origin);
     if (url.protocol !== 'https:' && url.origin !== location.origin) return;
@@ -2800,7 +2801,8 @@ async function setUpPresentation() {
     if (entry.captions) {
       const track = document.createElement('track');
       track.kind = 'captions'; track.src = entry.captions;
-      track.srclang = config.videos?.[activeLocale] ? activeLocale : 'es';
+      track.srclang = videoLocale;
+      track.label = localeNames[videoLocale];
       video.append(track);
     }
     const d = productContent[activeLocale];
@@ -3020,7 +3022,7 @@ function renderPricing(pageCopy, recommendedPlanId = selectedRecommendedPlan) {
     choose.href = dashboardUrl;
     choose.dataset.planId = plan.id;
     choose.setAttribute('aria-label', `${pageCopy.choosePlan}: ${plan.name}`);
-    choose.append(document.createTextNode(`${pageCopy.choosePlan} ${plan.name}`), makeIcon('arrow-right'));
+    choose.append(document.createTextNode(pageCopy.choosePlan), makeIcon('arrow-right'));
     card.append(badges, title, description, price, taxNote, priceNote, features, choose);
     return card;
   }));
@@ -3373,7 +3375,7 @@ function setUpPlanner(pageCopy) {
     link.href = dashboardUrl;
     link.dataset.planId = plan.id;
     link.setAttribute('aria-label', `${pageCopy.choosePlan} ${plan.name}`);
-    link.append(document.createTextNode(`${pageCopy.choosePlan} ${plan.name} `), makeIcon('arrow-right'));
+    link.append(document.createTextNode(pageCopy.choosePlan + ' '), makeIcon('arrow-right'));
     result.append(icon, label, title, price, description, features, link);
 
     renderPricing(pageCopy, planId);
