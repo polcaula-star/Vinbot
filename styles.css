@@ -1909,45 +1909,18 @@ h1::first-line { color: #0d2b51; }
 /* Keep the hero headline balanced across desktop and mobile. */
 .hero-copy h1 { font-size: clamp(2.25rem, 4.2vw, 3.5rem); line-height: 1.1; letter-spacing: -0.045em; text-wrap: balance; }
 
-/* Black Friday 2026: present the original price and the promotional rate. */
-.black-friday-hero,
-.hero-new-features {
-  margin: 12px 0 0;
-  padding: 12px 15px;
-  border-radius: 13px;
-  background: #e7f2ff;
-  color: #164b80;
-  font-size: 13px;
-  line-height: 1.55;
-  font-weight: 700;
-}
-.black-friday-hero {
-  background: #173f79;
-  color: #fff;
-}
-.hero-new-features { font-weight: 600; }
-.black-friday-offer {
-  margin: 20px auto 22px;
-  max-width: 810px;
-  padding: 13px 19px;
-  border: 1px solid #b5d6ff;
-  border-radius: 15px;
-  background: #e7f2ff;
-  color: #134675;
-  font-size: 14px;
-  line-height: 1.5;
-  text-align: center;
-  font-weight: 750;
-}
-.pricing-badge--black-friday {
-  background: #173f79;
-  color: #fff;
-}
-.pricing-original-price {
-  display: block;
-  margin: 0 0 2px;
-  color: #8192a5;
-  font-size: 15px;
-  font-weight: 600;
-  text-decoration: line-through;
-}
+
+/* Product catalogue and optional presentation */
+.presentation-section[hidden] { display:none !important; }
+.presentation-section,.product-section { padding: clamp(45px,7vw,88px) 0; scroll-margin-top: 85px; }
+.presentation-layout { text-align:center; }
+.presentation-layout video { display:block; width:min(100%,1000px); aspect-ratio:16/9; margin:28px auto; border-radius:20px; background:#10131c; box-shadow:0 16px 48px #102e5726; }
+.presentation-note { margin:12px 0; color:#526478; }
+.product-group { margin:35px 0; }
+.product-group h3 { font-size:clamp(20px,3vw,26px); margin:0 0 16px; }
+.product-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr)); gap:16px; }
+.product-feature { background:#fff; border:1px solid #dce8f4; border-radius:18px; padding:22px; box-shadow:0 5px 20px #173f7908; }
+.product-feature svg { width:24px; height:24px; color:#3266ad; margin-bottom:12px; }
+.product-feature h4 { margin:0 0 9px; font-size:17px; line-height:1.35; }
+.product-feature p { color:#526478; margin:8px 0 0; font-size:14px; line-height:1.55; }
+.product-plan { display:inline-block; padding:3px 8px; border-radius:7px; color:#305b98; background:#eef4ff; font-weight:600; }
