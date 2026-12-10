@@ -63,13 +63,18 @@ function createVideoSlot(article, title, copy, { hero = false } = {}) {
     }
     if (videoUrl) {
       const frame = document.createElement('iframe');
-      frame.src = videoUrl;
+      // Do not contact a third party before the user explicitly chooses to load this video.
+      const consent = make('button', 'video-consent', ({es:'Cargar vídeo externo (YouTube/Vimeo)',ca:'Carrega el vídeo extern (YouTube/Vimeo)',en:'Load external video (YouTube/Vimeo)',fr:'Charger la vidéo externe (YouTube/Vimeo)'})[locale] || 'Load external video');
+      consent.type = 'button';
+      const notice = make('p', 'video-privacy-notice', ({es:'Al cargarlo, el proveedor externo recibirá datos de conexión y podrá utilizar cookies.',ca:'En carregar-lo, el proveïdor extern rebrà dades de connexió i podrà utilitzar galetes.',en:'Loading this sends connection data to the external provider, which may use cookies.',fr:'Le chargement transmet des données de connexion au fournisseur, qui peut utiliser des cookies.'})[locale]);
+      slot.append(notice, consent);
+      consent.addEventListener('click', () => { frame.src = videoUrl.replace('www.youtube.com/embed/', 'www.youtube-nocookie.com/embed/'); slot.insertBefore(frame, consent); consent.remove(); notice.remove(); }, {once:true});
       frame.title = `${text(copy, 'video_accessible_title')}: ${title}`;
       frame.loading = hero ? 'eager' : 'lazy';
       frame.allow = 'encrypted-media; picture-in-picture; fullscreen';
       frame.allowFullscreen = true;
       frame.referrerPolicy = 'strict-origin-when-cross-origin';
-      slot.append(frame);
+      // Frame is inserted only after the video-specific consent click.
       const youtubeVideo = videoUrl.match(/^https:\/\/www\.youtube\.com\/embed\/([A-Za-z0-9_-]+)$/);
       if (youtubeVideo) {
         const youtubeLink = make('a', 'article-video-youtube-link', text(copy, 'video_youtube_link'));

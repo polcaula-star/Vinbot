@@ -2787,7 +2787,17 @@ function renderProductFeatures() {
       card.append(description);
       grid.append(card);
     }
-    section.append(title, grid);
+    const images = ['04-negociador.png','01-borradores-ia.png','06-inventario-demo.png','02-renovaciones.png']; 
+    const groupTitle = group.title.toLowerCase();
+    const imageName = /negoci|vente|sales|vendes|automat/.test(groupTitle) ? images[0] : /anunci|catalog|annonce|listing|catàleg/.test(groupTitle) ? images[1] : /invent|gesti|management|gestion|business/.test(groupTitle) ? images[2] : null;
+    const head = document.createElement('div'); head.className='product-group-heading';
+    const number = document.createElement('span'); number.className='product-index'; number.textContent=String(index+1).padStart(2,'0');
+    head.append(number,title); section.append(head);
+    if(imageName && !root.querySelector('[data-group-preview="'+imageName+'"]')) {
+      const figure=document.createElement('button'); figure.type='button'; figure.className='product-preview'; figure.dataset.screenshot=''; figure.dataset.groupPreview=imageName;
+      const image=document.createElement('img'); image.src='/assets/vinbot/screenshots/'+imageName; image.alt=group.title; image.loading='lazy'; image.decoding='async'; figure.append(image); section.append(figure);
+    }
+    section.append(grid);
     return section;
   }));
 }
@@ -2882,12 +2892,12 @@ async function setUpPresentation() {
     const entry = config.videos?.[videoLocale];
     if (!entry?.src) return;
     const url = new URL(entry.src, location.origin);
-    if (url.protocol !== 'https:' && url.origin !== location.origin) return;
+    if (url.origin !== location.origin) return; // Public preview only loads first-party video; external hosting needs a separate reviewed integration.
     const head = await fetch(url.href, {method:'HEAD'});
     if (!head.ok || !/^video\//i.test(head.headers.get('content-type') || '')) return;
     video.src = url.href;
-    video.poster = entry.poster || image.src;
-    if (entry.captions) {
+    video.poster = entry.poster && new URL(entry.poster, location.origin).origin === location.origin ? entry.poster : image.src;
+    if (entry.captions && new URL(entry.captions, location.origin).origin === location.origin) {
       const track = document.createElement('track');
       track.kind = 'captions'; track.src = entry.captions;
       track.srclang = videoLocale; track.label = localeNames[videoLocale];

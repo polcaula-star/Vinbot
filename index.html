@@ -19,21 +19,23 @@
         document.documentElement.lang = supported.includes(requested) ? requested : 'es';
       })();
     </script>
-    <link rel="icon" href="/assets/vinbot/brand/vinbot-monograma-vb.png" type="image/png" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="icon" href="/assets/vinbot/brand/vinbot-star.svg" type="image/svg+xml" />
+
+
+
     <link rel="stylesheet" href="/styles.css?v=20261210-hero-video" />
-    <script src="https://unpkg.com/lucide@latest"></script>
+    <script src="/assets/icons-local.js"></script>
     <script src="/main.js?v=20261210-hero-video" defer></script>
     <title>Vinbot | Automatiza tus ventas en Vinted</title>
+      <link rel="stylesheet" href="/assets/site-refresh.css?v=1" />
+    <script defer src="/assets/privacy.js?v=1"></script>
   </head>
   <body>
     <a class="skip-link" href="#contenido" data-copy="skip">Saltar al contenido</a>
 
     <header class="site-header" id="site-header">
       <a class="brand" href="#inicio" aria-label="Vinbot, inicio">
-        <img src="/assets/vinbot/brand/vinbot-monograma-vb.png" alt="" width="40" height="40" />
+        <img src="/assets/vinbot/brand/vinbot-star.svg" alt="" width="40" height="40" />
         <span>Vinbot</span>
       </a>
 
@@ -86,7 +88,7 @@
           <section class="hero-presentation" id="presentacion" aria-labelledby="presentation-title">
             <div class="hero-presentation-head">
               <span class="hero-demo-label"><i data-lucide="monitor-play" aria-hidden="true"></i><span id="presentation-kicker">VINBOT EN ACCIÓN</span></span>
-              <span class="hero-demo-brand"><img src="/assets/vinbot/brand/vinbot-monograma-vb.png" alt="" width="24" height="24" /> Vinbot</span>
+              <span class="hero-demo-brand"><img src="/assets/vinbot/brand/vinbot-star.svg" alt="" width="24" height="24" /> Vinbot</span>
             </div>
             <h2 id="presentation-title">Descubre cómo funciona Vinbot</h2>
             <p class="presentation-description">Conoce las herramientas que te ayudan a gestionar tu tienda.</p>
@@ -250,6 +252,7 @@
         </div>
       </section>
 
+      <section class="trust-section" id="seguridad"><div class="container"><p class="eyebrow" data-trust="kicker">CONTROL Y TRANSPARENCIA</p><h2 data-trust="title">Tu operativa, bajo tu control.</h2><div class="trust-grid"><article><h3 data-trust="a">Tú defines las reglas</h3><p data-trust="at">Configura tus límites y revisa las acciones automatizadas.</p></article><article><h3 data-trust="b">Privacidad desde el diseño</h3><p data-trust="bt">Esta web no carga analítica ni publicidad de terceros.</p></article><article><h3 data-trust="c">Información clara</h3><p data-trust="ct">Consulta las condiciones, la privacidad y los riesgos de plataformas externas.</p></article></div><a href="/security" data-legal-label="security">Seguridad</a></div></section>
       <section class="final-section" id="acceso">
         <div class="container final-layout">
           <div>
@@ -270,13 +273,13 @@
     <footer class="site-footer">
       <div class="container footer-grid">
         <div class="footer-brand">
-          <a class="brand brand--footer" href="#inicio"><img src="/assets/vinbot/brand/vinbot-monograma-vb.png" alt="" width="40" height="40" /><span>Vinbot</span></a>
+          <a class="brand brand--footer" href="#inicio"><img src="/assets/vinbot/brand/vinbot-star.svg" alt="" width="40" height="40" /><span>Vinbot</span></a>
           <p data-copy="footerTagline">Tu asistente de automatización para Vinted.</p>
           <p class="footer-notice" data-copy="footerNotice">Vinbot es una herramienta independiente y no está afiliada a Vinted.</p>
         </div>
         <nav aria-label="Producto"><h2 data-copy="footerProduct">Producto</h2><a href="#funcionalidades" data-copy="navFeatures">Funciones y guías</a><a href="#planes" data-copy="navPlans">Planes</a><a href="#como-funciona" data-copy="navHow">Cómo funciona</a><a href="#guias" data-copy="navGuides">Guías</a></nav>
         <nav aria-label="Acceso"><h2 data-copy="footerAccess">Acceso</h2><a href="https://start.vinbot.app/" data-copy="login">Iniciar sesión</a><a href="#configura" data-copy="configure">Encontrar mi plan</a><a href="#preguntas" data-copy="navFaq">Preguntas</a></nav>
-        <nav aria-label="Legal"><h2 data-copy="footerLegal">Legal</h2><a href="https://vinbot.app/privacy" data-copy="footerPrivacy">Privacidad</a><a href="https://vinbot.app/terms" data-copy="footerTerms">Términos</a><a href="https://vinbot.app/contact" data-copy="footerContact">Contacto</a></nav>
+        <nav aria-label="Legal"><h2 data-copy="footerLegal">Legal</h2><a href="/privacy" data-copy="footerPrivacy">Privacidad</a><a href="/terms" data-copy="footerTerms">Términos</a><a href="/contact" data-copy="footerContact">Contacto</a><a href="/legal" data-legal-label="legal">Aviso legal</a><a href="/cookies" data-legal-label="cookies">Cookies</a><a href="/security" data-legal-label="security">Seguridad</a><button type="button" class="privacy-link" data-cookie-settings>Configurar cookies</button></nav>
       </div>
     </footer>
     <div class="mobile-cta">
