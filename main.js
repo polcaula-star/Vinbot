@@ -2754,9 +2754,15 @@ function renderProductFeatures() {
   document.querySelector('#product-title').textContent = d.heading;
   document.querySelector('#product-description').textContent = d.description;
   const root = document.querySelector('#product-groups');
-  root.replaceChildren(...d.groups.map(group => {
+  const jump = document.querySelector('#product-jump');
+  if (jump) {
+    jump.setAttribute('aria-label', presentationCopy[activeLocale].nav);
+    jump.replaceChildren(...d.groups.map((group,index) => {const a=document.createElement('a');a.href='#product-group-'+index;a.textContent=group.title;return a;}));
+  }
+  root.replaceChildren(...d.groups.map((group,index) => {
     const section = document.createElement('section');
     section.className = 'product-group';
+    section.id = 'product-group-' + index;
     const title = document.createElement('h3');
     title.textContent = group.title;
     const grid = document.createElement('div');
@@ -2768,7 +2774,10 @@ function renderProductFeatures() {
       heading.textContent = item.title;
       const description = document.createElement('p');
       description.textContent = item.description;
-      card.append(makeIcon(item.icon), heading);
+      const symbol = document.createElement('span');
+      symbol.className = 'product-symbol';
+      symbol.append(makeIcon(item.icon));
+      card.append(symbol, heading);
       if (item.plan) {
         const plan = document.createElement('small');
         plan.className = 'product-plan';
@@ -2782,48 +2791,119 @@ function renderProductFeatures() {
     return section;
   }));
 }
+const presentationCopy = {
+  "es": {
+    "kicker": "VINBOT EN ACCIÓN",
+    "title": "Descubre cómo funciona Vinbot",
+    "description": "Conoce las herramientas que te ayudan a automatizar y gestionar tu tienda.",
+    "caption": "Captura de demostración",
+    "placeholder": "Aquí irá el vídeo de presentación",
+    "pending": "Vista previa · Pendiente del archivo definitivo",
+    "benefits": "Automatización · IA · Gestión de ventas",
+    "explore": "Explorar funciones",
+    "watch": "Ver cómo funciona",
+    "trial": "Sin tarjeta · 0 € hoy",
+    "nav": "Funciones",
+    "alt": "Inventario de Vinbot con datos de demostración"
+  },
+  "ca": {
+    "kicker": "VINBOT EN ACCIÓ",
+    "title": "Descobreix com funciona Vinbot",
+    "description": "Coneix les eines que t’ajuden a automatitzar i gestionar la botiga.",
+    "caption": "Captura de demostració",
+    "placeholder": "Aquí anirà el vídeo de presentació",
+    "pending": "Vista prèvia · Pendent de l’arxiu definitiu",
+    "benefits": "Automatització · IA · Gestió de vendes",
+    "explore": "Explorar funcions",
+    "watch": "Veure com funciona",
+    "trial": "Sense targeta · 0 € avui",
+    "nav": "Funcions",
+    "alt": "Inventari de Vinbot amb dades de demostració"
+  },
+  "en": {
+    "kicker": "VINBOT IN ACTION",
+    "title": "See how Vinbot works",
+    "description": "Explore the tools that help automate and manage your shop.",
+    "caption": "Demo screenshot",
+    "placeholder": "The product video will appear here",
+    "pending": "Preview · Awaiting the final video",
+    "benefits": "Automation · AI · Sales management",
+    "explore": "Explore features",
+    "watch": "See how it works",
+    "trial": "No card · €0 today",
+    "nav": "Features",
+    "alt": "Vinbot inventory with demonstration data"
+  },
+  "fr": {
+    "kicker": "VINBOT EN ACTION",
+    "title": "Découvrez comment fonctionne Vinbot",
+    "description": "Découvrez les outils pour automatiser et gérer votre boutique.",
+    "caption": "Capture de démonstration",
+    "placeholder": "La vidéo de présentation apparaîtra ici",
+    "pending": "Aperçu · En attente de la vidéo finale",
+    "benefits": "Automatisation · IA · Gestion des ventes",
+    "explore": "Explorer les fonctions",
+    "watch": "Voir comment ça marche",
+    "trial": "Sans carte · 0 € aujourd’hui",
+    "nav": "Fonctionnalités",
+    "alt": "Inventaire Vinbot avec données de démonstration"
+  }
+};
 async function setUpPresentation() {
   const section = document.querySelector('#presentacion');
+  if (!section) return;
+  const d = presentationCopy[activeLocale];
   const video = section.querySelector('video');
+  const preview = section.querySelector('.hero-demo-preview');
+  const placeholder = section.querySelector('.hero-video-placeholder');
+  const image = section.querySelector('#presentation-image');
+  const isPreview = location.hostname.endsWith('.app.github.dev') || location.hostname === 'localhost' || location.hostname === '127.0.0.1' || (location.hostname.endsWith('.pages.dev') && new URLSearchParams(location.search).get('preview') === '1');
+  for (const [id, value] of Object.entries({
+    'presentation-kicker':d.kicker,'presentation-title':d.title,'presentation-image-caption':d.caption,
+    'presentation-placeholder-title':d.placeholder,'presentation-placeholder-note':d.pending,
+    'presentation-benefits':d.benefits
+  })) document.getElementById(id).textContent = value;
+  section.querySelector('.presentation-description').textContent = d.description;
+  const explore = section.querySelector('#presentation-explore');
+  explore.replaceChildren(document.createTextNode(d.explore+' '),makeIcon('arrow-down-right'));
+  image.alt = d.alt;
+  if (activeLocale !== 'es') {
+    image.addEventListener('error', () => { image.src = '/assets/vinbot/screenshots/06-inventario-demo.png'; }, {once:true});
+    image.src = '/assets/inventario-vinbot-demo-' + activeLocale + '.png';
+  }
+  placeholder.hidden = !isPreview;
+  const showPreview = () => { video.hidden = true; preview.hidden = false; placeholder.hidden = !isPreview; };
+  video.addEventListener('error', showPreview);
   try {
     const response = await fetch('/content/presentation.json', {cache:'no-cache'});
     if (!response.ok) return;
     const config = await response.json();
     const videoLocale = config.videos?.[activeLocale]?.src ? activeLocale : 'es';
     const entry = config.videos?.[videoLocale];
-    if (!entry || !entry.src) return;
+    if (!entry?.src) return;
     const url = new URL(entry.src, location.origin);
     if (url.protocol !== 'https:' && url.origin !== location.origin) return;
     const head = await fetch(url.href, {method:'HEAD'});
     if (!head.ok || !/^video\//i.test(head.headers.get('content-type') || '')) return;
     video.src = url.href;
-    if (entry.poster) video.poster = entry.poster;
+    video.poster = entry.poster || image.src;
     if (entry.captions) {
       const track = document.createElement('track');
       track.kind = 'captions'; track.src = entry.captions;
-      track.srclang = videoLocale;
-      track.label = localeNames[videoLocale];
+      track.srclang = videoLocale; track.label = localeNames[videoLocale];
       video.append(track);
     }
-    const d = productContent[activeLocale];
-    section.querySelector('h2').textContent = d.videoTitle;
-    section.querySelector('.presentation-description').textContent = d.videoDescription;
-    section.querySelector('.presentation-trial').textContent = d.trial;
-    section.querySelector('.presentation-note').textContent = d.trialNote;
-    section.hidden = false;
-    document.querySelector('.hero-actions .button-secondary').href = '#presentacion';
-    video.addEventListener('error', () => {
-      section.hidden = true;
-      document.querySelector('.hero-actions .button-secondary').href = '#como-funciona';
-    });
-  } catch (error) { console.warn('Vinbot presentation unavailable.', error); }
+    preview.hidden = true; video.hidden = false;
+  } catch (error) { showPreview(); console.warn('Vinbot presentation unavailable.', error); }
 }
 
 function pathForLocale(locale) {
   const hash = window.location.hash || '';
   // Keep the landing portable across static hosts. Locale subpaths need
   // rewrite rules that are not available on every deployment target.
-  return '/?lang=' + encodeURIComponent(locale) + hash;
+  const params = new URLSearchParams(location.search);
+  params.set('lang', locale);
+  return '/?' + params.toString() + hash;
 }
 
 function setText(element, value) {
@@ -3023,7 +3103,10 @@ function renderPricing(pageCopy, recommendedPlanId = selectedRecommendedPlan) {
     choose.dataset.planId = plan.id;
     choose.setAttribute('aria-label', `${pageCopy.choosePlan}: ${plan.name}`);
     choose.append(document.createTextNode(pageCopy.choosePlan), makeIcon('arrow-right'));
-    card.append(badges, title, description, price, taxNote, priceNote, features, choose);
+    const trial = document.createElement('p');
+    trial.className = 'pricing-trial-note';
+    trial.textContent = presentationCopy[activeLocale].trial;
+    card.append(badges, title, description, price, taxNote, priceNote, choose, trial, features);
     return card;
   }));
 }

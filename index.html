@@ -23,9 +23,9 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="/styles.css?v=20261210-product" />
+    <link rel="stylesheet" href="/styles.css?v=20261210-hero-video" />
     <script src="https://unpkg.com/lucide@latest"></script>
-    <script src="/main.js?v=20261210-product" defer></script>
+    <script src="/main.js?v=20261210-hero-video" defer></script>
     <title>Vinbot | Automatiza tus ventas en Vinted</title>
   </head>
   <body>
@@ -78,35 +78,35 @@
             <p class="hero-description" data-copy="heroDescription">Automatiza negociaciones, crea anuncios con IA, organiza tus envíos y controla tu actividad desde una única plataforma.</p>
             <div class="hero-actions">
               <a class="button button-primary" href="https://start.vinbot.app/" data-copy="heroPrimary">Probar 7 días gratis <i data-lucide="arrow-right" aria-hidden="true"></i></a>
-              <a class="button button-secondary" href="#como-funciona" data-copy="heroSecondary">Descubre cómo funciona</a>
+              <a class="button button-secondary" href="#presentacion" data-copy="heroSecondary">Descubre cómo funciona</a>
             </div>
             <p class="hero-note"><i data-lucide="circle-check" aria-hidden="true"></i><span data-copy="heroNote">Sin tarjeta · 0 € hoy · Te avisamos antes de que termine la prueba</span></p>
           </div>
 
-          <div class="hero-art" aria-label="Vinbot, asistente de automatización">
-            <div class="hero-glow" aria-hidden="true"></div>
-            <div class="hero-orbit" id="hero-orbit" aria-hidden="true"></div>
-            <figure class="hero-robot">
-              <img src="/assets/vinbot/mascota/vinbot-hero-salutacio.png" alt="Mascota de Vinbot saludando" />
-            </figure>
-            <div class="hero-status"><span class="status-pulse"></span><span data-copy="statusActive">Vinbot listo para ayudarte</span></div>
-          </div>
-        </div>
-      </section>
-
-      <section class="presentation-section surface-light" id="presentacion" hidden>
-        <div class="container presentation-layout">
-          <div class="section-heading"><h2>Descubre cómo funciona Vinbot</h2><p class="presentation-description">Mira la presentación de todas las herramientas.</p></div>
-          <video controls playsinline preload="none" aria-label="Presentación de Vinbot"></video>
-          <a class="button button-primary presentation-trial" href="https://start.vinbot.app/">Probar 7 días gratis</a>
-          <p class="presentation-note">Sin tarjeta · 0 € hoy</p>
+          <section class="hero-presentation" id="presentacion" aria-labelledby="presentation-title">
+            <div class="hero-presentation-head">
+              <span class="hero-demo-label"><i data-lucide="monitor-play" aria-hidden="true"></i><span id="presentation-kicker">VINBOT EN ACCIÓN</span></span>
+              <span class="hero-demo-brand"><img src="/assets/vinbot/brand/vinbot-monograma-vb.png" alt="" width="24" height="24" /> Vinbot</span>
+            </div>
+            <h2 id="presentation-title">Descubre cómo funciona Vinbot</h2>
+            <p class="presentation-description">Conoce las herramientas que te ayudan a gestionar tu tienda.</p>
+            <div class="hero-demo-frame">
+              <video controls playsinline preload="none" hidden aria-labelledby="presentation-title"></video>
+              <div class="hero-demo-preview">
+                <img id="presentation-image" src="/assets/vinbot/screenshots/06-inventario-demo.png" alt="Inventario de Vinbot con datos de demostración" fetchpriority="high" />
+                <span class="hero-demo-caption" id="presentation-image-caption">Captura de demostración</span>
+                <div class="hero-video-placeholder" hidden><span class="hero-video-symbol"><i data-lucide="film" aria-hidden="true"></i></span><strong id="presentation-placeholder-title">Aquí irá tu vídeo de presentación</strong><span id="presentation-placeholder-note">Vista previa · Pendiente del archivo definitivo</span></div>
+              </div>
+            </div>
+            <div class="hero-demo-footer"><span id="presentation-benefits">Automatización · IA · Gestión de ventas</span><a href="#funcionalidades" id="presentation-explore">Explorar funciones <i data-lucide="arrow-down-right" aria-hidden="true"></i></a></div>
+          </section>
         </div>
       </section>
 
       <section class="product-section surface-light" id="funcionalidades">
         <div class="container">
           <div class="section-heading"><h2 id="product-title">Todo lo que puedes hacer con Vinbot</h2><p id="product-description">Automatización, IA, catálogo y control de tu negocio en una sola plataforma.</p></div>
-          <div id="product-groups"></div>
+          <nav class="product-jump" id="product-jump" aria-label="Funciones"></nav><div id="product-groups"></div>
         </div>
       </section>
 
