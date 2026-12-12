@@ -2747,74 +2747,38 @@ const presentationCopy = {
   }
 };
 async function setUpPresentation() {
-  const section = document.querySelector('#presentacion');
-  if (!section) return;
-  const d = presentationCopy[activeLocale];
-  const video = section.querySelector('video');
-  const preview = section.querySelector('.hero-demo-preview');
-  const placeholder = section.querySelector('.hero-video-placeholder');
-  const image = section.querySelector('#presentation-image');
-  const isPreview = location.hostname.endsWith('.app.github.dev') || location.hostname === 'localhost' || location.hostname === '127.0.0.1' || (location.hostname.endsWith('.pages.dev') && new URLSearchParams(location.search).get('preview') === '1');
-  for (const [id, value] of Object.entries({
-    'presentation-kicker':d.kicker,'presentation-title':d.title,'presentation-image-caption':d.caption,
-    'presentation-placeholder-title':d.placeholder,'presentation-placeholder-note':d.pending,
-    'presentation-benefits':d.benefits
-  })) document.getElementById(id).textContent = value;
-  section.querySelector('.presentation-description').textContent = d.description;
-  const explore = section.querySelector('#presentation-explore');
-  explore.replaceChildren(document.createTextNode(d.explore+' '),makeIcon('arrow-down-right'));
-  image.alt = d.alt;
-  if (activeLocale !== 'es') {
-    image.addEventListener('error', () => { image.src = '/assets/vinbot/screenshots/06-inventario-demo.png'; }, {once:true});
-    image.src = '/assets/inventario-vinbot-demo-' + activeLocale + '.png';
-  }
-  placeholder.hidden = !isPreview;
-  const languageNote = document.createElement('p'); languageNote.className = 'storefront-video-note'; languageNote.hidden = true; section.append(languageNote);
-  const showPreview = () => { video.hidden = true; preview.hidden = false; placeholder.hidden = !isPreview; languageNote.hidden = true; };
-  video.addEventListener('error', showPreview);
+  const section=document.querySelector('#presentacion');if(!section)return;
+  const d=presentationCopy[activeLocale],video=section.querySelector('video'),preview=section.querySelector('.hero-demo-preview'),placeholder=section.querySelector('.hero-video-placeholder'),image=section.querySelector('#presentation-image');
+  const translations={
+    es:{alt:'Vinbot: tu centro de operaciones para vender en Vinted',missing:'El vídeo en castellano todavía no está disponible.'},
+    ca:{alt:'Vinbot: el teu centre d’operacions per vendre a Vinted',missing:'El vídeo en català encara no està disponible.'},
+    en:{alt:'Vinbot: your operations hub for selling on Vinted',missing:'The English video is not yet available.'},
+    fr:{alt:'Vinbot : votre centre d’opérations pour vendre sur Vinted',missing:'La vidéo en français n’est pas encore disponible.'}
+  };
+  const t=translations[activeLocale];
+  for(const [id,value] of Object.entries({'presentation-kicker':d.kicker,'presentation-title':d.title,'presentation-image-caption':d.caption,'presentation-placeholder-title':d.placeholder,'presentation-placeholder-note':d.pending,'presentation-benefits':d.benefits})){const el=document.getElementById(id);if(el)el.textContent=value;}
+  section.querySelector('.presentation-description').textContent=d.description;
+  const explore=section.querySelector('#presentation-explore');explore.replaceChildren(document.createTextNode(d.explore+' '),makeIcon('arrow-down-right'));
+  const note=document.createElement('p');note.className='storefront-video-note';note.hidden=true;note.setAttribute('role','status');section.append(note);
+  placeholder.hidden=true;image.alt=t.alt;
+  const caption=document.getElementById('presentation-image-caption');if(caption)caption.hidden=true;
+  const localUrl=source=>{if(typeof source!=='string'||!source.trim())return null;const u=new URL(source,location.origin);return u.origin===location.origin?u.href:null;};
+  const mediaExists=async(source,mime)=>{try{const url=localUrl(source);if(!url)return null;const r=await fetch(url,{method:'HEAD',cache:'no-cache'});return r.ok&&(r.headers.get('content-type')||'').toLowerCase().startsWith(mime)?url:null;}catch{return null;}};
+  const showPreview=()=>{video.hidden=true;preview.hidden=false;note.textContent=t.missing;note.hidden=false;};
+  video.addEventListener('error',showPreview);
+  const conventionalPoster='/assets/vinbot/presentation/poster-'+activeLocale+'.webp';
   try {
-    const response = await fetch('/content/presentation.json', {cache:'no-cache'});
-    if (!response.ok) throw new Error(`Could not load presentation configuration (${response.status}).`);
-    const config = await response.json();
-    const localizedEntry = config.videos?.[activeLocale];
-    const hasSource = entry => typeof entry?.src === 'string' && entry.src.trim().length > 0;
-    const videoLocale = hasSource(localizedEntry)
-      ? activeLocale
-      : 'es';
-    const entry = config.videos?.[videoLocale];
-    if (!hasSource(entry)) return;
-    const url = new URL(entry.src.trim(), location.origin);
-    if (url.origin !== location.origin) {
-      throw new Error('Only first-party presentation videos are supported.');
-    }
-    const head = await fetch(url.href, {method:'HEAD'});
-    if (!head.ok || !/^video\//i.test(head.headers.get('content-type') || '')) {
-      console.warn('Vinbot presentation video is unavailable or has an invalid media type.');
-      return;
-    }
-    video.src = url.href;
-    video.poster = entry.poster && new URL(entry.poster, location.origin).origin === location.origin ? entry.poster : image.src;
-    if (!entry.poster && videoLocale === 'es') {
-      // Capture the actual Vinbot title frame from the first-party presentation.
-      const sample = document.createElement('video');
-      sample.preload = 'metadata'; sample.muted = true; sample.playsInline = true;
-      let finished = false;
-      const cleanup = () => { if(finished)return; finished=true; clearTimeout(timeout); sample.removeAttribute('src'); sample.load(); };
-      const timeout = setTimeout(cleanup,12000);
-      sample.addEventListener('error',cleanup,{once:true});
-      sample.addEventListener('loadedmetadata',()=>{try{sample.currentTime=Math.min(10,Math.max(0,sample.duration-.1));}catch(e){cleanup();}},{once:true});
-      sample.addEventListener('seeked',()=>{try{if(!finished&&sample.videoWidth){const canvas=document.createElement('canvas');canvas.width=Math.min(1280,sample.videoWidth);canvas.height=Math.round(canvas.width*sample.videoHeight/sample.videoWidth);canvas.getContext('2d').drawImage(sample,0,0,canvas.width,canvas.height);video.poster=canvas.toDataURL('image/jpeg',.86);}}catch(e){console.warn('Vinbot poster unavailable',e);}finally{cleanup();}},{once:true});
-      sample.src=url.href;
-    }
-    if (entry.captions && new URL(entry.captions, location.origin).origin === location.origin) {
-      const track = document.createElement('track');
-      track.kind = 'captions'; track.src = entry.captions;
-      track.srclang = videoLocale; track.label = localeNames[videoLocale];
-      video.append(track);
-    }
-    preview.hidden = true; video.hidden = false;
-    if (videoLocale !== activeLocale) { languageNote.textContent = ({es:'Idioma del vídeo: ',ca:'Idioma del vídeo: ',en:'Video language: ',fr:'Langue de la vidéo : '})[activeLocale] + localeNames[videoLocale]; languageNote.hidden = false; }
-  } catch (error) { showPreview(); console.warn('Vinbot presentation unavailable.', error); }
+    let entry={src:'/assets/vinbot/presentation/vinbot-'+activeLocale+'.mp4',poster:conventionalPoster,captions:''};
+    const config=await fetch('/content/presentation.json',{cache:'no-cache'});
+    if(config.ok){const data=await config.json();entry={...entry,...data.videos?.[activeLocale]};}
+    const poster=await mediaExists(entry.poster||conventionalPoster,'image/');
+    if(poster){image.src=poster;video.poster=poster;}else{video.poster=image.src;}
+    const source=await mediaExists(entry.src,'video/');
+    if(!source){showPreview();return;}
+    video.src=source;
+    if(entry.captions&&localUrl(entry.captions)){const track=document.createElement('track');track.kind='captions';track.src=localUrl(entry.captions);track.srclang=activeLocale;track.label=localeNames[activeLocale];video.append(track);}
+    preview.hidden=true;video.hidden=false;note.hidden=true;
+  }catch(e){showPreview();console.warn('Vinbot presentation unavailable.',e);}
 }
 
 function pathForLocale(locale) {
@@ -3252,7 +3216,7 @@ async function renderStorefrontReviews(){
   const grid=document.querySelector('#reviews-grid');if(!grid)return;
   const section=grid.closest('section'),t=reviewUi[activeLocale],invite=section.querySelector('.review-invite p');
   const previewHost=location.hostname.endsWith('.app.github.dev')||['localhost','127.0.0.1'].includes(location.hostname);
-  const demo=previewHost&&new URLSearchParams(location.search).get('reviews-preview')!=='0';
+  const demo=previewHost&&new URLSearchParams(location.search).get('reviews-preview')==='1';
   if(invite)invite.textContent=t.empty;
   try{
     const response=await fetch(demo?'/content/reviews-design-preview.json':'/content/reviews.json',{cache:'no-cache'});if(!response.ok)return;

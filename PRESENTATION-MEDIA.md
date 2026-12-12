@@ -1,0 +1,3 @@
+# Presentation media
+
+Each locale uses its own `assets/vinbot/presentation/vinbot-{es,ca,en,fr}.mp4` and `poster-{es,ca,en,fr}.webp`. Do not play a video in a different language silently. If a localized video is absent, show the localized poster and a translated availability notice. Upload the media ZIP into the repository root and commit its extracted files; the Spanish MP4 already exists. The English MP4 is available in the supplied media ZIP; Catalan and French MP4 originals still need to be supplied. The normal homepage shows genuine published reviews only; the fictional preview remains opt-in in Codespaces with `reviews-preview=1` and stays labeled.

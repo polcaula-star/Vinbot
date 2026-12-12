@@ -2,22 +2,22 @@
   "videos": {
     "es": {
       "src": "/assets/vinbot/presentation/vinbot-es.mp4",
-      "poster": "",
+      "poster": "/assets/vinbot/presentation/poster-es.webp",
       "captions": ""
     },
     "ca": {
-      "src": "",
-      "poster": "",
+      "src": "/assets/vinbot/presentation/vinbot-ca.mp4",
+      "poster": "/assets/vinbot/presentation/poster-ca.webp",
       "captions": ""
     },
     "en": {
-      "src": "",
-      "poster": "",
+      "src": "/assets/vinbot/presentation/vinbot-en.mp4",
+      "poster": "/assets/vinbot/presentation/poster-en.webp",
       "captions": ""
     },
     "fr": {
-      "src": "",
-      "poster": "",
+      "src": "/assets/vinbot/presentation/vinbot-fr.mp4",
+      "poster": "/assets/vinbot/presentation/poster-fr.webp",
       "captions": ""
     }
   }
