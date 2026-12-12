@@ -3224,21 +3224,28 @@ function setUpMenu(pageCopy) {
   const toggle = document.querySelector('#menu-toggle');
   const nav = document.querySelector('#main-navigation');
   if (!toggle || !nav) return;
-  toggle.addEventListener('click', () => {
-    const open = toggle.getAttribute('aria-expanded') !== 'true';
+  const setOpen = open => {
     toggle.setAttribute('aria-expanded', String(open));
     toggle.setAttribute('aria-label', open ? pageCopy.menuClose : pageCopy.menuOpen);
     nav.classList.toggle('is-open', open);
     toggle.replaceChildren(makeIcon(open ? 'x' : 'menu'));
+    if (!open) {
+      nav.querySelectorAll('.language-trigger').forEach(button => button.setAttribute('aria-expanded', 'false'));
+      nav.querySelectorAll('.language-options').forEach(options => { options.hidden = true; });
+    }
     window.lucide?.createIcons();
+  };
+  toggle.addEventListener('click', () => setOpen(toggle.getAttribute('aria-expanded') !== 'true'));
+  nav.querySelectorAll('a').forEach(link => link.addEventListener('click', () => setOpen(false)));
+  document.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && nav.classList.contains('is-open')) {
+      setOpen(false);
+      toggle.focus();
+    }
   });
-  nav.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
-    nav.classList.remove('is-open');
-    toggle.setAttribute('aria-expanded', 'false');
-    toggle.setAttribute('aria-label', pageCopy.menuOpen);
-    toggle.replaceChildren(makeIcon('menu'));
-    window.lucide?.createIcons();
-  }));
+  window.addEventListener('resize', () => {
+    if (window.innerWidth > 1100 && nav.classList.contains('is-open')) setOpen(false);
+  });
 }
 
 const storefrontLabels={"es":{"headline":"Vende en Vinted. Automatiza el resto.","sub":"Dedica menos tiempo a las tareas repetitivas con las herramientas de IA, ventas e inventario de Vinbot.","features":"Funcionalidades","pricing":"Precios","reviews":"Opiniones sobre Vinbot","reviewDesc":"Experiencias de nuestra comunidad de vendedores.","reviewEmpty":"¿Ya utilizas Vinbot? Cuéntanos tu experiencia.","reviewCTA":"Compartir mi opinión","faq":"Preguntas frecuentes","guides":"Guías y consejos","guideDesc":"Aprende a configurar Vinbot y gestionar tu tienda.","all":"Ver todas las guías","trial":"Prueba gratuita","duration":"7 días","trialDetails":["Sin tarjeta bancaria","Sin cobro automático al finalizar"],"trialAction":"Probar gratis","note":"Sin tarjeta · 7 días gratis","video":"Presentación de Vinbot","more":"Ver funcionalidades","reviewNav":"Opiniones","help":"Contactar","reviewSubject":"Mi experiencia con Vinbot"},"ca":{"headline":"Ven a Vinted. Automatitza la resta.","sub":"Dedica menys temps a les tasques repetitives amb les eines d’IA, vendes i inventari de Vinbot.","features":"Funcionalitats","pricing":"Preus","reviews":"Opinions sobre Vinbot","reviewDesc":"Experiències de la nostra comunitat de venedors.","reviewEmpty":"Ja utilitzes Vinbot? Explica’ns la teva experiència.","reviewCTA":"Compartir la meva opinió","faq":"Preguntes freqüents","guides":"Guies i consells","guideDesc":"Aprèn a configurar Vinbot i gestionar la botiga.","all":"Veure totes les guies","trial":"Prova gratuïta","duration":"7 dies","trialDetails":["Sense targeta bancària","Sense cobrament automàtic al final"],"trialAction":"Provar gratis","note":"Sense targeta · 7 dies gratis","video":"Presentació de Vinbot","more":"Veure funcionalitats","reviewNav":"Opinions","help":"Contactar","reviewSubject":"La meva experiència amb Vinbot"},"en":{"headline":"Sell on Vinted. Automate the rest.","sub":"Spend less time on repetitive tasks with Vinbot’s AI, sales and inventory tools.","features":"Features","pricing":"Pricing","reviews":"What sellers say about Vinbot","reviewDesc":"Experiences from our seller community.","reviewEmpty":"Already using Vinbot? Tell us about your experience.","reviewCTA":"Share my review","faq":"Frequently asked questions","guides":"Guides & tips","guideDesc":"Learn to set up Vinbot and manage your shop.","all":"Browse all guides","trial":"Free trial","duration":"7 days","trialDetails":["No payment card","No automatic charge at the end"],"trialAction":"Start free trial","note":"No card · 7 days free","video":"Vinbot introduction","more":"Explore features","reviewNav":"Reviews","help":"Contact","reviewSubject":"My Vinbot experience"},"fr":{"headline":"Vendez sur Vinted. Automatisez le reste.","sub":"Consacrez moins de temps aux tâches répétitives avec les outils IA, vente et inventaire de Vinbot.","features":"Fonctionnalités","pricing":"Tarifs","reviews":"Les avis sur Vinbot","reviewDesc":"Les expériences de notre communauté de vendeurs.","reviewEmpty":"Vous utilisez déjà Vinbot ? Partagez votre expérience.","reviewCTA":"Partager mon avis","faq":"Questions fréquentes","guides":"Guides et conseils","guideDesc":"Apprenez à configurer Vinbot et à gérer votre boutique.","all":"Voir tous les guides","trial":"Essai gratuit","duration":"7 jours","trialDetails":["Sans carte bancaire","Sans débit automatique à la fin"],"trialAction":"Essayer gratuitement","note":"Sans carte · 7 jours gratuits","video":"Présentation de Vinbot","more":"Voir les fonctionnalités","reviewNav":"Avis","help":"Contact","reviewSubject":"Mon expérience avec Vinbot"}};

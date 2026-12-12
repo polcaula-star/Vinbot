@@ -226,3 +226,42 @@ body:has(.hero-layout) .compact-guide-inner { gap:24px; }
   body:has(.hero-layout) .storefront-feature-arrow { transition:none!important; }
   body:has(.hero-layout) .pricing-card:hover { transform:none; }
 }
+
+/* Compact, scrollable navigation for tablets and smaller screens. */
+body:has(.hero-layout) .faq-copy { min-height:0; }
+body:has(.hero-layout) .faq-copy h2 { max-width:none; }
+body:has(.hero-layout) .pricing-comparison > summary,
+body:has(.hero-layout) .plan-match > summary { min-height:52px; }
+body:has(.hero-layout) .review-invite { border-color:#cddced; background:#f7faff; }
+body:has(.hero-layout) .review-invite p { color:#344c6c; }
+@media (max-width:1100px) {
+  body:has(.hero-layout) .menu-toggle { display:grid; place-items:center; }
+  body:has(.hero-layout) .main-nav {
+    position:absolute; top:calc(100% + 8px); right:0; left:0;
+    display:none; flex-direction:column; align-items:stretch; gap:16px;
+    max-height:calc(100dvh - 110px); overflow-y:auto; overscroll-behavior:contain;
+    margin:0; padding:17px; border:1px solid #d5e2f1; border-radius:18px;
+    background:#fff; box-shadow:0 18px 44px #102f5a24;
+  }
+  body:has(.hero-layout) .main-nav.is-open { display:flex; }
+  body:has(.hero-layout) .nav-links,
+  body:has(.hero-layout) .nav-actions { flex-direction:column; align-items:stretch; }
+  body:has(.hero-layout) .nav-links { gap:2px; }
+  body:has(.hero-layout) .nav-links a,
+  body:has(.hero-layout) .nav-login { display:flex; align-items:center; min-height:44px; padding:10px 12px; border-radius:10px; }
+  body:has(.hero-layout) .nav-links a:hover,
+  body:has(.hero-layout) .nav-login:hover { background:#edf4ff; }
+  body:has(.hero-layout) .nav-actions { gap:9px; }
+  body:has(.hero-layout) .nav-actions .button { width:100%; }
+  body:has(.hero-layout) .language-select { align-self:stretch; }
+  body:has(.hero-layout) .language-options { position:static; max-height:190px; overflow:auto; margin:4px 0; box-shadow:none; }
+}
+@media (max-width:700px) {
+  body:has(.hero-layout) .feature-filters { scrollbar-color:#7997be #e5eef9; scrollbar-width:thin; }
+  body:has(.hero-layout) .storefront-feature h3 { font-size:13px; }
+}
+@media (max-width:480px) {
+  body:has(.hero-layout) .billing-option { font-size:12px; padding-inline:10px; }
+  body:has(.hero-layout) .faq-item summary { padding:16px; }
+  body:has(.hero-layout) .faq-item p { padding:0 16px 18px; }
+}
