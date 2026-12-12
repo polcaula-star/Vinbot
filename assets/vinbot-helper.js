@@ -97,7 +97,7 @@ function affiliateReply(c,q){
 }
 function legalReply(section){
  const legal=window.VinbotLegalData,ll=legal?.[lang]?lang:'en',s=legal?.[ll]?.sections?.[section];if(!s)return null;
- return [ext.draft+'\n\n'+(ll!==lang?t.english+'\n':'')+s[0]+'\n'+s.slice(1).join('\n\n'),[[ext.source,'/legal/?section='+section+'&lang='+ll],[t.support,mail]],{kind:'legal',section}];
+ return [ext.draft+'\n\n'+(ll!==lang?ext.englishText+'\n':'')+s[0]+'\n'+s.slice(1).join('\n\n'),[[ext.source,'/legal/?section='+section+'&lang='+ll],[t.support,mail]],{kind:'legal',section}];
 }
 function reviewReply(c){
  const rows=(c.reviews?.reviews||[]).filter(r=>r.confirmed===true&&r.published===true&&typeof(r.locales?.[lang]||r.text)==='string');if(!rows.length)return null;
@@ -124,7 +124,7 @@ function resolveQuestion(question,c,id,previous){
  if(previous?.kind==='guide'&&mode!=='summary'&&(!slug||slug==='empezar-con-vinbot'))return articleReply(previous.slug,c,mode);
  if(slug)return articleReply(decodeURIComponent(slug),c,mode)||existing;
  if(previous?.kind==='plans'&&has(q,'priceWords'))return ctx(direct('plans',c),{kind:'plans'});
- if(existing)return ctx(existing,{kind:existing[1]?.some(x=>x[1]===home+'#plan-match')?'plans':'other'});
+ if(existing)return ctx(existing,{kind:existing[1]?.some(x=>x[1]===home+'#plan-match')?'plans':existing[1]?.some(x=>x[1]===affiliate)?'aff':'other'});
  // Search all published guides, including their steps, using distinctive terms.
  // Never select a guide based on a single incidental body-word match.
  const query=words(question).filter(x=>!['configurar','activar','exemple','ejemplo','example','passos','pasos','steps','instruccions','instructions','anuncis','anuncios','listings'].includes(x));

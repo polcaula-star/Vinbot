@@ -1215,11 +1215,12 @@ window.VinbotHelpData={
         "securityWords": "seguridad",
         "reviewWords": "opiniones resenas testimonios",
         "featureWords": "incluye incluido funciones caracteristicas limite",
-        "paymentWords": "pagos pago cobrar liquidacion",
+        "paymentWords": "pagos pago cobrar liquidacion cobro cobraré cobran cobros",
         "codeWords": "codigo codigos conseguir compartir",
         "durationWords": "duracion dura meses tiempo",
         "blockWords": "bloquear bloqueo bloqueado baneado shadowban",
-        "followWords": "y tambien entonces"
+        "followWords": "y tambien entonces",
+        "englishText": "Texto en inglés"
       }
     },
     "ca": {
@@ -1306,11 +1307,12 @@ window.VinbotHelpData={
         "securityWords": "seguretat",
         "reviewWords": "opinions ressenyes testimonis",
         "featureWords": "inclou inclos funcions funcionalitats caracteristiques limit",
-        "paymentWords": "pagaments pagament cobrar liquidacio",
+        "paymentWords": "pagaments pagament cobrar liquidacio cobro cobren cobraments cobraré cobraré cobri",
         "codeWords": "codi codis aconseguir compartir",
         "durationWords": "durada dura mesos temps",
         "blockWords": "bloquejar bloqueig bloquejat banejat shadowban",
-        "followWords": "i tambe llavors"
+        "followWords": "i tambe llavors",
+        "englishText": "Text en anglès"
       }
     },
     "en": {
@@ -1397,11 +1399,12 @@ window.VinbotHelpData={
         "securityWords": "security",
         "reviewWords": "reviews testimonials",
         "featureWords": "includes included features limit",
-        "paymentWords": "payments payment payout",
+        "paymentWords": "payments payment payout paid pay receive",
         "codeWords": "code codes share",
         "durationWords": "duration months long",
         "blockWords": "block blocked banned ban shadowban",
-        "followWords": "and also then"
+        "followWords": "and also then",
+        "englishText": "English text"
       }
     },
     "fr": {
@@ -1488,11 +1491,12 @@ window.VinbotHelpData={
         "securityWords": "securite",
         "reviewWords": "avis temoignages",
         "featureWords": "inclus comprend fonctions limite",
-        "paymentWords": "paiement paiements versement",
+        "paymentWords": "paiement paiements versement paye payé verse",
         "codeWords": "code codes partager",
         "durationWords": "duree mois longtemps",
         "blockWords": "blocage bloquer banni shadowban",
-        "followWords": "et aussi alors"
+        "followWords": "et aussi alors",
+        "englishText": "Texte en anglais"
       }
     },
     "de": {
@@ -1579,11 +1583,12 @@ window.VinbotHelpData={
         "securityWords": "sicherheit",
         "reviewWords": "bewertungen erfahrungen",
         "featureWords": "enthalten funktionen limit",
-        "paymentWords": "zahlung zahlungen auszahlung",
+        "paymentWords": "zahlung zahlungen auszahlung ausgezahlt bezahlt",
         "codeWords": "code codes teilen",
         "durationWords": "dauer monate",
         "blockWords": "sperre sperren gesperrt bann shadowban",
-        "followWords": "und auch dann"
+        "followWords": "und auch dann",
+        "englishText": "Text auf Englisch"
       }
     },
     "it": {
@@ -1670,11 +1675,12 @@ window.VinbotHelpData={
         "securityWords": "sicurezza",
         "reviewWords": "recensioni testimonianze",
         "featureWords": "include incluso funzioni limite",
-        "paymentWords": "pagamenti pagamento incasso",
+        "paymentWords": "pagamenti pagamento incasso pago pagato ricevo",
         "codeWords": "codice codici condividere",
         "durationWords": "durata mesi",
         "blockWords": "blocco bloccare bloccato bannato shadowban",
-        "followWords": "e anche allora"
+        "followWords": "e anche allora",
+        "englishText": "Testo in inglese"
       }
     },
     "pt": {
@@ -1761,11 +1767,12 @@ window.VinbotHelpData={
         "securityWords": "seguranca",
         "reviewWords": "opinioes avaliacoes testemunhos",
         "featureWords": "inclui incluido funcionalidades limite",
-        "paymentWords": "pagamentos pagamento receber",
+        "paymentWords": "pagamentos pagamento receber recebo receberei pago",
         "codeWords": "codigo codigos partilhar",
         "durationWords": "duracao meses",
         "blockWords": "bloqueio bloquear bloqueado banido shadowban",
-        "followWords": "e tambem entao"
+        "followWords": "e tambem entao",
+        "englishText": "Texto em inglês"
       }
     }
   },
