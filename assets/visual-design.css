@@ -91,3 +91,39 @@ body:has(.hero-layout) .faq-section{background:linear-gradient(150deg,#edf4ff,#f
 @media(min-width:981px){body:has(.hero-layout) .hero-layout{grid-template-columns:minmax(0,1fr) minmax(0,1.05fr)}body:has(.hero-layout) .storefront-hero-title-row{display:block;position:relative}body:has(.hero-layout) .storefront-hero-title-row .storefront-hero-mascot{float:right;width:clamp(74px,8vw,112px)!important;margin:0 0 8px 12px}body:has(.hero-layout) .storefront-hero-title-row h1{font-size:clamp(38px,4.2vw,60px)!important}}
 @media(max-width:640px){.vb-showcase-tab{min-height:44px}.vb-full-catalog>summary{min-height:48px}.vb-help-panel{max-width:calc(100vw - 24px)}}
 @media(prefers-reduced-motion:no-preference){.vb-showcase-tab,.vb-full-catalog>summary,.vb-help-topic{transition:background .18s ease,box-shadow .18s ease,color .18s ease}.vb-full-catalog>summary:hover{background:#f0f5ff;border-radius:13px}.vb-showcase-tab:not([aria-pressed="true"]):hover{background:#ffffffa8}}
+
+/* Conversion pass: restore the direct feature directory and strengthen contrast. */
+body:has(.hero-layout) .hero .storefront-hero-title-row h1,
+body:has(.hero-layout) .hero .storefront-hero-title-row h1::first-line { color:#fff!important; }
+body:has(.hero-layout) .hero-copy .hero-description { color:#e4eeff!important; }
+body:has(.hero-layout) .hero-note { color:#e1ecff!important; }
+body:has(.hero-layout) .hero .button-primary { background:#fff!important; color:#123e84!important; }
+body:has(.hero-layout) .hero .button-secondary { background:#102e5acc!important; color:#fff!important; border-color:#c5dafa!important; }
+body:has(.hero-layout) .button-primary { background:linear-gradient(130deg,#1758be,#1048a3)!important; color:#fff!important; }
+body:has(.hero-layout) .hero .button-primary,
+body:has(.hero-layout) .compact-guide-actions .button-primary { background:#fff!important; color:#123e84!important; }
+body:has(.hero-layout) .compact-guide-actions .button-secondary { background:#123d79!important; color:#fff!important; border-color:#cfdef4!important; }
+.vb-help-head .vb-help-identity strong { color:#fff!important; }
+.vb-help-head .vb-help-identity span,.vb-help-head .vb-help-close { color:#e9f2ff!important; }
+body:has(.hero-layout) .product-section { background:linear-gradient(180deg,#edf4ff 0%,#f8faff 100%)!important; }
+body:has(.hero-layout) .product-section .storefront-heading { color:#142946!important; }
+body:has(.hero-layout) .feature-filters { gap:8px; margin-bottom:24px; }
+body:has(.hero-layout) .feature-filters button { min-height:42px; padding:9px 14px; border-radius:999px; color:#334e70; border-color:#c6d6ec; background:#fff; }
+body:has(.hero-layout) .feature-filters button[aria-pressed="true"] { background:#153f7b; color:#fff; border-color:#153f7b; }
+body:has(.hero-layout) .storefront-feature { padding:17px 14px; min-height:82px; border-color:#ccdaed!important; background:#fff; box-shadow:0 5px 16px #163a720a; }
+body:has(.hero-layout) .storefront-feature h3 { color:#142946; }
+body:has(.hero-layout) .storefront-feature-icon { color:#174f9f; }
+body:has(.hero-layout) .pricing-card h3,body:has(.hero-layout) .pricing-card .pricing-price { color:#102b55!important; }
+body:has(.hero-layout) .pricing-card .pricing-description,
+body:has(.hero-layout) .pricing-card .pricing-account-note,
+body:has(.hero-layout) .pricing-card .pricing-tax-note,
+body:has(.hero-layout) .pricing-card .pricing-trial-note { color:#425673!important; }
+body:has(.hero-layout) .pricing-card { border-radius:20px!important; }
+body:has(.hero-layout) .pricing-card .button { min-height:48px; }
+body:has(.hero-layout) .pricing-card .button-secondary { background:#fff!important; color:#144a98!important; border-color:#91acd2!important; }
+body:has(.hero-layout) .pricing-card .pricing-features { color:#243c5c; }
+body:has(.hero-layout) .feature-filters button:focus-visible { outline:3px solid #1758be; outline-offset:3px; }
+@media (max-width:640px) {
+  body:has(.hero-layout) .feature-filters { justify-content:flex-start; margin-bottom:16px; }
+  body:has(.hero-layout) .storefront-feature { min-height:88px; padding:13px 9px; }
+}

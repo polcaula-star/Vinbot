@@ -2782,7 +2782,8 @@ async function setUpPresentation() {
   const caption=document.getElementById('presentation-image-caption');if(caption)caption.hidden=true;
   const localUrl=source=>{if(typeof source!=='string'||!source.trim())return null;const u=new URL(source,location.origin);return u.origin===location.origin?u.href:null;};
   const mediaExists=async(source,mime)=>{try{const url=localUrl(source);if(!url)return null;const r=await fetch(url,{method:'HEAD',cache:'no-cache'});return r.ok&&(r.headers.get('content-type')||'').toLowerCase().startsWith(mime)?url:null;}catch{return null;}};
-  const showPreview=()=>{video.hidden=true;preview.hidden=false;note.textContent=t.missing;note.hidden=false;};
+  const videoLink=document.querySelector('.hero-actions [data-conversion="video"]');
+  const showPreview=()=>{video.hidden=true;preview.hidden=false;note.textContent=t.missing;note.hidden=false;if(videoLink){videoLink.href='#funcionalidades';videoLink.textContent=d.explore;}};
   video.addEventListener('error',showPreview);
   const conventionalPoster='/assets/vinbot/presentation/poster-'+activeLocale+'.webp';
   try {
@@ -3397,7 +3398,6 @@ async function loadLanding() {
   renderProductFeatures();
   document.querySelectorAll('[data-growth]').forEach(e=>{e.textContent=growthCopy[activeLocale][e.dataset.growth]||e.textContent;});
   setupCampaignLanding();
-  setupVisualShowcase();
   setUpPresentation();
   renderLanguageSwitchers(pageCopy);
   setUpMenu(pageCopy);
