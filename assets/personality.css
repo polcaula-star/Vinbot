@@ -32,3 +32,6 @@ body:has(.hero-layout) .button, .aff-btn{transition:transform .18s ease,box-shad
 @media(max-width:760px){.hero:before,.hero:after{display:none}.vb-helper{right:12px;bottom:max(15px,env(safe-area-inset-bottom));gap:8px}.vb-helper:has(~.mobile-cta),body:has(.mobile-cta) .vb-helper{bottom:calc(78px + env(safe-area-inset-bottom))}.vb-help-launch{width:54px;height:54px}.vb-help-launch img{width:42px;height:42px}.vb-help-panel{max-height:calc(100dvh - 165px);width:min(360px,calc(100vw - 24px))}.vb-help-log{max-height:35dvh;min-height:65px}.vb-help-greeting{max-width:calc(100vw - 24px)}}
 @media(max-height:520px){.vb-help-panel{max-height:calc(100dvh - 95px)}.vb-help-log{min-height:35px;max-height:28dvh}.vb-help-quick{max-height:74px;overflow:auto}}
 @media(prefers-reduced-motion:reduce){.storefront-hero-title-row .storefront-hero-mascot,.vb-help-panel,.vb-help-greeting,.hero-copy .hero-actions,.hero-copy .hero-description{animation:none!important}.vb-helper *,body:has(.hero-layout) .button,.storefront-feature{transition:none!important}}
+
+.vb-help-send:disabled{opacity:.55;cursor:wait}.vb-help-launch:active{transform:scale(.97)}
+@media(prefers-reduced-motion:reduce){.vb-help-launch:active{transform:none}}

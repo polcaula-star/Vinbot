@@ -11,7 +11,7 @@ window.VinbotHelpData={
       ],
       [
         "¿Qué diferencias hay entre los planes?",
-        "Básico: 150 anuncios, 30 con IA/mes. Pro: anuncios ilimitados, IA para compradores y analíticas. 3 cuentas de Vinted incluidas. Cada cuenta extra: 19,99 €/mes."
+        "Básico: 150 anuncios activos y 30 con IA/mes. Pro: anuncios ilimitados, IA para compradores y analíticas. Enterprise incluye 3 cuentas autorizadas. Cada cuenta adicional cuesta 19,99 €/mes."
       ],
       [
         "¿Qué plan permite gestionar varias cuentas?",
@@ -41,7 +41,7 @@ window.VinbotHelpData={
       ],
       [
         "Quines diferències hi ha entre els plans?",
-        "Bàsic: 150 anuncis, 30 amb IA/mes. Pro: anuncis il·limitats, IA per a compradors i analítiques. 3 comptes de Vinted inclosos. Cada compte extra: 19,99 €/mes."
+        "Bàsic: 150 anuncis actius i 30 amb IA/mes. Pro: anuncis il·limitats, IA per a compradors i analítiques. Enterprise inclou 3 comptes autoritzats. Cada compte addicional costa 19,99 €/mes."
       ],
       [
         "Quin pla permet diversos comptes?",
@@ -71,7 +71,7 @@ window.VinbotHelpData={
       ],
       [
         "What is the difference between plans?",
-        "Basic: 150 listings, 30 AI listings/month. Pro: unlimited listings, buyer AI and analytics. 3 Vinted accounts included. Each extra account: €19.99/month."
+        "Basic: 150 active listings, 30 AI listings/month. Pro: unlimited listings, buyer AI and analytics. Enterprise includes 3 authorised accounts. Each additional account costs €19.99/month."
       ],
       [
         "Which plan supports multiple accounts?",
@@ -101,7 +101,7 @@ window.VinbotHelpData={
       ],
       [
         "Quelles différences entre les formules ?",
-        "Basique : 150 annonces, 30 avec IA/mois. Pro : annonces illimitées, IA acheteurs et analyses. 3 comptes Vinted inclus. Chaque compte supplémentaire : 19,99 €/mois."
+        "Basique : 150 annonces actives, 30 avec IA/mois. Pro : annonces illimitées, IA acheteurs et analyses. Enterprise inclut 3 comptes autorisés. Chaque compte supplémentaire coûte 19,99 €/mois."
       ],
       [
         "Quelle formule permet plusieurs comptes ?",
@@ -131,7 +131,7 @@ window.VinbotHelpData={
       ],
       [
         "Wie unterscheiden sich die Tarife?",
-        "Basic: 150 Anzeigen und 30 KI-Anzeigen pro Monat. Pro: unbegrenzte Anzeigen, KI-Antworten und Analysen. Enterprise: 3 Konten."
+        "Basic: 150 Anzeigen und 30 KI-Anzeigen pro Monat. Pro: unbegrenzte Anzeigen, KI-Antworten und Analysen. Enterprise enthält 3 autorisierte Konten. Jedes weitere kostet 19,99 €/Monat."
       ],
       [
         "Welcher Tarif unterstützt mehrere Konten?",
@@ -161,7 +161,7 @@ window.VinbotHelpData={
       ],
       [
         "Quali sono le differenze tra i piani?",
-        "Basic: 150 annunci e 30 annunci IA al mese. Pro: annunci illimitati, IA e analisi. Enterprise: 3 account."
+        "Basic: 150 annunci attivi e 30 annunci IA al mese. Pro: annunci illimitati, IA e analisi. Enterprise include 3 account autorizzati. Ogni account aggiuntivo costa 19,99 €/mese."
       ],
       [
         "Quale piano supporta più account?",
@@ -191,7 +191,7 @@ window.VinbotHelpData={
       ],
       [
         "Qual é a diferença entre planos?",
-        "Basic: 150 anúncios e 30 anúncios IA por mês. Pro: anúncios ilimitados, IA e análises. Enterprise: 3 contas."
+        "Basic: 150 anúncios ativos e 30 anúncios IA por mês. Pro: anúncios ilimitados, IA e análises. Enterprise inclui 3 contas autorizadas. Cada conta adicional custa 19,99 €/mês."
       ],
       [
         "Qual plano permite várias contas?",
@@ -372,7 +372,32 @@ window.VinbotHelpData={
         "republicar republicacion renovar renovaciones",
         "varias multicuentas multicuenta cuentas varias",
         "seguridad bloqueo shadowban seguro baneado vinted afiliada"
-      ]
+      ],
+      "safety": "Vinbot es independiente de Vinted. No podemos garantizar que una cuenta nunca reciba restricciones. Revisa las condiciones de Vinted y utiliza únicamente las funciones permitidas.",
+      "features": {
+        "bot-negociador": "negociador negociacion contraoferta|aceptar ofertas",
+        "ia-respuestas": "respuestas ia|respuestas automaticas|responder compradores",
+        "ofertas-favoritos": "favoritos likes",
+        "seguimiento-chats": "seguimiento chats|recordatorio chats",
+        "atencion-posventa": "posventa|mensajes venta|mensajes automaticos",
+        "anuncios-ia": "anuncios ia|crear anuncios|borrador ia|fotografias ia",
+        "republicacion-horas-punta": "horas punta|horario republicacion",
+        "publicar-borradores": "borradores|publicar borradores",
+        "inventario": "inventario stock",
+        "lotes-rentabilidad": "lote lotes rentabilidad",
+        "fotos-nube": "fotos nube|biblioteca fotos",
+        "bandeja-chats": "bandeja chats|mensajeria",
+        "calendario-envios": "envios|calendario envios",
+        "avisos-personalizados": "avisos notificaciones",
+        "analiticas-objetivos": "analiticas estadisticas objetivos",
+        "contabilidad": "contabilidad gastos ingresos",
+        "seguidores": "seguidores",
+        "asistente-integrado": "asistente ia",
+        "mover-anuncios": "mover anuncios|trasladar anuncios",
+        "satisfaccion-compradores": "satisfaccion compradores nps",
+        "modo-privado": "modo privado privacidad",
+        "acceso-movil": "movil telefono"
+      }
     },
     "ca": {
       "prompt": "Tens algun dubte?",
@@ -413,7 +438,32 @@ window.VinbotHelpData={
         "republicar republicacio renovar renovacions",
         "diversos multicomptes multicompte comptes varies",
         "seguretat bloqueig shadowban segur banejat vinted afiliat"
-      ]
+      ],
+      "safety": "Vinbot és independent de Vinted. No podem garantir que un compte no rebi mai restriccions. Revisa les condicions de Vinted i utilitza només les funcions permeses.",
+      "features": {
+        "bot-negociador": "negociador negociacio contraoferta|acceptar ofertes",
+        "ia-respuestas": "respostes ia|respostes automatiques|respondre compradors",
+        "ofertas-favoritos": "favorits likes",
+        "seguimiento-chats": "seguiment xats|recordatori xats",
+        "atencion-posventa": "postvenda|missatges venda|missatges automatics",
+        "anuncios-ia": "anuncis ia|crear anuncis|esborrany ia|fotos ia",
+        "republicacion-horas-punta": "hores punta|horari republicacio",
+        "publicar-borradores": "esborranys|publicar esborranys",
+        "inventario": "inventari estoc stock",
+        "lotes-rentabilidad": "lot lots rendibilitat",
+        "fotos-nube": "fotos nuvol|biblioteca fotos",
+        "bandeja-chats": "safata xats|missatgeria",
+        "calendario-envios": "enviaments|calendari enviaments",
+        "avisos-personalizados": "avisos notificacions",
+        "analiticas-objetivos": "analitiques estadistiques objectius",
+        "contabilidad": "comptabilitat despeses ingressos",
+        "seguidores": "seguidors",
+        "asistente-integrado": "assistent ia",
+        "mover-anuncios": "moure anuncis|traslladar anuncis",
+        "satisfaccion-compradores": "satisfaccio compradors nps",
+        "modo-privado": "mode privat privacitat",
+        "acceso-movil": "mobil telefon"
+      }
     },
     "en": {
       "prompt": "Any questions?",
@@ -454,7 +504,32 @@ window.VinbotHelpData={
         "relist relisting renew renewal",
         "multiple multi account accounts",
         "security block ban shadowban safe affiliated vinted"
-      ]
+      ],
+      "safety": "Vinbot is independent of Vinted. We cannot guarantee an account will never face restrictions. Review Vinted’s terms and use only permitted features.",
+      "features": {
+        "bot-negociador": "negotiator negotiation counteroffer|accept offers",
+        "ia-respuestas": "ai replies|automatic replies|reply buyers",
+        "ofertas-favoritos": "favourites favorites likes",
+        "seguimiento-chats": "chat follow up|chat reminders",
+        "atencion-posventa": "after sales|automatic messages|post sale",
+        "anuncios-ia": "ai listings|create listings|ai draft|listing photos",
+        "republicacion-horas-punta": "peak hours",
+        "publicar-borradores": "drafts|publish drafts",
+        "inventario": "inventory stock",
+        "lotes-rentabilidad": "lot lots profitability",
+        "fotos-nube": "cloud photos|photo library",
+        "bandeja-chats": "chat inbox|messaging inbox",
+        "calendario-envios": "shipping|shipping calendar",
+        "avisos-personalizados": "alerts notifications",
+        "analiticas-objetivos": "analytics statistics goals",
+        "contabilidad": "accounting expenses revenue",
+        "seguidores": "followers",
+        "asistente-integrado": "ai assistant",
+        "mover-anuncios": "move listings|transfer listings",
+        "satisfaccion-compradores": "buyer satisfaction nps",
+        "modo-privado": "private mode privacy",
+        "acceso-movil": "mobile phone"
+      }
     },
     "fr": {
       "prompt": "Une question ?",
@@ -495,7 +570,32 @@ window.VinbotHelpData={
         "republication republier renouvellement",
         "plusieurs multicomptes comptes",
         "securite blocage bannissement shadowban sur vinted affiliation"
-      ]
+      ],
+      "safety": "Vinbot est indépendant de Vinted. Nous ne pouvons garantir qu’un compte ne subira jamais de restrictions. Consultez les conditions de Vinted et utilisez uniquement les fonctions autorisées.",
+      "features": {
+        "bot-negociador": "negociateur negociation contre offre|accepter offres",
+        "ia-respuestas": "reponses ia|reponses automatiques",
+        "ofertas-favoritos": "favoris likes",
+        "seguimiento-chats": "relance chats|suivi conversations",
+        "atencion-posventa": "apres vente|messages automatiques",
+        "anuncios-ia": "annonces ia|creer annonces|brouillon ia",
+        "republicacion-horas-punta": "heures pointe",
+        "publicar-borradores": "brouillons|publier brouillons",
+        "inventario": "inventaire stock",
+        "lotes-rentabilidad": "lot lots rentabilite",
+        "fotos-nube": "photos cloud|bibliotheque photos",
+        "bandeja-chats": "messagerie|boite reception",
+        "calendario-envios": "expeditions|calendrier expeditions",
+        "avisos-personalizados": "alertes notifications",
+        "analiticas-objetivos": "analyses statistiques objectifs",
+        "contabilidad": "comptabilite depenses recettes",
+        "seguidores": "abonnes",
+        "asistente-integrado": "assistant ia",
+        "mover-anuncios": "deplacer annonces|transferer annonces",
+        "satisfaccion-compradores": "satisfaction acheteurs nps",
+        "modo-privado": "mode prive confidentialite",
+        "acceso-movil": "mobile telephone"
+      }
     },
     "de": {
       "prompt": "Hast du Fragen?",
@@ -536,7 +636,32 @@ window.VinbotHelpData={
         "neueinstellung erneut einstellen erneuern",
         "mehrere konten mehrkonten",
         "sicherheit sperre bann shadowban vinted"
-      ]
+      ],
+      "safety": "Vinbot ist unabhängig von Vinted. Wir können nicht garantieren, dass ein Konto niemals eingeschränkt wird. Beachte die Bedingungen von Vinted und nutze nur zulässige Funktionen.",
+      "features": {
+        "bot-negociador": "verhandler verhandlung gegenangebot",
+        "ia-respuestas": "ki antworten|automatische antworten",
+        "ofertas-favoritos": "favoriten likes",
+        "seguimiento-chats": "chat erinnerungen",
+        "atencion-posventa": "nachrichten verkauf|automatische nachrichten",
+        "anuncios-ia": "ki anzeigen|anzeigen erstellen",
+        "republicacion-horas-punta": "stosszeiten",
+        "publicar-borradores": "entwurfe|entwurfe veroffentlichen",
+        "inventario": "inventar bestand",
+        "lotes-rentabilidad": "pakete rentabilitat",
+        "fotos-nube": "cloud fotos",
+        "bandeja-chats": "postfach nachrichten",
+        "calendario-envios": "versand",
+        "avisos-personalizados": "benachrichtigungen",
+        "analiticas-objetivos": "analysen statistiken ziele",
+        "contabilidad": "buchhaltung ausgaben einnahmen",
+        "seguidores": "follower",
+        "asistente-integrado": "ki assistent",
+        "mover-anuncios": "anzeigen verschieben",
+        "satisfaccion-compradores": "kundenzufriedenheit nps",
+        "modo-privado": "privatmodus datenschutz",
+        "acceso-movil": "mobil smartphone"
+      }
     },
     "it": {
       "prompt": "Hai qualche dubbio?",
@@ -577,7 +702,32 @@ window.VinbotHelpData={
         "ripubblicazione ripubblicare rinnovo",
         "multipli account multiaccount",
         "sicurezza blocco ban shadowban vinted"
-      ]
+      ],
+      "safety": "Vinbot è indipendente da Vinted. Non possiamo garantire che un account non subisca mai restrizioni. Consulta le condizioni di Vinted e usa solo le funzioni consentite.",
+      "features": {
+        "bot-negociador": "negoziatore negoziazione controfferta",
+        "ia-respuestas": "risposte ia|risposte automatiche",
+        "ofertas-favoritos": "preferiti likes",
+        "seguimiento-chats": "follow up chat",
+        "atencion-posventa": "post vendita|messaggi automatici",
+        "anuncios-ia": "annunci ia|creare annunci",
+        "republicacion-horas-punta": "ore punta",
+        "publicar-borradores": "bozze|pubblicare bozze",
+        "inventario": "inventario scorte",
+        "lotes-rentabilidad": "lotti redditivita",
+        "fotos-nube": "foto cloud",
+        "bandeja-chats": "messaggistica",
+        "calendario-envios": "spedizioni",
+        "avisos-personalizados": "avvisi notifiche",
+        "analiticas-objetivos": "analisi statistiche obiettivi",
+        "contabilidad": "contabilita spese ricavi",
+        "seguidores": "follower",
+        "asistente-integrado": "assistente ia",
+        "mover-anuncios": "spostare annunci",
+        "satisfaccion-compradores": "soddisfazione acquirenti nps",
+        "modo-privado": "modalita privata privacy",
+        "acceso-movil": "mobile telefono"
+      }
     },
     "pt": {
       "prompt": "Tens alguma dúvida?",
@@ -618,7 +768,32 @@ window.VinbotHelpData={
         "republicar republicacao renovar",
         "varias contas multiconta",
         "seguranca bloqueio ban shadowban vinted"
-      ]
+      ],
+      "safety": "A Vinbot é independente da Vinted. Não podemos garantir que uma conta nunca terá restrições. Consulta as condições da Vinted e utiliza apenas as funções permitidas.",
+      "features": {
+        "bot-negociador": "negociador negociacao contraproposta",
+        "ia-respuestas": "respostas ia|respostas automaticas",
+        "ofertas-favoritos": "favoritos likes",
+        "seguimiento-chats": "seguimento chats",
+        "atencion-posventa": "pos venda|mensagens automaticas",
+        "anuncios-ia": "anuncios ia|criar anuncios",
+        "republicacion-horas-punta": "horas pico",
+        "publicar-borradores": "rascunhos|publicar rascunhos",
+        "inventario": "inventario stock",
+        "lotes-rentabilidad": "lotes rentabilidade",
+        "fotos-nube": "fotos nuvem",
+        "bandeja-chats": "mensagens|caixa entrada",
+        "calendario-envios": "envios",
+        "avisos-personalizados": "alertas notificacoes",
+        "analiticas-objetivos": "analises estatisticas objetivos",
+        "contabilidad": "contabilidade despesas receitas",
+        "seguidores": "seguidores",
+        "asistente-integrado": "assistente ia",
+        "mover-anuncios": "mover anuncios",
+        "satisfaccion-compradores": "satisfacao compradores nps",
+        "modo-privado": "modo privado privacidade",
+        "acceso-movil": "movel telemovel"
+      }
     }
   }
 };
