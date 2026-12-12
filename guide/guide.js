@@ -258,6 +258,23 @@ function renderNotFound(copy) {
   page.append(section);
 }
 
+function createPresentationClip(article,copy){
+ const clip=article.presentation_clip;if(!clip||clip.locale!=='es'||!Number.isFinite(clip.start)||!Number.isFinite(clip.end)||clip.end<=clip.start)return null;
+ const wrap=make('section','article-video-slot article-presentation-clip');
+ const fmt=n=>Math.floor(n/60)+':'+String(n%60).padStart(2,'0');
+ wrap.append(make('h2','',copy.presentation_clip_heading),make('p','clip-time',fmt(clip.start)+' – '+fmt(clip.end)),make('p','video-privacy-notice',copy.presentation_clip_caption));
+ const button=make('button','video-consent',copy.presentation_clip_play);button.type='button';
+ button.addEventListener('click',()=>{
+   const video=document.createElement('video');video.controls=true;video.playsInline=true;video.preload='metadata';video.setAttribute('aria-label',copy.presentation_clip_heading);video.lang='es';
+   video.addEventListener('error',()=>{wrap.append(make('p','guide-error',copy.presentation_clip_error));video.remove();button.hidden=false;},{once:true});
+   const stop=()=>{if(video.currentTime>=clip.end)video.pause();};
+   video.addEventListener('timeupdate',stop);
+   video.src='/assets/vinbot/presentation/vinbot-es.mp4#t='+clip.start+','+clip.end;
+   button.hidden=true;wrap.append(video);
+   video.play().catch(()=>{});
+ },{once:false});wrap.append(button);return wrap;
+}
+
 function renderArticle(guide, article, copy) {
   const articleCopy = article.locales[locale];
   const category = categoryFor(guide, article);
@@ -350,7 +367,8 @@ function renderArticle(guide, article, copy) {
     notice.append(make('p', '', articleCopy.notice.text));
     body.append(notice);
   }
-  if (!hasVideo) body.append(createVideoSlot(article, articleCopy.title, copy));
+  const clip = createPresentationClip(article, copy);
+  if (clip) body.append(clip);
   toc.append(tocList);
   columns.append(toc, body);
 

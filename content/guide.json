@@ -34,7 +34,11 @@
       "not_found_title": "Esta guía no está disponible",
       "not_found_text": "El artículo todavía no está publicado en este idioma.",
       "error_text": "No se ha podido cargar la guía. Vuelve a intentarlo más tarde.",
-      "legal_notice": "Vinbot es un servicio independiente y no está afiliado, asociado ni respaldado por Vinted."
+      "legal_notice": "Vinbot es un servicio independiente y no está afiliado, asociado ni respaldado por Vinted.",
+      "presentation_clip_heading": "Demostración en vídeo (castellano)",
+      "presentation_clip_play": "Reproducir este capítulo",
+      "presentation_clip_error": "No se ha podido cargar el vídeo.",
+      "presentation_clip_caption": "Fragmento ilustrativo de la presentación de Vinbot. Interfaz simulada."
     },
     "ca": {
       "page_title": "Guies de Vinbot | Configura la teva operativa a Vinted",
@@ -70,7 +74,11 @@
       "not_found_title": "Aquesta guia no està disponible",
       "not_found_text": "L’article encara no està publicat en aquest idioma.",
       "error_text": "No s’ha pogut carregar la guia. Torna-ho a provar més tard.",
-      "legal_notice": "Vinbot és un servei independent i no està afiliat, associat ni avalat per Vinted."
+      "legal_notice": "Vinbot és un servei independent i no està afiliat, associat ni avalat per Vinted.",
+      "presentation_clip_heading": "Demostració en vídeo (castellà)",
+      "presentation_clip_play": "Reprodueix aquest capítol",
+      "presentation_clip_error": "No s’ha pogut carregar el vídeo.",
+      "presentation_clip_caption": "Fragment il·lustratiu de la presentació de Vinbot. Interfície simulada."
     },
     "en": {
       "page_title": "Vinbot Guides | Set up your Vinted workflow",
@@ -106,7 +114,11 @@
       "not_found_title": "This guide is unavailable",
       "not_found_text": "This article has not been published in this language yet.",
       "error_text": "The guide could not be loaded. Please try again later.",
-      "legal_notice": "Vinbot is an independent service and is not affiliated with, associated with or endorsed by Vinted."
+      "legal_notice": "Vinbot is an independent service and is not affiliated with, associated with or endorsed by Vinted.",
+      "presentation_clip_heading": "Video demonstration (Spanish)",
+      "presentation_clip_play": "Play this chapter",
+      "presentation_clip_error": "The video could not be loaded.",
+      "presentation_clip_caption": "Illustrative excerpt from the Vinbot presentation. Simulated interface."
     },
     "fr": {
       "page_title": "Guides Vinbot | Configurez votre activité sur Vinted",
@@ -142,7 +154,11 @@
       "not_found_title": "Ce guide n’est pas disponible",
       "not_found_text": "Cet article n’est pas encore publié dans cette langue.",
       "error_text": "Le guide n’a pas pu être chargé. Veuillez réessayer plus tard.",
-      "legal_notice": "Vinbot est un service indépendant et n’est ni affilié à Vinted, ni associé à Vinted, ni approuvé par Vinted."
+      "legal_notice": "Vinbot est un service indépendant et n’est ni affilié à Vinted, ni associé à Vinted, ni approuvé par Vinted.",
+      "presentation_clip_heading": "Démonstration vidéo (espagnol)",
+      "presentation_clip_play": "Lire ce chapitre",
+      "presentation_clip_error": "Impossible de charger la vidéo.",
+      "presentation_clip_caption": "Extrait illustratif de la présentation Vinbot. Interface simulée."
     }
   },
   "home": {
@@ -172,6 +188,50 @@
     }
   },
   "categories": [
+    {
+      "id": "ayuda-y-preguntas",
+      "icon": "help-circle",
+      "locales": {
+        "es": {
+          "title": "Ayuda y preguntas",
+          "description": "Resuelve dudas y comunica incidencias."
+        },
+        "ca": {
+          "title": "Ajuda i preguntes",
+          "description": "Resol dubtes i comunica incidències."
+        },
+        "en": {
+          "title": "Help and questions",
+          "description": "Resolve questions and report issues."
+        },
+        "fr": {
+          "title": "Aide et questions",
+          "description": "Résolvez vos questions et signalez les incidents."
+        }
+      }
+    },
+    {
+      "id": "primeros-pasos",
+      "icon": "book-open",
+      "locales": {
+        "es": {
+          "title": "Primeros pasos",
+          "description": "Configura tu primera operativa y aprende a revisar resultados."
+        },
+        "ca": {
+          "title": "Primers passos",
+          "description": "Configura la primera operativa i aprèn a revisar resultats."
+        },
+        "en": {
+          "title": "Getting started",
+          "description": "Set up your first workflow and review results."
+        },
+        "fr": {
+          "title": "Premiers pas",
+          "description": "Configurez votre première activité et vérifiez les résultats."
+        }
+      }
+    },
     {
       "id": "borradores-ia",
       "icon": "sparkles",
@@ -487,9 +547,13 @@
   "articles": [
     {
       "slug": "empezar-con-vinbot",
-      "category": "borradores-ia",
+      "category": "primeros-pasos",
       "status": "published",
-      "related": [],
+      "related": [
+        "preparar-tu-primera-operativa",
+        "anuncios-ia",
+        "bot-negociador"
+      ],
       "locales": {
         "es": {
           "title": "Cómo empezar con Vinbot",
@@ -510,14 +574,17 @@
             },
             {
               "title": "Configura solo las herramientas que necesitas",
-              "body": "Puedes organizar renovaciones y reglas de negociación según tu forma de vender. Los mensajes automáticos por likes estarán disponibles próximamente."
+              "body": "Activa una función cada vez, según tu plan. Revisa el vídeo, las reglas de la plataforma y el resultado en una prueba pequeña. Las ofertas a favoritos están descritas en el catálogo de Pro y Enterprise; comprueba su disponibilidad efectiva."
             },
             {
               "title": "Consulta la actividad desde tu panel",
               "body": "Revisa inventario, artículos activos, borradores y tareas pendientes desde una misma operativa."
             }
           ],
-          "cta_title": "¿Quieres verlo en tu propia operativa?"
+          "cta_title": "¿Quieres verlo en tu propia operativa?",
+          "notice": {
+            "text": "La presentación utiliza una interfaz simulada y datos de ejemplo. Los nombres de los controles y su disponibilidad pueden variar; verifica la configuración real antes de activarla."
+          }
         },
         "ca": {
           "title": "Com començar amb Vinbot",
@@ -538,14 +605,17 @@
             },
             {
               "title": "Configura només les eines que necessites",
-              "body": "Pots organitzar renovacions i regles de negociació segons la teva manera de vendre. Els missatges automàtics per likes estaran disponibles properament."
+              "body": "Activa una funció cada vegada, segons el pla. Revisa el vídeo, les normes de la plataforma i el resultat en una prova petita. Les ofertes a favorits figuren al catàleg de Pro i Enterprise; comprova’n la disponibilitat."
             },
             {
               "title": "Consulta l’activitat des del teu tauler",
               "body": "Revisa l’inventari, els articles actius, els esborranys i les tasques pendents des d’una mateixa operativa."
             }
           ],
-          "cta_title": "Vols veure-ho en la teva pròpia operativa?"
+          "cta_title": "Vols veure-ho en la teva pròpia operativa?",
+          "notice": {
+            "text": "La presentació utilitza una interfície simulada i dades d’exemple. Els noms i la disponibilitat dels controls poden variar; verifica la configuració real abans d’activar-la."
+          }
         },
         "en": {
           "title": "Getting started with Vinbot",
@@ -565,15 +635,18 @@
               "body": "Vinbot can help structure the title and description. You review the result and decide what to publish."
             },
             {
-              "title": "Set up only the tools you need",
-              "body": "Organise renewals and negotiation rules to match the way you sell. Automatic messages for likes will be available soon."
+              "title": "Configure only the tools you need",
+              "body": "Enable one feature at a time according to your plan. Review the video, platform rules and a small test. Offers to favourites are listed for Pro and Enterprise; check actual availability."
             },
             {
               "title": "Check activity from your dashboard",
               "body": "Review inventory, active items, drafts and pending tasks in one workflow."
             }
           ],
-          "cta_title": "Want to see it in your own workflow?"
+          "cta_title": "Want to see it in your own workflow?",
+          "notice": {
+            "text": "The presentation uses a simulated interface and sample data. Control names and availability may vary; check actual settings before enabling automation."
+          }
         },
         "fr": {
           "title": "Bien démarrer avec Vinbot",
@@ -593,17 +666,27 @@
               "body": "Vinbot peut vous aider à structurer le titre et la description. Vous vérifiez le résultat et décidez quoi publier."
             },
             {
-              "title": "Configurez uniquement les outils dont vous avez besoin",
-              "body": "Organisez les renouvellements et les règles de négociation selon votre manière de vendre. Les messages automatiques pour les likes seront bientôt disponibles."
+              "title": "Configurez seulement les outils nécessaires",
+              "body": "Activez une fonction à la fois selon votre formule. Consultez la vidéo, les règles de la plateforme et un petit test. Les offres aux favoris figurent au catalogue Pro et Enterprise ; vérifiez leur disponibilité."
             },
             {
               "title": "Consultez l’activité depuis votre tableau de bord",
               "body": "Vérifiez l’inventaire, les articles actifs, les brouillons et les tâches en attente dans une même activité."
             }
           ],
-          "cta_title": "Envie de le voir dans votre propre activité ?"
+          "cta_title": "Envie de le voir dans votre propre activité ?",
+          "notice": {
+            "text": "La présentation utilise une interface simulée et des données d’exemple. Les libellés et la disponibilité peuvent varier ; vérifiez les réglages réels avant activation."
+          }
         }
-      }
+      },
+      "presentation_clip": {
+        "locale": "es",
+        "start": 15,
+        "end": 25
+      },
+      "reading_time_minutes": 5,
+      "date": "2026-12-12"
     },
     {
       "slug": "mensajes-automaticos-eventos",
@@ -616,7 +699,11 @@
         "en": "https://www.youtube.com/embed/ylNBS9wyrvY",
         "fr": "https://www.youtube.com/embed/brTk0nd6UXs"
       },
-      "related": [],
+      "related": [
+        "atencion-posventa",
+        "bandeja-chats",
+        "calendario-envios"
+      ],
       "locales": {
         "es": {
           "title": "Configurar mensajes automáticos de eventos",
@@ -648,7 +735,10 @@
               "body": "Regresa a Mensajes de evento para cambiar los textos o activar y desactivar avisos cuando cambie tu operativa."
             }
           ],
-          "cta_title": "¿Quieres mantener informados a tus compradores?"
+          "cta_title": "¿Quieres mantener informados a tus compradores?",
+          "tip": {
+            "text": "Prueba los textos con una venta de ejemplo: agradece la compra, comunica el envío solo cuando esté preparado y espera la entrega confirmada. Si hay una incidencia, gestiona la conversación personalmente."
+          }
         },
         "ca": {
           "title": "Configurar missatges automàtics d’esdeveniments",
@@ -680,7 +770,10 @@
               "body": "Torna a Missatges d’esdeveniment per canviar els textos o activar i desactivar avisos quan canviï la teva operativa."
             }
           ],
-          "cta_title": "Vols mantenir els compradors informats?"
+          "cta_title": "Vols mantenir els compradors informats?",
+          "tip": {
+            "text": "Prova els textos amb una venda d’exemple: agraeix la compra, comunica l’enviament només quan estigui preparat i espera el lliurament confirmat. Gestiona les incidències personalment."
+          }
         },
         "en": {
           "title": "Set up automatic event messages",
@@ -712,7 +805,10 @@
               "body": "Return to Event messages to update the wording or turn notifications on and off as your workflow changes."
             }
           ],
-          "cta_title": "Want to keep your buyers informed?"
+          "cta_title": "Want to keep your buyers informed?",
+          "tip": {
+            "text": "Test wording against an example sale: thank the buyer, announce shipping only when prepared and wait for confirmed delivery. Handle exceptions personally."
+          }
         },
         "fr": {
           "title": "Configurer les messages automatiques d’événement",
@@ -744,350 +840,1174 @@
               "body": "Revenez aux Messages d’événement pour modifier les textes ou activer et désactiver les notifications selon l’évolution de votre activité."
             }
           ],
-          "cta_title": "Envie de tenir vos acheteurs informés ?"
+          "cta_title": "Envie de tenir vos acheteurs informés ?",
+          "tip": {
+            "text": "Testez les textes sur une vente type : remerciez, annoncez l’envoi seulement lorsqu’il est prêt et attendez la livraison confirmée. Gérez les incidents personnellement."
+          }
         }
-      }
+      },
+      "presentation_clip": {
+        "locale": "es",
+        "start": 75,
+        "end": 84
+      },
+      "reading_time_minutes": 5
     },
     {
       "slug": "preparar-tu-primera-operativa",
-      "category": "borradores-ia",
-      "status": "draft",
+      "category": "primeros-pasos",
+      "status": "published",
       "locales": {
         "es": {
           "title": "Cómo preparar tu primera operativa",
-          "summary": "",
-          "introduction": "",
-          "steps": []
+          "summary": "Empieza con una operativa pequeña: organiza el stock, elige una automatización y revisa su resultado antes de ampliar.",
+          "introduction": "Empieza con una operativa pequeña: organiza el stock, elige una automatización y revisa su resultado antes de ampliar.",
+          "steps": [
+            {
+              "title": "Preparar",
+              "body": "Selecciona cinco artículos disponibles, comprueba sus datos y define un precio mínimo para cada uno."
+            },
+            {
+              "title": "Configurar o revisar",
+              "body": "Activa solo una función, supervisa las primeras operaciones y anota qué tareas debes seguir haciendo manualmente."
+            },
+            {
+              "title": "Verificar y continuar",
+              "body": "Revisa el panel al final del día: ofertas, mensajes, publicaciones y paquetes. Corrige cualquier discrepancia antes de activar otra función."
+            }
+          ],
+          "notice": {
+            "text": "La presentación utiliza una interfaz simulada y datos de ejemplo. Los nombres de los controles y su disponibilidad pueden variar; verifica la configuración real antes de activarla."
+          }
         },
         "ca": {
           "title": "",
-          "summary": "",
-          "introduction": "",
-          "steps": []
+          "summary": "Comença amb una operativa petita: organitza l’estoc, tria una automatització i revisa el resultat abans d’ampliar.",
+          "introduction": "Comença amb una operativa petita: organitza l’estoc, tria una automatització i revisa el resultat abans d’ampliar.",
+          "steps": [
+            {
+              "title": "Preparar",
+              "body": "Selecciona cinc articles disponibles, comprova les dades i defineix un mínim per a cadascun."
+            },
+            {
+              "title": "Configurar o revisar",
+              "body": "Activa una sola funció, supervisa les primeres operacions i anota les tasques manuals."
+            },
+            {
+              "title": "Verificar i continuar",
+              "body": "Revisa el panell al final del dia: ofertes, missatges, anuncis i paquets. Corregeix discrepàncies abans d’activar una altra funció."
+            }
+          ],
+          "notice": {
+            "text": "La presentació utilitza una interfície simulada i dades d’exemple. Els noms i la disponibilitat dels controls poden variar; verifica la configuració real abans d’activar-la."
+          }
         },
         "en": {
           "title": "",
-          "summary": "",
-          "introduction": "",
-          "steps": []
+          "summary": "Start with a small workflow: organise stock, choose one automation and check results before expanding.",
+          "introduction": "Start with a small workflow: organise stock, choose one automation and check results before expanding.",
+          "steps": [
+            {
+              "title": "Prepare",
+              "body": "Select five available items, verify their details and set a minimum price for each."
+            },
+            {
+              "title": "Configure or review",
+              "body": "Enable only one feature, supervise initial actions and note which tasks still require manual work."
+            },
+            {
+              "title": "Verify and continue",
+              "body": "Review offers, messages, listings and parcels at day's end. Resolve discrepancies before enabling another feature."
+            }
+          ],
+          "notice": {
+            "text": "The presentation uses a simulated interface and sample data. Control names and availability may vary; check actual settings before enabling automation."
+          }
         },
         "fr": {
           "title": "",
-          "summary": "",
-          "introduction": "",
-          "steps": []
+          "summary": "Commencez avec une petite activité : organisez le stock, choisissez une automatisation et vérifiez le résultat avant d’élargir.",
+          "introduction": "Commencez avec une petite activité : organisez le stock, choisissez une automatisation et vérifiez le résultat avant d’élargir.",
+          "steps": [
+            {
+              "title": "Préparer",
+              "body": "Sélectionnez cinq articles disponibles, vérifiez leurs données et fixez un minimum pour chacun."
+            },
+            {
+              "title": "Configurer ou vérifier",
+              "body": "Activez une seule fonction, surveillez les premières opérations et notez les tâches manuelles."
+            },
+            {
+              "title": "Contrôler et continuer",
+              "body": "Vérifiez offres, messages, annonces et colis en fin de journée. Corrigez les écarts avant d’activer une autre fonction."
+            }
+          ],
+          "notice": {
+            "text": "La présentation utilise une interface simulée et des données d’exemple. Les libellés et la disponibilité peuvent varier ; vérifiez les réglages réels avant activation."
+          }
         }
+      },
+      "date": "2026-12-12",
+      "reading_time_minutes": 3,
+      "related": [
+        "empezar-con-vinbot",
+        "reportar-incidencia"
+      ],
+      "presentation_clip": {
+        "locale": "es",
+        "start": 15,
+        "end": 25
       }
     },
     {
       "slug": "crear-borrador-con-ia",
       "category": "borradores-ia",
-      "status": "draft",
+      "status": "published",
       "locales": {
         "es": {
           "title": "Cómo crear un borrador con IA",
-          "summary": "",
-          "introduction": "",
-          "steps": []
+          "summary": "Prepara un borrador de calidad a partir de fotografías, sin publicar información no comprobada.",
+          "introduction": "Prepara un borrador de calidad a partir de fotografías, sin publicar información no comprobada.",
+          "steps": [
+            {
+              "title": "Preparar",
+              "body": "Fotografía frente, espalda, etiqueta y cualquier defecto; selecciona las imágenes de una única prenda."
+            },
+            {
+              "title": "Configurar o revisar",
+              "body": "Genera los datos con IA y contrasta marca, talla, estado y descripción con el artículo real."
+            },
+            {
+              "title": "Verificar y continuar",
+              "body": "Revisa precio y condiciones. Conserva el borrador hasta completar lo que falta; solo entonces decide publicar."
+            }
+          ],
+          "notice": {
+            "text": "La presentación utiliza una interfaz simulada y datos de ejemplo. Los nombres de los controles y su disponibilidad pueden variar; verifica la configuración real antes de activarla."
+          }
         },
         "ca": {
           "title": "",
-          "summary": "",
-          "introduction": "",
-          "steps": []
+          "summary": "Prepara un esborrany de qualitat a partir de fotos, sense publicar informació no comprovada.",
+          "introduction": "Prepara un esborrany de qualitat a partir de fotos, sense publicar informació no comprovada.",
+          "steps": [
+            {
+              "title": "Preparar",
+              "body": "Fotografia davant, darrere, etiqueta i defectes; selecciona imatges d’una sola peça."
+            },
+            {
+              "title": "Configurar o revisar",
+              "body": "Genera dades amb IA i contrasta marca, talla, estat i descripció amb l’article real."
+            },
+            {
+              "title": "Verificar i continuar",
+              "body": "Revisa preu i condicions. Conserva l’esborrany fins a completar dades; després decideix publicar."
+            }
+          ],
+          "notice": {
+            "text": "La presentació utilitza una interfície simulada i dades d’exemple. Els noms i la disponibilitat dels controls poden variar; verifica la configuració real abans d’activar-la."
+          }
         },
         "en": {
           "title": "",
-          "summary": "",
-          "introduction": "",
-          "steps": []
+          "summary": "Prepare a quality draft from photographs without publishing unverified information.",
+          "introduction": "Prepare a quality draft from photographs without publishing unverified information.",
+          "steps": [
+            {
+              "title": "Prepare",
+              "body": "Photograph front, back, label and flaws; select photos of one item."
+            },
+            {
+              "title": "Configure or review",
+              "body": "Generate details with AI and verify brand, size, condition and description against the item."
+            },
+            {
+              "title": "Verify and continue",
+              "body": "Check price and conditions. Keep the draft until all information is complete, then decide whether to publish."
+            }
+          ],
+          "notice": {
+            "text": "The presentation uses a simulated interface and sample data. Control names and availability may vary; check actual settings before enabling automation."
+          }
         },
         "fr": {
           "title": "",
-          "summary": "",
-          "introduction": "",
-          "steps": []
+          "summary": "Préparez un brouillon de qualité à partir de photos sans publier d’informations non vérifiées.",
+          "introduction": "Préparez un brouillon de qualité à partir de photos sans publier d’informations non vérifiées.",
+          "steps": [
+            {
+              "title": "Préparer",
+              "body": "Photographiez face, dos, étiquette et défauts ; sélectionnez les photos d’un seul article."
+            },
+            {
+              "title": "Configurer ou vérifier",
+              "body": "Générez les données avec l’IA puis vérifiez marque, taille, état et description."
+            },
+            {
+              "title": "Contrôler et continuer",
+              "body": "Vérifiez prix et conditions. Conservez le brouillon jusqu’à ce que tout soit complet, puis décidez de publier."
+            }
+          ],
+          "notice": {
+            "text": "La présentation utilise une interface simulée et des données d’exemple. Les libellés et la disponibilité peuvent varier ; vérifiez les réglages réels avant activation."
+          }
         }
+      },
+      "date": "2026-12-12",
+      "reading_time_minutes": 3,
+      "related": [
+        "anuncios-ia",
+        "empezar-con-vinbot",
+        "reportar-incidencia"
+      ],
+      "presentation_clip": {
+        "locale": "es",
+        "start": 86,
+        "end": 99
       }
     },
     {
       "slug": "revisar-titulo-descripcion",
       "category": "borradores-ia",
-      "status": "draft",
+      "status": "published",
       "locales": {
         "es": {
           "title": "Cómo revisar un título y una descripción antes de publicar",
-          "summary": "",
-          "introduction": "",
-          "steps": []
+          "summary": "Revisa el contenido generado para que represente fielmente la prenda y responda a las dudas del comprador.",
+          "introduction": "Revisa el contenido generado para que represente fielmente la prenda y responda a las dudas del comprador.",
+          "steps": [
+            {
+              "title": "Preparar",
+              "body": "Comprueba que el título identifica el tipo de prenda, marca y talla reales. Elimina palabras clave que no correspondan."
+            },
+            {
+              "title": "Configurar o revisar",
+              "body": "Incluye medidas tomadas por ti, composición si consta, estado y defectos; nunca supongas una autenticidad o característica que no puedas justificar."
+            },
+            {
+              "title": "Verificar y continuar",
+              "body": "Lee la descripción como si fueras el comprador. Corrige información ambigua y comprueba que título, fotos y campos coinciden."
+            }
+          ],
+          "notice": {
+            "text": "La presentación utiliza una interfaz simulada y datos de ejemplo. Los nombres de los controles y su disponibilidad pueden variar; verifica la configuración real antes de activarla."
+          }
         },
         "ca": {
           "title": "",
-          "summary": "",
-          "introduction": "",
-          "steps": []
+          "summary": "Revisa el contingut generat perquè representi fidelment la peça i resolgui dubtes.",
+          "introduction": "Revisa el contingut generat perquè representi fidelment la peça i resolgui dubtes.",
+          "steps": [
+            {
+              "title": "Preparar",
+              "body": "Comprova tipus de peça, marca i talla reals al títol. Elimina paraules clau que no corresponguin."
+            },
+            {
+              "title": "Configurar o revisar",
+              "body": "Inclou mides preses per tu, composició si consta, estat i defectes; no pressuposis autenticitat ni característiques no demostrables."
+            },
+            {
+              "title": "Verificar i continuar",
+              "body": "Llegeix com si fossis el comprador. Corregeix ambigüitats i comprova que títol, fotos i camps coincideixin."
+            }
+          ],
+          "notice": {
+            "text": "La presentació utilitza una interfície simulada i dades d’exemple. Els noms i la disponibilitat dels controls poden variar; verifica la configuració real abans d’activar-la."
+          }
         },
         "en": {
           "title": "",
-          "summary": "",
-          "introduction": "",
-          "steps": []
+          "summary": "Review generated content so it accurately describes the item and answers buyers' questions.",
+          "introduction": "Review generated content so it accurately describes the item and answers buyers' questions.",
+          "steps": [
+            {
+              "title": "Prepare",
+              "body": "Check the title includes the actual garment type, brand and size. Remove irrelevant keywords."
+            },
+            {
+              "title": "Configure or review",
+              "body": "Include your measurements, material if known, condition and flaws; never assume authenticity or attributes you cannot substantiate."
+            },
+            {
+              "title": "Verify and continue",
+              "body": "Read as a buyer. Correct ambiguous details and ensure the title, photos and fields agree."
+            }
+          ],
+          "notice": {
+            "text": "The presentation uses a simulated interface and sample data. Control names and availability may vary; check actual settings before enabling automation."
+          }
         },
         "fr": {
           "title": "",
-          "summary": "",
-          "introduction": "",
-          "steps": []
+          "summary": "Vérifiez le contenu généré pour qu’il décrive fidèlement le vêtement et réponde aux questions.",
+          "introduction": "Vérifiez le contenu généré pour qu’il décrive fidèlement le vêtement et réponde aux questions.",
+          "steps": [
+            {
+              "title": "Préparer",
+              "body": "Vérifiez type, marque et taille réels dans le titre. Retirez les mots-clés non pertinents."
+            },
+            {
+              "title": "Configurer ou vérifier",
+              "body": "Ajoutez vos mesures, la matière si connue, l’état et les défauts ; ne supposez pas l’authenticité ou des caractéristiques non justifiées."
+            },
+            {
+              "title": "Contrôler et continuer",
+              "body": "Relisez comme un acheteur. Corrigez les ambiguïtés et vérifiez la cohérence du titre, des photos et des champs."
+            }
+          ],
+          "notice": {
+            "text": "La présentation utilise une interface simulée et des données d’exemple. Les libellés et la disponibilité peuvent varier ; vérifiez les réglages réels avant activation."
+          }
         }
+      },
+      "date": "2026-12-12",
+      "reading_time_minutes": 3,
+      "related": [
+        "anuncios-ia",
+        "empezar-con-vinbot",
+        "reportar-incidencia"
+      ],
+      "presentation_clip": {
+        "locale": "es",
+        "start": 86,
+        "end": 99
       }
     },
     {
       "slug": "organizar-renovaciones",
       "category": "renovacion-visibilidad",
-      "status": "draft",
+      "status": "published",
       "locales": {
         "es": {
           "title": "Cómo organizar las renovaciones de artículos",
-          "summary": "",
-          "introduction": "",
-          "steps": []
+          "summary": "Planifica renovaciones de anuncios elegibles sin duplicarlos ni incumplir las condiciones de Vinted.",
+          "introduction": "Planifica renovaciones de anuncios elegibles sin duplicarlos ni incumplir las condiciones de Vinted.",
+          "steps": [
+            {
+              "title": "Preparar",
+              "body": "Revisa qué artículos siguen disponibles y necesitan cambios; excluye los vendidos, reservados o no autorizados para renovación."
+            },
+            {
+              "title": "Configurar o revisar",
+              "body": "Elige una periodicidad permitida y comprueba la cola de próximas publicaciones. El vídeo muestra varias frecuencias, no una pauta obligatoria."
+            },
+            {
+              "title": "Verificar y continuar",
+              "body": "Controla el resultado y ajusta la programación si detectas errores. No repitas una operación rechazada sin entender la causa."
+            }
+          ],
+          "notice": {
+            "text": "La presentación utiliza una interfaz simulada y datos de ejemplo. Los nombres de los controles y su disponibilidad pueden variar; verifica la configuración real antes de activarla."
+          }
         },
         "ca": {
           "title": "",
-          "summary": "",
-          "introduction": "",
-          "steps": []
+          "summary": "Planifica renovacions d’anuncis elegibles sense duplicats ni incompliments de Vinted.",
+          "introduction": "Planifica renovacions d’anuncis elegibles sense duplicats ni incompliments de Vinted.",
+          "steps": [
+            {
+              "title": "Preparar",
+              "body": "Revisa articles disponibles i que necessiten canvis; exclou venuts, reservats o no autoritzats."
+            },
+            {
+              "title": "Configurar o revisar",
+              "body": "Tria periodicitat permesa i comprova la cua. El vídeo mostra freqüències, no una pauta obligatòria."
+            },
+            {
+              "title": "Verificar i continuar",
+              "body": "Controla el resultat i ajusta si hi ha errors. No repeteixis una operació rebutjada sense entendre la causa."
+            }
+          ],
+          "notice": {
+            "text": "La presentació utilitza una interfície simulada i dades d’exemple. Els noms i la disponibilitat dels controls poden variar; verifica la configuració real abans d’activar-la."
+          }
         },
         "en": {
           "title": "",
-          "summary": "",
-          "introduction": "",
-          "steps": []
+          "summary": "Plan eligible listing renewals without duplicates or breaches of Vinted rules.",
+          "introduction": "Plan eligible listing renewals without duplicates or breaches of Vinted rules.",
+          "steps": [
+            {
+              "title": "Prepare",
+              "body": "Review available items needing changes; exclude sold, reserved or ineligible listings."
+            },
+            {
+              "title": "Configure or review",
+              "body": "Choose an allowed frequency and check upcoming listings. The video shows options, not a mandatory schedule."
+            },
+            {
+              "title": "Verify and continue",
+              "body": "Check results and adjust if errors appear. Do not repeat rejected actions without understanding the cause."
+            }
+          ],
+          "notice": {
+            "text": "The presentation uses a simulated interface and sample data. Control names and availability may vary; check actual settings before enabling automation."
+          }
         },
         "fr": {
           "title": "",
-          "summary": "",
-          "introduction": "",
-          "steps": []
+          "summary": "Planifiez les renouvellements éligibles sans doublons ni violation des règles Vinted.",
+          "introduction": "Planifiez les renouvellements éligibles sans doublons ni violation des règles Vinted.",
+          "steps": [
+            {
+              "title": "Préparer",
+              "body": "Vérifiez les articles disponibles à modifier ; excluez les articles vendus, réservés ou non éligibles."
+            },
+            {
+              "title": "Configurer ou vérifier",
+              "body": "Choisissez une fréquence autorisée et vérifiez la file. La vidéo montre des options, pas une cadence obligatoire."
+            },
+            {
+              "title": "Contrôler et continuer",
+              "body": "Contrôlez les résultats et ajustez en cas d’erreur. Ne répétez pas une action rejetée sans en comprendre la cause."
+            }
+          ],
+          "notice": {
+            "text": "La présentation utilise une interface simulée et des données d’exemple. Les libellés et la disponibilité peuvent varier ; vérifiez les réglages réels avant activation."
+          }
         }
+      },
+      "date": "2026-12-12",
+      "reading_time_minutes": 3,
+      "related": [
+        "republicacion-automatica",
+        "empezar-con-vinbot",
+        "reportar-incidencia"
+      ],
+      "presentation_clip": {
+        "locale": "es",
+        "start": 101,
+        "end": 112
       }
     },
     {
       "slug": "configurar-respuestas-likes",
-      "category": "respuestas-likes",
-      "status": "draft",
+      "category": "ventas-automatizacion",
+      "status": "published",
       "locales": {
         "es": {
           "title": "Cómo configurar respuestas a likes",
-          "summary": "",
-          "introduction": "",
-          "steps": []
+          "summary": "Distingue los mensajes por likes de las ofertas a favoritos que muestra la presentación. No asumas que ambos controles están disponibles en todas las versiones.",
+          "introduction": "Distingue los mensajes por likes de las ofertas a favoritos que muestra la presentación. No asumas que ambos controles están disponibles en todas las versiones.",
+          "steps": [
+            {
+              "title": "Preparar",
+              "body": "Comprueba qué opción aparece en tu cuenta y qué plan la incluye. Si no está disponible, no actives herramientas alternativas que infrinjan las reglas."
+            },
+            {
+              "title": "Configurar o revisar",
+              "body": "Define un texto breve o descuento razonable según la función habilitada. Si se trata de una oferta, verifica el precio final."
+            },
+            {
+              "title": "Verificar y continuar",
+              "body": "Revisa la respuesta del comprador. Evita mensajes repetidos, insistentes o a usuarios que no desean contacto."
+            }
+          ],
+          "notice": {
+            "text": "La presentación utiliza una interfaz simulada y datos de ejemplo. Los nombres de los controles y su disponibilidad pueden variar; verifica la configuración real antes de activarla."
+          }
         },
         "ca": {
           "title": "",
-          "summary": "",
-          "introduction": "",
-          "steps": []
+          "summary": "Distingeix missatges per likes d’ofertes a favorits de la presentació. No pressuposis que tots dos controls són disponibles.",
+          "introduction": "Distingeix missatges per likes d’ofertes a favorits de la presentació. No pressuposis que tots dos controls són disponibles.",
+          "steps": [
+            {
+              "title": "Preparar",
+              "body": "Comprova l’opció al compte i quin pla l’inclou. Si no està disponible, no activis alternatives que incompleixin normes."
+            },
+            {
+              "title": "Configurar o revisar",
+              "body": "Defineix un text breu o descompte raonable segons la funció disponible. Si és oferta, verifica el preu final."
+            },
+            {
+              "title": "Verificar i continuar",
+              "body": "Revisa la resposta del comprador. Evita missatges repetits, insistents o a qui no vol contacte."
+            }
+          ],
+          "notice": {
+            "text": "La presentació utilitza una interfície simulada i dades d’exemple. Els noms i la disponibilitat dels controls poden variar; verifica la configuració real abans d’activar-la."
+          }
         },
         "en": {
           "title": "",
-          "summary": "",
-          "introduction": "",
-          "steps": []
+          "summary": "Distinguish like-triggered messages from offers to favourites shown in the presentation. Do not assume both controls are available.",
+          "introduction": "Distinguish like-triggered messages from offers to favourites shown in the presentation. Do not assume both controls are available.",
+          "steps": [
+            {
+              "title": "Prepare",
+              "body": "Check which option exists in your account and its plan. If unavailable, do not use alternatives that violate rules."
+            },
+            {
+              "title": "Configure or review",
+              "body": "Choose brief wording or a reasonable discount depending on the available function. For an offer, verify the final price."
+            },
+            {
+              "title": "Verify and continue",
+              "body": "Review the buyer's response. Avoid repeated or intrusive messages and respect opt-outs."
+            }
+          ],
+          "notice": {
+            "text": "The presentation uses a simulated interface and sample data. Control names and availability may vary; check actual settings before enabling automation."
+          }
         },
         "fr": {
           "title": "",
-          "summary": "",
-          "introduction": "",
-          "steps": []
+          "summary": "Distinguez les messages liés aux likes des offres aux favoris montrées dans la présentation. Ne supposez pas que les deux existent.",
+          "introduction": "Distinguez les messages liés aux likes des offres aux favoris montrées dans la présentation. Ne supposez pas que les deux existent.",
+          "steps": [
+            {
+              "title": "Préparer",
+              "body": "Vérifiez l’option disponible et la formule. Si indisponible, n’utilisez pas de solutions contraires aux règles."
+            },
+            {
+              "title": "Configurer ou vérifier",
+              "body": "Choisissez un texte bref ou une remise raisonnable selon la fonction. Pour une offre, vérifiez le prix final."
+            },
+            {
+              "title": "Contrôler et continuer",
+              "body": "Examinez la réponse de l’acheteur. Évitez les messages répétés ou insistants et respectez les refus."
+            }
+          ],
+          "notice": {
+            "text": "La présentation utilise une interface simulée et des données d’exemple. Les libellés et la disponibilité peuvent varier ; vérifiez les réglages réels avant activation."
+          }
         }
+      },
+      "date": "2026-12-12",
+      "reading_time_minutes": 3,
+      "related": [
+        "ofertas-favoritos",
+        "empezar-con-vinbot",
+        "reportar-incidencia"
+      ],
+      "presentation_clip": {
+        "locale": "es",
+        "start": 55,
+        "end": 66
       }
     },
     {
       "slug": "crear-estrategia-negociacion",
       "category": "estrategia-negociacion",
-      "status": "draft",
+      "status": "published",
       "locales": {
         "es": {
           "title": "Cómo crear una estrategia de negociación",
-          "summary": "",
-          "introduction": "",
-          "steps": []
+          "summary": "Convierte tus costes y objetivos de margen en reglas de negociación coherentes.",
+          "introduction": "Convierte tus costes y objetivos de margen en reglas de negociación coherentes.",
+          "steps": [
+            {
+              "title": "Preparar",
+              "body": "Calcula coste de adquisición y gastos por artículo. Si una prenda cuesta 10 € y quieres ganar al menos 8 € después de 2 € de gastos, tu mínimo ilustrativo es 20 €."
+            },
+            {
+              "title": "Configurar o revisar",
+              "body": "Diferencia precio anunciado, precio mínimo y contraoferta. Simula varios importes antes de activar las reglas."
+            },
+            {
+              "title": "Verificar y continuar",
+              "body": "Revisa el historial de aceptaciones y rechazos junto con el margen real. Cambia las reglas cuando cambien costes o estrategia."
+            }
+          ],
+          "notice": {
+            "text": "La presentación utiliza una interfaz simulada y datos de ejemplo. Los nombres de los controles y su disponibilidad pueden variar; verifica la configuración real antes de activarla."
+          }
         },
         "ca": {
           "title": "",
-          "summary": "",
-          "introduction": "",
-          "steps": []
+          "summary": "Converteix costos i objectius de marge en regles de negociació coherents.",
+          "introduction": "Converteix costos i objectius de marge en regles de negociació coherents.",
+          "steps": [
+            {
+              "title": "Preparar",
+              "body": "Calcula cost i despeses per article. Si costa 10 € i vols guanyar 8 € després de 2 € de despeses, el mínim il·lustratiu és 20 €."
+            },
+            {
+              "title": "Configurar o revisar",
+              "body": "Distingeix preu anunciat, mínim i contraoferta. Simula imports abans d’activar regles."
+            },
+            {
+              "title": "Verificar i continuar",
+              "body": "Revisa acceptacions i rebutjos amb el marge real. Canvia regles quan canviïn costos o estratègia."
+            }
+          ],
+          "notice": {
+            "text": "La presentació utilitza una interfície simulada i dades d’exemple. Els noms i la disponibilitat dels controls poden variar; verifica la configuració real abans d’activar-la."
+          }
         },
         "en": {
           "title": "",
-          "summary": "",
-          "introduction": "",
-          "steps": []
+          "summary": "Turn costs and margin goals into consistent negotiation rules.",
+          "introduction": "Turn costs and margin goals into consistent negotiation rules.",
+          "steps": [
+            {
+              "title": "Prepare",
+              "body": "Calculate item cost and expenses. If an item costs €10 and you want at least €8 profit after €2 expenses, the illustrative floor is €20."
+            },
+            {
+              "title": "Configure or review",
+              "body": "Distinguish asking price, floor and counteroffer. Simulate several amounts before enabling rules."
+            },
+            {
+              "title": "Verify and continue",
+              "body": "Review acceptances and rejections alongside real margins. Adjust rules when costs or strategy change."
+            }
+          ],
+          "notice": {
+            "text": "The presentation uses a simulated interface and sample data. Control names and availability may vary; check actual settings before enabling automation."
+          }
         },
         "fr": {
           "title": "",
-          "summary": "",
-          "introduction": "",
-          "steps": []
+          "summary": "Transformez coûts et objectifs de marge en règles cohérentes.",
+          "introduction": "Transformez coûts et objectifs de marge en règles cohérentes.",
+          "steps": [
+            {
+              "title": "Préparer",
+              "body": "Calculez coûts et frais. Pour un article à 10 €, avec 8 € de bénéfice souhaité après 2 € de frais, le minimum illustratif est 20 €."
+            },
+            {
+              "title": "Configurer ou vérifier",
+              "body": "Distinguez prix affiché, minimum et contre-offre. Simulez plusieurs montants avant activation."
+            },
+            {
+              "title": "Contrôler et continuer",
+              "body": "Vérifiez acceptations, refus et marge réelle. Adaptez les règles lorsque coûts ou stratégie évoluent."
+            }
+          ],
+          "notice": {
+            "text": "La présentation utilise une interface simulée et des données d’exemple. Les libellés et la disponibilité peuvent varier ; vérifiez les réglages réels avant activation."
+          }
         }
+      },
+      "date": "2026-12-12",
+      "reading_time_minutes": 3,
+      "related": [
+        "bot-negociador",
+        "empezar-con-vinbot",
+        "reportar-incidencia"
+      ],
+      "presentation_clip": {
+        "locale": "es",
+        "start": 30,
+        "end": 39
       }
     },
     {
       "slug": "funciona-negociador-vinbot",
       "category": "negociacion-reglas",
-      "status": "draft",
+      "status": "published",
       "locales": {
         "es": {
           "title": "Cómo funciona el negociador Vinbot",
-          "summary": "",
-          "introduction": "",
-          "steps": []
+          "summary": "Entiende la diferencia entre aceptar, contraofertar y dejar una oferta pendiente según tus reglas.",
+          "introduction": "Entiende la diferencia entre aceptar, contraofertar y dejar una oferta pendiente según tus reglas.",
+          "steps": [
+            {
+              "title": "Preparar",
+              "body": "Comprueba el precio anunciado y el mínimo permitido. El ejemplo del vídeo utiliza 30 € y 27 €."
+            },
+            {
+              "title": "Configurar o revisar",
+              "body": "Simula una oferta de 20 €: el vídeo muestra una contraoferta de 28 €. Otra oferta de 27 € se acepta según la regla ilustrada."
+            },
+            {
+              "title": "Verificar y continuar",
+              "body": "Comprueba el historial y desactiva o corrige la regla si el comportamiento difiere de lo esperado. El ejemplo no garantiza que todas las versiones actúen igual."
+            }
+          ],
+          "notice": {
+            "text": "La presentación utiliza una interfaz simulada y datos de ejemplo. Los nombres de los controles y su disponibilidad pueden variar; verifica la configuración real antes de activarla."
+          }
         },
         "ca": {
           "title": "",
-          "summary": "",
-          "introduction": "",
-          "steps": []
+          "summary": "Entén la diferència entre acceptar, contraofertar i deixar pendent segons les regles.",
+          "introduction": "Entén la diferència entre acceptar, contraofertar i deixar pendent segons les regles.",
+          "steps": [
+            {
+              "title": "Preparar",
+              "body": "Comprova preu anunciat i mínim. L’exemple del vídeo utilitza 30 € i 27 €."
+            },
+            {
+              "title": "Configurar o revisar",
+              "body": "Simula una oferta de 20 €: el vídeo mostra una contraoferta de 28 €. Una oferta de 27 € s’accepta segons la regla il·lustrada."
+            },
+            {
+              "title": "Verificar i continuar",
+              "body": "Comprova l’historial i desactiva o corregeix si el comportament no encaixa. L’exemple no garanteix totes les versions."
+            }
+          ],
+          "notice": {
+            "text": "La presentació utilitza una interfície simulada i dades d’exemple. Els noms i la disponibilitat dels controls poden variar; verifica la configuració real abans d’activar-la."
+          }
         },
         "en": {
           "title": "",
-          "summary": "",
-          "introduction": "",
-          "steps": []
+          "summary": "Understand accepting, countering and leaving an offer pending according to your rules.",
+          "introduction": "Understand accepting, countering and leaving an offer pending according to your rules.",
+          "steps": [
+            {
+              "title": "Prepare",
+              "body": "Check asking price and floor. The video example uses €30 and €27."
+            },
+            {
+              "title": "Configure or review",
+              "body": "Simulate a €20 offer: the video shows a €28 counter. A €27 offer is accepted under the illustrated rule."
+            },
+            {
+              "title": "Verify and continue",
+              "body": "Check history and disable or correct the rule if behaviour differs. The example does not guarantee identical behaviour in every version."
+            }
+          ],
+          "notice": {
+            "text": "The presentation uses a simulated interface and sample data. Control names and availability may vary; check actual settings before enabling automation."
+          }
         },
         "fr": {
           "title": "",
-          "summary": "",
-          "introduction": "",
-          "steps": []
+          "summary": "Comprenez l’acceptation, la contre-offre et la mise en attente selon vos règles.",
+          "introduction": "Comprenez l’acceptation, la contre-offre et la mise en attente selon vos règles.",
+          "steps": [
+            {
+              "title": "Préparer",
+              "body": "Vérifiez prix affiché et minimum. La vidéo utilise 30 € et 27 €."
+            },
+            {
+              "title": "Configurer ou vérifier",
+              "body": "Simulez une offre de 20 € : la vidéo montre une contre-offre de 28 €. Une offre de 27 € est acceptée selon la règle illustrée."
+            },
+            {
+              "title": "Contrôler et continuer",
+              "body": "Contrôlez l’historique et désactivez ou corrigez si le comportement diffère. L’exemple ne garantit pas toutes les versions."
+            }
+          ],
+          "notice": {
+            "text": "La présentation utilise une interface simulée et des données d’exemple. Les libellés et la disponibilité peuvent varier ; vérifiez les réglages réels avant activation."
+          }
         }
+      },
+      "date": "2026-12-12",
+      "reading_time_minutes": 3,
+      "related": [
+        "bot-negociador",
+        "empezar-con-vinbot",
+        "reportar-incidencia"
+      ],
+      "presentation_clip": {
+        "locale": "es",
+        "start": 30,
+        "end": 39
       }
     },
     {
       "slug": "revisar-inventario-publicaciones",
       "category": "inventario-actividad",
-      "status": "draft",
+      "status": "published",
       "locales": {
         "es": {
           "title": "Cómo revisar tu inventario y publicaciones",
-          "summary": "",
-          "introduction": "",
-          "steps": []
+          "summary": "Utiliza el inventario como herramienta de conciliación entre el panel y tus prendas físicas.",
+          "introduction": "Utiliza el inventario como herramienta de conciliación entre el panel y tus prendas físicas.",
+          "steps": [
+            {
+              "title": "Preparar",
+              "body": "Selecciona una categoría o grupo de artículos y compara cantidad, estado y precio con los anuncios activos."
+            },
+            {
+              "title": "Configurar o revisar",
+              "body": "Identifica prendas sin publicar, vendidas y posibles duplicados. Comprueba cada una antes de modificar su estado."
+            },
+            {
+              "title": "Verificar y continuar",
+              "body": "Repite el control periódicamente y registra las diferencias pendientes; no prepares un envío a partir de una ficha que no has contrastado."
+            }
+          ],
+          "notice": {
+            "text": "La presentación utiliza una interfaz simulada y datos de ejemplo. Los nombres de los controles y su disponibilidad pueden variar; verifica la configuración real antes de activarla."
+          }
         },
         "ca": {
           "title": "",
-          "summary": "",
-          "introduction": "",
-          "steps": []
+          "summary": "Utilitza l’inventari per conciliar el panell i les peces físiques.",
+          "introduction": "Utilitza l’inventari per conciliar el panell i les peces físiques.",
+          "steps": [
+            {
+              "title": "Preparar",
+              "body": "Selecciona un grup i compara quantitat, estat i preu amb anuncis actius."
+            },
+            {
+              "title": "Configurar o revisar",
+              "body": "Identifica peces sense publicar, venudes i duplicats possibles. Comprova abans de modificar l’estat."
+            },
+            {
+              "title": "Verificar i continuar",
+              "body": "Repeteix el control periòdicament i registra diferències; no preparis enviaments de fitxes no contrastades."
+            }
+          ],
+          "notice": {
+            "text": "La presentació utilitza una interfície simulada i dades d’exemple. Els noms i la disponibilitat dels controls poden variar; verifica la configuració real abans d’activar-la."
+          }
         },
         "en": {
           "title": "",
-          "summary": "",
-          "introduction": "",
-          "steps": []
+          "summary": "Use inventory to reconcile the dashboard with physical garments.",
+          "introduction": "Use inventory to reconcile the dashboard with physical garments.",
+          "steps": [
+            {
+              "title": "Prepare",
+              "body": "Select a group and compare quantity, status and price with active listings."
+            },
+            {
+              "title": "Configure or review",
+              "body": "Identify unpublished and sold items and possible duplicates. Check each before changing status."
+            },
+            {
+              "title": "Verify and continue",
+              "body": "Repeat checks periodically and track unresolved discrepancies; do not ship from an unverified listing."
+            }
+          ],
+          "notice": {
+            "text": "The presentation uses a simulated interface and sample data. Control names and availability may vary; check actual settings before enabling automation."
+          }
         },
         "fr": {
           "title": "",
-          "summary": "",
-          "introduction": "",
-          "steps": []
+          "summary": "Utilisez l’inventaire pour rapprocher le tableau de bord des vêtements physiques.",
+          "introduction": "Utilisez l’inventaire pour rapprocher le tableau de bord des vêtements physiques.",
+          "steps": [
+            {
+              "title": "Préparer",
+              "body": "Sélectionnez un groupe et comparez quantités, états et prix aux annonces actives."
+            },
+            {
+              "title": "Configurer ou vérifier",
+              "body": "Identifiez articles non publiés, vendus et doublons possibles. Vérifiez chacun avant modification."
+            },
+            {
+              "title": "Contrôler et continuer",
+              "body": "Répétez le contrôle régulièrement et notez les écarts ; ne préparez pas un envoi à partir d’une fiche non vérifiée."
+            }
+          ],
+          "notice": {
+            "text": "La présentation utilise une interface simulée et des données d’exemple. Les libellés et la disponibilité peuvent varier ; vérifiez les réglages réels avant activation."
+          }
         }
+      },
+      "date": "2026-12-12",
+      "reading_time_minutes": 3,
+      "related": [
+        "inventario",
+        "empezar-con-vinbot",
+        "reportar-incidencia"
+      ],
+      "presentation_clip": {
+        "locale": "es",
+        "start": 120,
+        "end": 128
       }
     },
     {
       "slug": "estados-articulos",
       "category": "inventario-actividad",
-      "status": "draft",
+      "status": "published",
       "locales": {
         "es": {
           "title": "Qué significan los estados de tus artículos",
-          "summary": "",
-          "introduction": "",
-          "steps": []
+          "summary": "Comprende los estados de tus artículos para saber qué tareas están pendientes. La demo muestra borradores y publicaciones progresivas; los nombres reales pueden variar.",
+          "introduction": "Comprende los estados de tus artículos para saber qué tareas están pendientes. La demo muestra borradores y publicaciones progresivas; los nombres reales pueden variar.",
+          "steps": [
+            {
+              "title": "Preparar",
+              "body": "Un borrador está preparado pero todavía no está publicado; un artículo activo aparece a la venta. Revisa disponibilidad antes de publicarlo."
+            },
+            {
+              "title": "Configurar o revisar",
+              "body": "Un artículo vendido o reservado requiere verificar el pedido antes de volver a ofrecerlo. Un error o estado pendiente requiere revisar la causa."
+            },
+            {
+              "title": "Verificar y continuar",
+              "body": "Compara siempre el estado del panel con el de Vinted y con tu stock físico. Corrige diferencias antes de volver a ejecutar una acción."
+            }
+          ],
+          "notice": {
+            "text": "La presentación utiliza una interfaz simulada y datos de ejemplo. Los nombres de los controles y su disponibilidad pueden variar; verifica la configuración real antes de activarla."
+          }
         },
         "ca": {
           "title": "",
-          "summary": "",
-          "introduction": "",
-          "steps": []
+          "summary": "Entén els estats dels articles. La demo mostra esborranys i publicacions progressives; els noms poden variar.",
+          "introduction": "Entén els estats dels articles. La demo mostra esborranys i publicacions progressives; els noms poden variar.",
+          "steps": [
+            {
+              "title": "Preparar",
+              "body": "Un esborrany està preparat però no publicat; un article actiu està a la venda. Comprova disponibilitat."
+            },
+            {
+              "title": "Configurar o revisar",
+              "body": "Un article venut o reservat requereix verificar la comanda abans de tornar-lo a oferir. Un error o pendent requereix revisar la causa."
+            },
+            {
+              "title": "Verificar i continuar",
+              "body": "Compara l’estat del panell amb Vinted i l’estoc físic. Corregeix diferències abans de repetir una acció."
+            }
+          ],
+          "notice": {
+            "text": "La presentació utilitza una interfície simulada i dades d’exemple. Els noms i la disponibilitat dels controls poden variar; verifica la configuració real abans d’activar-la."
+          }
         },
         "en": {
           "title": "",
-          "summary": "",
-          "introduction": "",
-          "steps": []
+          "summary": "Understand item statuses and outstanding tasks. The demo shows drafts and gradual publication; actual labels may differ.",
+          "introduction": "Understand item statuses and outstanding tasks. The demo shows drafts and gradual publication; actual labels may differ.",
+          "steps": [
+            {
+              "title": "Prepare",
+              "body": "A draft is prepared but not published; an active item is listed for sale. Verify availability."
+            },
+            {
+              "title": "Configure or review",
+              "body": "Sold or reserved items require order checks before any new offer. An error or pending state requires investigating the cause."
+            },
+            {
+              "title": "Verify and continue",
+              "body": "Compare dashboard status with Vinted and physical stock. Resolve differences before repeating an action."
+            }
+          ],
+          "notice": {
+            "text": "The presentation uses a simulated interface and sample data. Control names and availability may vary; check actual settings before enabling automation."
+          }
         },
         "fr": {
           "title": "",
-          "summary": "",
-          "introduction": "",
-          "steps": []
+          "summary": "Comprenez les états d’articles et tâches en attente. La démo montre brouillons et publication progressive ; les libellés peuvent varier.",
+          "introduction": "Comprenez les états d’articles et tâches en attente. La démo montre brouillons et publication progressive ; les libellés peuvent varier.",
+          "steps": [
+            {
+              "title": "Préparer",
+              "body": "Un brouillon est préparé mais non publié ; un article actif est en vente. Vérifiez sa disponibilité."
+            },
+            {
+              "title": "Configurer ou vérifier",
+              "body": "Un article vendu ou réservé exige de vérifier la commande avant toute nouvelle offre. Une erreur ou attente exige d’en comprendre la cause."
+            },
+            {
+              "title": "Contrôler et continuer",
+              "body": "Comparez l’état du tableau de bord à Vinted et au stock physique. Corrigez les écarts avant de répéter une action."
+            }
+          ],
+          "notice": {
+            "text": "La présentation utilise une interface simulée et des données d’exemple. Les libellés et la disponibilité peuvent varier ; vérifiez les réglages réels avant activation."
+          }
         }
+      },
+      "date": "2026-12-12",
+      "reading_time_minutes": 3,
+      "related": [
+        "inventario",
+        "empezar-con-vinbot",
+        "reportar-incidencia"
+      ],
+      "presentation_clip": {
+        "locale": "es",
+        "start": 120,
+        "end": 128
       }
     },
     {
       "slug": "preguntas-frecuentes-vinbot",
       "category": "ayuda-y-preguntas",
-      "status": "draft",
+      "status": "published",
       "locales": {
         "es": {
           "title": "Preguntas frecuentes sobre Vinbot",
-          "summary": "",
-          "introduction": "",
-          "steps": []
+          "summary": "Resuelve las dudas habituales sobre la prueba, los planes y las automatizaciones antes de empezar.",
+          "introduction": "Resuelve las dudas habituales sobre la prueba, los planes y las automatizaciones antes de empezar.",
+          "steps": [
+            {
+              "title": "Preparar",
+              "body": "La prueba anunciada dura siete días sin tarjeta. Consulta los planes en la web: Básico, Pro y Enterprise tienen límites y funciones diferentes."
+            },
+            {
+              "title": "Configurar o revisar",
+              "body": "Vinbot es independiente de Vinted. Revisa las normas aplicables y supervisa los resultados; no garantiza ventas ni ausencia de restricciones."
+            },
+            {
+              "title": "Verificar y continuar",
+              "body": "Gestiona la suscripción desde tu cuenta y consulta las condiciones legales. Si una función no aparece, comprueba el plan y contacta con soporte."
+            }
+          ],
+          "notice": {
+            "text": "La presentación utiliza una interfaz simulada y datos de ejemplo. Los nombres de los controles y su disponibilidad pueden variar; verifica la configuración real antes de activarla."
+          }
         },
         "ca": {
           "title": "",
-          "summary": "",
-          "introduction": "",
-          "steps": []
+          "summary": "Resol dubtes sobre prova, plans i automatitzacions abans de començar.",
+          "introduction": "Resol dubtes sobre prova, plans i automatitzacions abans de començar.",
+          "steps": [
+            {
+              "title": "Preparar",
+              "body": "La prova anunciada dura set dies sense targeta. Consulta Bàsic, Pro i Enterprise: tenen límits i funcions diferents."
+            },
+            {
+              "title": "Configurar o revisar",
+              "body": "Vinbot és independent de Vinted. Revisa normes i supervisa resultats; no garanteix vendes ni absència de restriccions."
+            },
+            {
+              "title": "Verificar i continuar",
+              "body": "Gestiona la subscripció al compte i consulta condicions legals. Si una funció no apareix, comprova pla i contacta suport."
+            }
+          ],
+          "notice": {
+            "text": "La presentació utilitza una interfície simulada i dades d’exemple. Els noms i la disponibilitat dels controls poden variar; verifica la configuració real abans d’activar-la."
+          }
         },
         "en": {
           "title": "",
-          "summary": "",
-          "introduction": "",
-          "steps": []
+          "summary": "Resolve common trial, plan and automation questions before starting.",
+          "introduction": "Resolve common trial, plan and automation questions before starting.",
+          "steps": [
+            {
+              "title": "Prepare",
+              "body": "The advertised trial lasts seven days without a card. Check Basic, Pro and Enterprise on the website; features and limits differ."
+            },
+            {
+              "title": "Configure or review",
+              "body": "Vinbot is independent of Vinted. Review applicable rules and supervise results; sales and absence of restrictions are not guaranteed."
+            },
+            {
+              "title": "Verify and continue",
+              "body": "Manage subscriptions in your account and consult legal terms. If a feature is missing, check your plan and contact support."
+            }
+          ],
+          "notice": {
+            "text": "The presentation uses a simulated interface and sample data. Control names and availability may vary; check actual settings before enabling automation."
+          }
         },
         "fr": {
           "title": "",
-          "summary": "",
-          "introduction": "",
-          "steps": []
+          "summary": "Résolvez les questions sur l’essai, les formules et l’automatisation avant de commencer.",
+          "introduction": "Résolvez les questions sur l’essai, les formules et l’automatisation avant de commencer.",
+          "steps": [
+            {
+              "title": "Préparer",
+              "body": "L’essai annoncé dure sept jours sans carte. Consultez Basic, Pro et Enterprise : fonctions et limites diffèrent."
+            },
+            {
+              "title": "Configurer ou vérifier",
+              "body": "Vinbot est indépendant de Vinted. Consultez les règles et surveillez les résultats ; aucune vente ni absence de restriction n’est garantie."
+            },
+            {
+              "title": "Contrôler et continuer",
+              "body": "Gérez l’abonnement dans votre compte et consultez les conditions. Si une fonction manque, vérifiez la formule et contactez l’assistance."
+            }
+          ],
+          "notice": {
+            "text": "La présentation utilise une interface simulée et des données d’exemple. Les libellés et la disponibilité peuvent varier ; vérifiez les réglages réels avant activation."
+          }
         }
+      },
+      "date": "2026-12-12",
+      "reading_time_minutes": 3,
+      "related": [
+        "empezar-con-vinbot",
+        "reportar-incidencia"
+      ],
+      "presentation_clip": {
+        "locale": "es",
+        "start": 15,
+        "end": 25
       }
     },
     {
       "slug": "reportar-incidencia",
       "category": "ayuda-y-preguntas",
-      "status": "draft",
+      "status": "published",
       "locales": {
         "es": {
           "title": "Cómo reportar una incidencia",
-          "summary": "",
-          "introduction": "",
-          "steps": []
+          "summary": "Ayuda al soporte a reproducir un problema sin compartir información sensible.",
+          "introduction": "Ayuda al soporte a reproducir un problema sin compartir información sensible.",
+          "steps": [
+            {
+              "title": "Preparar",
+              "body": "Anota fecha, hora, función, dispositivo, navegador y qué esperabas que ocurriera. Indica los pasos que llevaron al error."
+            },
+            {
+              "title": "Configurar o revisar",
+              "body": "Incluye una captura con datos personales ocultos o copia el mensaje de error. No envíes contraseñas, códigos de sesión, tarjetas ni claves API."
+            },
+            {
+              "title": "Verificar y continuar",
+              "body": "Envía la descripción a pol@vinbot.app. Si la operación afecta a un pedido o cuenta, comprueba el estado en Vinted y evita repetirla hasta aclarar la incidencia."
+            }
+          ]
         },
         "ca": {
           "title": "",
-          "summary": "",
-          "introduction": "",
-          "steps": []
+          "summary": "Ajuda el suport a reproduir un problema sense compartir informació sensible.",
+          "introduction": "Ajuda el suport a reproduir un problema sense compartir informació sensible.",
+          "steps": [
+            {
+              "title": "Preparar",
+              "body": "Anota data, hora, funció, dispositiu, navegador i resultat esperat. Indica els passos que han portat a l’error."
+            },
+            {
+              "title": "Configurar o revisar",
+              "body": "Inclou captura amb dades personals ocultes o el missatge d’error. No enviïs contrasenyes, codis de sessió, targetes ni claus API."
+            },
+            {
+              "title": "Verificar i continuar",
+              "body": "Envia la descripció a pol@vinbot.app. Si afecta comanda o compte, comprova l’estat a Vinted i evita repetir fins a aclarir-ho."
+            }
+          ]
         },
         "en": {
           "title": "",
-          "summary": "",
-          "introduction": "",
-          "steps": []
+          "summary": "Help support reproduce an issue without sharing sensitive information.",
+          "introduction": "Help support reproduce an issue without sharing sensitive information.",
+          "steps": [
+            {
+              "title": "Prepare",
+              "body": "Note date, time, feature, device, browser and expected result. Describe the steps leading to the error."
+            },
+            {
+              "title": "Configure or review",
+              "body": "Include a screenshot with personal details hidden or the error message. Never send passwords, session codes, card details or API keys."
+            },
+            {
+              "title": "Verify and continue",
+              "body": "Email pol@vinbot.app. If an order or account is affected, check Vinted status and avoid repeating the action until clarified."
+            }
+          ]
         },
         "fr": {
           "title": "",
-          "summary": "",
-          "introduction": "",
-          "steps": []
+          "summary": "Aidez l’assistance à reproduire un problème sans transmettre de données sensibles.",
+          "introduction": "Aidez l’assistance à reproduire un problème sans transmettre de données sensibles.",
+          "steps": [
+            {
+              "title": "Préparer",
+              "body": "Notez date, heure, fonction, appareil, navigateur et résultat attendu. Décrivez les étapes menant à l’erreur."
+            },
+            {
+              "title": "Configurer ou vérifier",
+              "body": "Ajoutez une capture aux données masquées ou le message d’erreur. N’envoyez jamais mots de passe, codes de session, cartes ou clés API."
+            },
+            {
+              "title": "Contrôler et continuer",
+              "body": "Envoyez à pol@vinbot.app. Si une commande ou un compte est concerné, vérifiez l’état sur Vinted et évitez de répéter l’action avant clarification."
+            }
+          ]
         }
-      }
+      },
+      "date": "2026-12-12",
+      "reading_time_minutes": 3,
+      "related": [
+        "empezar-con-vinbot"
+      ]
     },
     {
       "slug": "bot-negociador",
@@ -1115,10 +2035,18 @@
             {
               "title": "Comprobar el resultado",
               "body": "Revisa las negociaciones y ajusta las reglas según el resultado."
+            },
+            {
+              "title": "Ejemplo práctico",
+              "body": "En la demostración, un artículo de 30 € tiene un mínimo de 27 €: una oferta de 20 € recibe una contraoferta de 28 €, y una de 27 € se acepta. El mínimo no es el precio inicial, sino el límite que no quieres rebasar."
+            },
+            {
+              "title": "Comprueba el resultado",
+              "body": "Empieza con un solo artículo. Calcula el mínimo a partir del coste, gastos y beneficio deseado; revisa las ofertas aceptadas y contraofertas. Si el resultado no encaja, ajusta las reglas o desactiva la automatización."
             }
           ],
           "notice": {
-            "text": "Guía funcional basada en el catálogo actual. Los nombres de los controles pueden variar según la versión de la aplicación."
+            "text": "La presentación utiliza una interfaz simulada y datos de ejemplo. Los nombres de los controles y su disponibilidad pueden variar; verifica la configuración real antes de activarla."
           },
           "screenshots": [
             {
@@ -1143,10 +2071,18 @@
             {
               "title": "Comprovar el resultat",
               "body": "Revisa les negociacions i ajusta les regles segons el resultat."
+            },
+            {
+              "title": "Exemple pràctic",
+              "body": "A la demostració, un article de 30 € té un mínim de 27 €: una oferta de 20 € rep una contraoferta de 28 €, i una de 27 € s’accepta. El mínim no és el preu inicial, sinó el límit que no vols traspassar."
+            },
+            {
+              "title": "Comprova el resultat",
+              "body": "Comença amb un sol article. Calcula el mínim a partir del cost, les despeses i el benefici desitjat; revisa les ofertes acceptades i contraofertes. Si no encaixen, ajusta les regles o desactiva l’automatització."
             }
           ],
           "notice": {
-            "text": "Guia funcional basada en el catàleg actual. Els noms dels controls poden variar segons la versió de l’aplicació."
+            "text": "La presentació utilitza una interfície simulada i dades d’exemple. Els noms i la disponibilitat dels controls poden variar; verifica la configuració real abans d’activar-la."
           },
           "screenshots": [
             {
@@ -1171,10 +2107,18 @@
             {
               "title": "Check the result",
               "body": "Review negotiations and adjust your rules based on the outcome."
+            },
+            {
+              "title": "Practical example",
+              "body": "In the demo, a €30 listing has a €27 floor: a €20 offer receives a €28 counteroffer, while €27 is accepted. The floor is your lower limit, not the asking price."
+            },
+            {
+              "title": "Check the result",
+              "body": "Start with one item. Calculate your floor from cost, expenses and target profit; review accepted offers and counters. Adjust rules or turn automation off if the result is unsuitable."
             }
           ],
           "notice": {
-            "text": "Feature guide based on the current catalogue. Control labels may vary by app version."
+            "text": "The presentation uses a simulated interface and sample data. Control names and availability may vary; check actual settings before enabling automation."
           },
           "screenshots": [
             {
@@ -1199,10 +2143,18 @@
             {
               "title": "Contrôler le résultat",
               "body": "Examinez les négociations et ajustez vos règles."
+            },
+            {
+              "title": "Exemple pratique",
+              "body": "Dans la démonstration, un article à 30 € a un minimum de 27 € : une offre de 20 € reçoit une contre-offre de 28 €, et 27 € est accepté. Le minimum est votre limite, pas le prix affiché."
+            },
+            {
+              "title": "Contrôlez le résultat",
+              "body": "Commencez avec un article. Calculez le minimum à partir des coûts et du bénéfice souhaité ; vérifiez les offres acceptées et les contre-offres. Modifiez les règles ou désactivez l’automatisation si nécessaire."
             }
           ],
           "notice": {
-            "text": "Guide fonctionnel basé sur le catalogue actuel. Les libellés des commandes peuvent varier selon la version."
+            "text": "La présentation utilise une interface simulée et des données d’exemple. Les libellés et la disponibilité peuvent varier ; vérifiez les réglages réels avant activation."
           },
           "screenshots": [
             {
@@ -1211,7 +2163,14 @@
             }
           ]
         }
-      }
+      },
+      "presentation_clip": {
+        "locale": "es",
+        "start": 30,
+        "end": 39
+      },
+      "reading_time_minutes": 4,
+      "date": "2026-12-12"
     },
     {
       "slug": "ia-respuestas",
@@ -1239,10 +2198,18 @@
             {
               "title": "Comprobar el resultado",
               "body": "Atiende personalmente las preguntas que la IA no pueda resolver."
+            },
+            {
+              "title": "Ejemplo práctico",
+              "body": "La IA utiliza la información del anuncio. En el vídeo responde que una sudadera es talla M y está en muy buen estado. Completa previamente talla, medidas, defectos y condiciones de envío con datos verificados."
+            },
+            {
+              "title": "Comprueba el resultado",
+              "body": "Comprueba el historial de respuestas. Si alguien pide una foto de la etiqueta, una medida que falta o información que no conoces, responde tú; no permitas que la IA invente detalles."
             }
           ],
           "notice": {
-            "text": "Guía funcional basada en el catálogo actual. Los nombres de los controles pueden variar según la versión de la aplicación."
+            "text": "La presentación utiliza una interfaz simulada y datos de ejemplo. Los nombres de los controles y su disponibilidad pueden variar; verifica la configuración real antes de activarla."
           }
         },
         "ca": {
@@ -1261,10 +2228,18 @@
             {
               "title": "Comprovar el resultat",
               "body": "Atén personalment les preguntes que la IA no pugui resoldre."
+            },
+            {
+              "title": "Exemple pràctic",
+              "body": "La IA utilitza la informació de l’anunci. Al vídeo respon que una dessuadora és talla M i està en molt bon estat. Completa abans talla, mides, defectes i condicions d’enviament amb dades verificades."
+            },
+            {
+              "title": "Comprova el resultat",
+              "body": "Comprova l’historial. Si algú demana una foto de l’etiqueta, una mida que falta o informació que no coneixes, respon tu; no permetis que la IA inventi dades."
             }
           ],
           "notice": {
-            "text": "Guia funcional basada en el catàleg actual. Els noms dels controls poden variar segons la versió de l’aplicació."
+            "text": "La presentació utilitza una interfície simulada i dades d’exemple. Els noms i la disponibilitat dels controls poden variar; verifica la configuració real abans d’activar-la."
           }
         },
         "en": {
@@ -1283,10 +2258,18 @@
             {
               "title": "Check the result",
               "body": "Handle questions the AI cannot answer yourself."
+            },
+            {
+              "title": "Practical example",
+              "body": "AI uses listing information. In the demo it answers that a hoodie is size M and in very good condition. First provide verified size, measurements, flaws and shipping details."
+            },
+            {
+              "title": "Check the result",
+              "body": "Check reply history. If a buyer asks for a label photo, a missing measurement or unknown information, answer yourself; do not let AI invent details."
             }
           ],
           "notice": {
-            "text": "Feature guide based on the current catalogue. Control labels may vary by app version."
+            "text": "The presentation uses a simulated interface and sample data. Control names and availability may vary; check actual settings before enabling automation."
           }
         },
         "fr": {
@@ -1305,13 +2288,28 @@
             {
               "title": "Contrôler le résultat",
               "body": "Traitez personnellement les questions que l’IA ne peut résoudre."
+            },
+            {
+              "title": "Exemple pratique",
+              "body": "L’IA utilise les informations de l’annonce. Dans la vidéo, elle indique une taille M et un très bon état. Renseignez au préalable taille, mesures, défauts et modalités d’envoi vérifiés."
+            },
+            {
+              "title": "Contrôlez le résultat",
+              "body": "Consultez les réponses. Si un acheteur demande une photo de l’étiquette, une mesure manquante ou une information inconnue, répondez vous-même ; ne laissez pas l’IA inventer."
             }
           ],
           "notice": {
-            "text": "Guide fonctionnel basé sur le catalogue actuel. Les libellés des commandes peuvent varier selon la version."
+            "text": "La présentation utilise une interface simulée et des données d’exemple. Les libellés et la disponibilité peuvent varier ; vérifiez les réglages réels avant activation."
           }
         }
-      }
+      },
+      "presentation_clip": {
+        "locale": "es",
+        "start": 40,
+        "end": 54
+      },
+      "reading_time_minutes": 4,
+      "date": "2026-12-12"
     },
     {
       "slug": "ofertas-favoritos",
@@ -1339,10 +2337,18 @@
             {
               "title": "Comprobar el resultado",
               "body": "Revisa las respuestas y evita mensajes insistentes o repetidos."
+            },
+            {
+              "title": "Ejemplo práctico",
+              "body": "La presentación muestra ofertas del 10 % o 15 % y una propuesta conjunta cuando un comprador guarda varios artículos: tres prendas por 54 € en vez de 64 €. Son ejemplos, no descuentos obligatorios."
+            },
+            {
+              "title": "Comprueba el resultado",
+              "body": "Calcula el precio final de cada oferta antes de activarla. Comprueba que un lote no reduce tu beneficio por debajo de lo previsto y revisa las ofertas pendientes sin repetir mensajes innecesarios."
             }
           ],
           "notice": {
-            "text": "Guía funcional basada en el catálogo actual. Los nombres de los controles pueden variar según la versión de la aplicación."
+            "text": "La presentación utiliza una interfaz simulada y datos de ejemplo. Los nombres de los controles y su disponibilidad pueden variar; verifica la configuración real antes de activarla."
           },
           "screenshots": [
             {
@@ -1367,10 +2373,18 @@
             {
               "title": "Comprovar el resultat",
               "body": "Revisa les respostes i evita missatges insistents o repetits."
+            },
+            {
+              "title": "Exemple pràctic",
+              "body": "La presentació mostra ofertes del 10 % o 15 % i una proposta conjunta quan un comprador desa diversos articles: tres peces per 54 € en lloc de 64 €. Són exemples, no descomptes obligatoris."
+            },
+            {
+              "title": "Comprova el resultat",
+              "body": "Calcula el preu final abans d’activar una oferta. Comprova que el lot no redueixi el benefici per sota del previst i revisa les ofertes pendents sense repetir missatges innecessaris."
             }
           ],
           "notice": {
-            "text": "Guia funcional basada en el catàleg actual. Els noms dels controls poden variar segons la versió de l’aplicació."
+            "text": "La presentació utilitza una interfície simulada i dades d’exemple. Els noms i la disponibilitat dels controls poden variar; verifica la configuració real abans d’activar-la."
           },
           "screenshots": [
             {
@@ -1395,10 +2409,18 @@
             {
               "title": "Check the result",
               "body": "Review replies and avoid repeated or intrusive messages."
+            },
+            {
+              "title": "Practical example",
+              "body": "The presentation shows 10% or 15% offers and a bundle proposal when one buyer saves several items: three garments for €54 instead of €64. These are examples, not required discounts."
+            },
+            {
+              "title": "Check the result",
+              "body": "Calculate the final price before enabling an offer. Check that bundle discounts preserve your margin and review pending offers without unnecessary repeated messages."
             }
           ],
           "notice": {
-            "text": "Feature guide based on the current catalogue. Control labels may vary by app version."
+            "text": "The presentation uses a simulated interface and sample data. Control names and availability may vary; check actual settings before enabling automation."
           },
           "screenshots": [
             {
@@ -1423,10 +2445,18 @@
             {
               "title": "Contrôler le résultat",
               "body": "Examinez les réponses et évitez les messages insistants."
+            },
+            {
+              "title": "Exemple pratique",
+              "body": "La présentation montre des offres de 10 % ou 15 % et une proposition groupée si un acheteur ajoute plusieurs articles aux favoris : trois vêtements à 54 € au lieu de 64 €. Ce sont des exemples."
+            },
+            {
+              "title": "Contrôlez le résultat",
+              "body": "Calculez le prix final avant activation. Vérifiez que le lot préserve votre marge et consultez les offres en attente sans messages répétés inutiles."
             }
           ],
           "notice": {
-            "text": "Guide fonctionnel basé sur le catalogue actuel. Les libellés des commandes peuvent varier selon la version."
+            "text": "La présentation utilise une interface simulée et des données d’exemple. Les libellés et la disponibilité peuvent varier ; vérifiez les réglages réels avant activation."
           },
           "screenshots": [
             {
@@ -1435,7 +2465,14 @@
             }
           ]
         }
-      }
+      },
+      "presentation_clip": {
+        "locale": "es",
+        "start": 55,
+        "end": 66
+      },
+      "reading_time_minutes": 4,
+      "date": "2026-12-12"
     },
     {
       "slug": "seguimiento-chats",
@@ -1463,10 +2500,18 @@
             {
               "title": "Comprobar el resultado",
               "body": "Comprueba las respuestas y no insistas si no hay interés."
+            },
+            {
+              "title": "Ejemplo práctico",
+              "body": "El capítulo muestra un único recordatorio en el momento oportuno. Selecciona conversaciones comerciales que quedaron sin respuesta, no todos los chats del armario."
+            },
+            {
+              "title": "Comprueba el resultado",
+              "body": "Ejemplo: «Hola, ¿te queda alguna duda sobre la prenda?». Si ya hay respuesta, rechazo, venta cerrada o petición de no contactar, no envíes el recordatorio. Revisa las conversaciones antes de ampliar el uso."
             }
           ],
           "notice": {
-            "text": "Guía funcional basada en el catálogo actual. Los nombres de los controles pueden variar según la versión de la aplicación."
+            "text": "La presentación utiliza una interfaz simulada y datos de ejemplo. Los nombres de los controles y su disponibilidad pueden variar; verifica la configuración real antes de activarla."
           }
         },
         "ca": {
@@ -1485,10 +2530,18 @@
             {
               "title": "Comprovar el resultat",
               "body": "Comprova les respostes i no insisteixis si no hi ha interès."
+            },
+            {
+              "title": "Exemple pràctic",
+              "body": "El capítol mostra un únic recordatori en el moment oportú. Selecciona converses comercials sense resposta, no tots els xats de l’armari."
+            },
+            {
+              "title": "Comprova el resultat",
+              "body": "Exemple: «Hola, et queda algun dubte sobre la peça?». Si hi ha resposta, rebuig, venda tancada o petició de no contactar, no enviïs el recordatori. Revisa les converses abans d’ampliar l’ús."
             }
           ],
           "notice": {
-            "text": "Guia funcional basada en el catàleg actual. Els noms dels controls poden variar segons la versió de l’aplicació."
+            "text": "La presentació utilitza una interfície simulada i dades d’exemple. Els noms i la disponibilitat dels controls poden variar; verifica la configuració real abans d’activar-la."
           }
         },
         "en": {
@@ -1507,10 +2560,18 @@
             {
               "title": "Check the result",
               "body": "Check replies and stop if there is no interest."
+            },
+            {
+              "title": "Practical example",
+              "body": "The chapter shows a single timely reminder. Select sales conversations left unanswered, rather than every wardrobe chat."
+            },
+            {
+              "title": "Check the result",
+              "body": "Example: ‘Hi, do you have any other questions about the item?’ Do not send it after a reply, rejection, completed sale or opt-out. Review chats before expanding usage."
             }
           ],
           "notice": {
-            "text": "Feature guide based on the current catalogue. Control labels may vary by app version."
+            "text": "The presentation uses a simulated interface and sample data. Control names and availability may vary; check actual settings before enabling automation."
           }
         },
         "fr": {
@@ -1529,13 +2590,28 @@
             {
               "title": "Contrôler le résultat",
               "body": "Vérifiez les réponses et n’insistez pas en l’absence d’intérêt."
+            },
+            {
+              "title": "Exemple pratique",
+              "body": "Le chapitre montre un seul rappel au bon moment. Sélectionnez les conversations commerciales restées sans réponse, pas tous les échanges."
+            },
+            {
+              "title": "Contrôlez le résultat",
+              "body": "Exemple : « Bonjour, avez-vous encore une question sur l’article ? ». N’envoyez pas de rappel après une réponse, un refus, une vente conclue ou une demande d’arrêt."
             }
           ],
           "notice": {
-            "text": "Guide fonctionnel basé sur le catalogue actuel. Les libellés des commandes peuvent varier selon la version."
+            "text": "La présentation utilise une interface simulée et des données d’exemple. Les libellés et la disponibilité peuvent varier ; vérifiez les réglages réels avant activation."
           }
         }
-      }
+      },
+      "presentation_clip": {
+        "locale": "es",
+        "start": 66,
+        "end": 74
+      },
+      "reading_time_minutes": 4,
+      "date": "2026-12-12"
     },
     {
       "slug": "atencion-posventa",
@@ -1563,10 +2639,18 @@
             {
               "title": "Comprobar el resultado",
               "body": "Revisa cuándo corresponde cada mensaje y corrige incidencias manualmente."
+            },
+            {
+              "title": "Ejemplo práctico",
+              "body": "En la demo, Mensajes automáticos incluye agradecimiento tras la venta, envío preparado y pedido entregado, con activadores independientes. Redacta cada mensaje de acuerdo con el estado real del pedido."
+            },
+            {
+              "title": "Comprueba el resultado",
+              "body": "Prueba los textos con una venta de ejemplo: agradece la compra, comunica el envío solo cuando esté preparado y espera la entrega confirmada. Si hay una incidencia, gestiona la conversación personalmente."
             }
           ],
           "notice": {
-            "text": "Guía funcional basada en el catálogo actual. Los nombres de los controles pueden variar según la versión de la aplicación."
+            "text": "La presentación utiliza una interfaz simulada y datos de ejemplo. Los nombres de los controles y su disponibilidad pueden variar; verifica la configuración real antes de activarla."
           }
         },
         "ca": {
@@ -1585,10 +2669,18 @@
             {
               "title": "Comprovar el resultat",
               "body": "Revisa quan correspon cada missatge i resol incidències manualment."
+            },
+            {
+              "title": "Exemple pràctic",
+              "body": "A la demo, Missatges automàtics inclou agraïment després de la venda, enviament preparat i comanda lliurada, amb activadors independents. Redacta cada text segons l’estat real."
+            },
+            {
+              "title": "Comprova el resultat",
+              "body": "Prova els textos amb una venda d’exemple: agraeix la compra, comunica l’enviament només quan estigui preparat i espera el lliurament confirmat. Gestiona les incidències personalment."
             }
           ],
           "notice": {
-            "text": "Guia funcional basada en el catàleg actual. Els noms dels controls poden variar segons la versió de l’aplicació."
+            "text": "La presentació utilitza una interfície simulada i dades d’exemple. Els noms i la disponibilitat dels controls poden variar; verifica la configuració real abans d’activar-la."
           }
         },
         "en": {
@@ -1607,10 +2699,18 @@
             {
               "title": "Check the result",
               "body": "Review when each message applies and handle exceptions manually."
+            },
+            {
+              "title": "Practical example",
+              "body": "In the demo, automatic messages include purchase thanks, shipment prepared and order delivered, with separate switches. Write each message for the actual order status."
+            },
+            {
+              "title": "Check the result",
+              "body": "Test wording against an example sale: thank the buyer, announce shipping only when prepared and wait for confirmed delivery. Handle exceptions personally."
             }
           ],
           "notice": {
-            "text": "Feature guide based on the current catalogue. Control labels may vary by app version."
+            "text": "The presentation uses a simulated interface and sample data. Control names and availability may vary; check actual settings before enabling automation."
           }
         },
         "fr": {
@@ -1629,13 +2729,28 @@
             {
               "title": "Contrôler le résultat",
               "body": "Vérifiez quand chaque message s’applique et gérez les incidents manuellement."
+            },
+            {
+              "title": "Exemple pratique",
+              "body": "Dans la démo, les messages automatiques comprennent le remerciement, l’envoi préparé et la livraison, avec des interrupteurs distincts. Adaptez chaque texte à l’état réel."
+            },
+            {
+              "title": "Contrôlez le résultat",
+              "body": "Testez les textes sur une vente type : remerciez, annoncez l’envoi seulement lorsqu’il est prêt et attendez la livraison confirmée. Gérez les incidents personnellement."
             }
           ],
           "notice": {
-            "text": "Guide fonctionnel basé sur le catalogue actuel. Les libellés des commandes peuvent varier selon la version."
+            "text": "La présentation utilise une interface simulée et des données d’exemple. Les libellés et la disponibilité peuvent varier ; vérifiez les réglages réels avant activation."
           }
         }
-      }
+      },
+      "presentation_clip": {
+        "locale": "es",
+        "start": 75,
+        "end": 84
+      },
+      "reading_time_minutes": 4,
+      "date": "2026-12-12"
     },
     {
       "slug": "anuncios-ia",
@@ -1663,10 +2778,18 @@
             {
               "title": "Comprobar el resultado",
               "body": "Corrige cualquier dato no verificable antes de publicar."
+            },
+            {
+              "title": "Ejemplo práctico",
+              "body": "En el capítulo Nuevo anuncio, se cargan fotografías y aparecen campos de título, marca, talla, estado, colores y descripción. Básico admite 30 anuncios con IA al mes; Pro y Enterprise, ilimitados según el catálogo actual."
+            },
+            {
+              "title": "Comprueba el resultado",
+              "body": "Usa fotos de frente, espalda, etiqueta y defectos. Contrasta cada campo generado con la prenda; comprueba el precio y revisa los requisitos de Vinted. Guarda como borrador o publica solo cuando todos los datos sean correctos."
             }
           ],
           "notice": {
-            "text": "Guía funcional basada en el catálogo actual. Los nombres de los controles pueden variar según la versión de la aplicación."
+            "text": "La presentación utiliza una interfaz simulada y datos de ejemplo. Los nombres de los controles y su disponibilidad pueden variar; verifica la configuración real antes de activarla."
           },
           "screenshots": [
             {
@@ -1691,10 +2814,18 @@
             {
               "title": "Comprovar el resultat",
               "body": "Corregeix qualsevol dada no verificable abans de publicar."
+            },
+            {
+              "title": "Exemple pràctic",
+              "body": "Al capítol Nou anunci es carreguen fotos i apareixen títol, marca, talla, estat, colors i descripció. Bàsic admet 30 anuncis amb IA al mes; Pro i Enterprise, il·limitats segons el catàleg."
+            },
+            {
+              "title": "Comprova el resultat",
+              "body": "Fes fotos de davant, darrere, etiqueta i defectes. Contrasta cada camp amb la peça; comprova el preu i els requisits de Vinted. Desa l’esborrany o publica només quan tot sigui correcte."
             }
           ],
           "notice": {
-            "text": "Guia funcional basada en el catàleg actual. Els noms dels controls poden variar segons la versió de l’aplicació."
+            "text": "La presentació utilitza una interfície simulada i dades d’exemple. Els noms i la disponibilitat dels controls poden variar; verifica la configuració real abans d’activar-la."
           },
           "screenshots": [
             {
@@ -1719,10 +2850,18 @@
             {
               "title": "Check the result",
               "body": "Correct any unverifiable information before publishing."
+            },
+            {
+              "title": "Practical example",
+              "body": "The New listing chapter shows photos and fields for title, brand, size, condition, colours and description. Basic includes 30 AI listings per month; Pro and Enterprise are unlimited according to the current catalogue."
+            },
+            {
+              "title": "Check the result",
+              "body": "Use front, back, label and flaw photos. Verify every generated field against the item; check price and Vinted requirements. Save a draft or publish only when all details are accurate."
             }
           ],
           "notice": {
-            "text": "Feature guide based on the current catalogue. Control labels may vary by app version."
+            "text": "The presentation uses a simulated interface and sample data. Control names and availability may vary; check actual settings before enabling automation."
           },
           "screenshots": [
             {
@@ -1747,10 +2886,18 @@
             {
               "title": "Contrôler le résultat",
               "body": "Corrigez toute donnée non vérifiable avant publication."
+            },
+            {
+              "title": "Exemple pratique",
+              "body": "Le chapitre Nouvelle annonce montre les photos et les champs titre, marque, taille, état, couleurs et description. Basic inclut 30 annonces IA par mois ; Pro et Enterprise sont illimités selon le catalogue actuel."
+            },
+            {
+              "title": "Contrôlez le résultat",
+              "body": "Photographiez face, dos, étiquette et défauts. Vérifiez chaque champ, le prix et les exigences Vinted. Enregistrez le brouillon ou publiez uniquement si tout est exact."
             }
           ],
           "notice": {
-            "text": "Guide fonctionnel basé sur le catalogue actuel. Les libellés des commandes peuvent varier selon la version."
+            "text": "La présentation utilise une interface simulée et des données d’exemple. Les libellés et la disponibilité peuvent varier ; vérifiez les réglages réels avant activation."
           },
           "screenshots": [
             {
@@ -1759,7 +2906,14 @@
             }
           ]
         }
-      }
+      },
+      "presentation_clip": {
+        "locale": "es",
+        "start": 86,
+        "end": 99
+      },
+      "reading_time_minutes": 4,
+      "date": "2026-12-12"
     },
     {
       "slug": "republicacion-automatica",
@@ -1787,10 +2941,18 @@
             {
               "title": "Comprobar el resultado",
               "body": "Revisa el estado de cada publicación y evita duplicados o renovaciones no permitidas."
+            },
+            {
+              "title": "Ejemplo práctico",
+              "body": "La demostración permite elegir periodicidades: diaria, cada 2 o 3 días, semanal, quincenal, mensual o manual. Los artículos aparecen repartidos en una cola de próximas republicaciones. Son opciones mostradas en el vídeo, no una recomendación de frecuencia."
+            },
+            {
+              "title": "Comprueba el resultado",
+              "body": "Empieza por un conjunto pequeño y revisa si los artículos siguen disponibles, si están programados y si la renovación cumple las normas vigentes de Vinted. No dupliques anuncios ni republiques productos vendidos."
             }
           ],
           "notice": {
-            "text": "Guía funcional basada en el catálogo actual. Los nombres de los controles pueden variar según la versión de la aplicación."
+            "text": "La presentación utiliza una interfaz simulada y datos de ejemplo. Los nombres de los controles y su disponibilidad pueden variar; verifica la configuración real antes de activarla."
           },
           "screenshots": [
             {
@@ -1815,10 +2977,18 @@
             {
               "title": "Comprovar el resultat",
               "body": "Revisa l’estat de cada publicació i evita duplicats o renovacions no permeses."
+            },
+            {
+              "title": "Exemple pràctic",
+              "body": "La demostració permet triar periodicitat: diària, cada 2 o 3 dies, setmanal, quinzenal, mensual o manual. Els articles apareixen en una cua de properes republicacions. Són opcions del vídeo, no una freqüència recomanada."
+            },
+            {
+              "title": "Comprova el resultat",
+              "body": "Comença amb un grup petit i comprova disponibilitat, programació i compliment de les normes vigents de Vinted. No dupliquis anuncis ni republiquis productes venuts."
             }
           ],
           "notice": {
-            "text": "Guia funcional basada en el catàleg actual. Els noms dels controls poden variar segons la versió de l’aplicació."
+            "text": "La presentació utilitza una interfície simulada i dades d’exemple. Els noms i la disponibilitat dels controls poden variar; verifica la configuració real abans d’activar-la."
           },
           "screenshots": [
             {
@@ -1843,10 +3013,18 @@
             {
               "title": "Check the result",
               "body": "Review listing status and avoid duplicates or prohibited renewals."
+            },
+            {
+              "title": "Practical example",
+              "body": "The demo shows daily, every two or three days, weekly, fortnightly, monthly or manual scheduling, with upcoming relistings in a queue. These are demonstrated options, not a recommended frequency."
+            },
+            {
+              "title": "Check the result",
+              "body": "Start with a small set. Check availability, schedule and current Vinted rules. Do not duplicate listings or relist sold items."
             }
           ],
           "notice": {
-            "text": "Feature guide based on the current catalogue. Control labels may vary by app version."
+            "text": "The presentation uses a simulated interface and sample data. Control names and availability may vary; check actual settings before enabling automation."
           },
           "screenshots": [
             {
@@ -1871,10 +3049,18 @@
             {
               "title": "Contrôler le résultat",
               "body": "Vérifiez leur état et évitez les doublons ou renouvellements interdits."
+            },
+            {
+              "title": "Exemple pratique",
+              "body": "La démo montre des fréquences quotidiennes, tous les deux ou trois jours, hebdomadaires, bimensuelles, mensuelles ou manuelles, avec une file de republications. Ce ne sont pas des fréquences recommandées."
+            },
+            {
+              "title": "Contrôlez le résultat",
+              "body": "Commencez avec quelques articles. Vérifiez disponibilité, programmation et règles Vinted. Ne dupliquez pas les annonces et ne republiez pas des articles vendus."
             }
           ],
           "notice": {
-            "text": "Guide fonctionnel basé sur le catalogue actuel. Les libellés des commandes peuvent varier selon la version."
+            "text": "La présentation utilise une interface simulée et des données d’exemple. Les libellés et la disponibilité peuvent varier ; vérifiez les réglages réels avant activation."
           },
           "screenshots": [
             {
@@ -1883,7 +3069,14 @@
             }
           ]
         }
-      }
+      },
+      "presentation_clip": {
+        "locale": "es",
+        "start": 101,
+        "end": 112
+      },
+      "reading_time_minutes": 4,
+      "date": "2026-12-12"
     },
     {
       "slug": "republicacion-horas-punta",
@@ -1911,10 +3104,18 @@
             {
               "title": "Comprobar el resultado",
               "body": "Compara resultados sin asumir que una franja garantiza más ventas."
+            },
+            {
+              "title": "Ejemplo práctico",
+              "body": "En la demo, la opción Horas punta muestra un gráfico por franjas horarias y una lista de próximas republicaciones. Está indicada para Pro y Enterprise."
+            },
+            {
+              "title": "Comprueba el resultado",
+              "body": "Compara la actividad de tu tienda durante varios periodos. Si eliges una franja permitida, revisa resultados y ajusta la programación; más actividad no garantiza una venta ni autoriza incumplir normas."
             }
           ],
           "notice": {
-            "text": "Guía funcional basada en el catálogo actual. Los nombres de los controles pueden variar según la versión de la aplicación."
+            "text": "La presentación utiliza una interfaz simulada y datos de ejemplo. Los nombres de los controles y su disponibilidad pueden variar; verifica la configuración real antes de activarla."
           },
           "screenshots": [
             {
@@ -1939,10 +3140,18 @@
             {
               "title": "Comprovar el resultat",
               "body": "Compara resultats sense assumir que una franja garanteix vendes."
+            },
+            {
+              "title": "Exemple pràctic",
+              "body": "A la demo, Hores punta mostra un gràfic per franges i una llista de properes republicacions. S’indica per a Pro i Enterprise."
+            },
+            {
+              "title": "Comprova el resultat",
+              "body": "Compara l’activitat durant diversos períodes. Si tries una franja permesa, revisa resultats i ajusta la programació; més activitat no garanteix vendes ni autoritza incomplir normes."
             }
           ],
           "notice": {
-            "text": "Guia funcional basada en el catàleg actual. Els noms dels controls poden variar segons la versió de l’aplicació."
+            "text": "La presentació utilitza una interfície simulada i dades d’exemple. Els noms i la disponibilitat dels controls poden variar; verifica la configuració real abans d’activar-la."
           },
           "screenshots": [
             {
@@ -1967,10 +3176,18 @@
             {
               "title": "Check the result",
               "body": "Compare results without assuming any time slot guarantees sales."
+            },
+            {
+              "title": "Practical example",
+              "body": "The demo's Peak hours option shows an hourly activity chart and upcoming relistings. It is indicated for Pro and Enterprise."
+            },
+            {
+              "title": "Check the result",
+              "body": "Compare shop activity over several periods. Choose an allowed time slot, review results and adjust scheduling; higher activity does not guarantee sales or override platform rules."
             }
           ],
           "notice": {
-            "text": "Feature guide based on the current catalogue. Control labels may vary by app version."
+            "text": "The presentation uses a simulated interface and sample data. Control names and availability may vary; check actual settings before enabling automation."
           },
           "screenshots": [
             {
@@ -1995,10 +3212,18 @@
             {
               "title": "Contrôler le résultat",
               "body": "Comparez les résultats sans supposer qu’un créneau garantit des ventes."
+            },
+            {
+              "title": "Exemple pratique",
+              "body": "Dans la démo, Heures de pointe affiche un graphique horaire et les prochaines republications. Fonction indiquée pour Pro et Enterprise."
+            },
+            {
+              "title": "Contrôlez le résultat",
+              "body": "Comparez l’activité sur plusieurs périodes. Choisissez un créneau autorisé, examinez les résultats et ajustez ; davantage d’activité ne garantit pas une vente ni ne dispense du respect des règles."
             }
           ],
           "notice": {
-            "text": "Guide fonctionnel basé sur le catalogue actuel. Les libellés des commandes peuvent varier selon la version."
+            "text": "La présentation utilise une interface simulée et des données d’exemple. Les libellés et la disponibilité peuvent varier ; vérifiez les réglages réels avant activation."
           },
           "screenshots": [
             {
@@ -2007,7 +3232,14 @@
             }
           ]
         }
-      }
+      },
+      "presentation_clip": {
+        "locale": "es",
+        "start": 104,
+        "end": 112
+      },
+      "reading_time_minutes": 4,
+      "date": "2026-12-12"
     },
     {
       "slug": "publicar-borradores",
@@ -2035,10 +3267,18 @@
             {
               "title": "Comprobar el resultado",
               "body": "Revisa qué publicaciones se han completado y cuáles requieren corrección."
+            },
+            {
+              "title": "Ejemplo práctico",
+              "body": "La demo muestra una cuadrícula de borradores y una barra de progreso: los anuncios pasan a publicado de manera gradual. Revisa cada borrador antes de seleccionar el grupo."
+            },
+            {
+              "title": "Comprueba el resultado",
+              "body": "Comprueba las tarjetas publicadas y las que aún están pendientes. Si una publicación falla, corrige el dato indicado antes de reintentar; evita crear duplicados. No vendas artículos que ya no tienes."
             }
           ],
           "notice": {
-            "text": "Guía funcional basada en el catálogo actual. Los nombres de los controles pueden variar según la versión de la aplicación."
+            "text": "La presentación utiliza una interfaz simulada y datos de ejemplo. Los nombres de los controles y su disponibilidad pueden variar; verifica la configuración real antes de activarla."
           }
         },
         "ca": {
@@ -2057,10 +3297,18 @@
             {
               "title": "Comprovar el resultat",
               "body": "Revisa les publicacions completades i les que cal corregir."
+            },
+            {
+              "title": "Exemple pràctic",
+              "body": "La demo mostra una graella d’esborranys i una barra de progrés: els anuncis passen a publicat gradualment. Revisa cada esborrany abans de seleccionar el grup."
+            },
+            {
+              "title": "Comprova el resultat",
+              "body": "Comprova les targetes publicades i les pendents. Si una publicació falla, corregeix la dada abans de tornar-ho a provar; evita duplicats. No venguis articles que ja no tens."
             }
           ],
           "notice": {
-            "text": "Guia funcional basada en el catàleg actual. Els noms dels controls poden variar segons la versió de l’aplicació."
+            "text": "La presentació utilitza una interfície simulada i dades d’exemple. Els noms i la disponibilitat dels controls poden variar; verifica la configuració real abans d’activar-la."
           }
         },
         "en": {
@@ -2079,10 +3327,18 @@
             {
               "title": "Check the result",
               "body": "Review which listings were completed and which need correction."
+            },
+            {
+              "title": "Practical example",
+              "body": "The demo shows a draft grid and progress bar: listings are published gradually. Review each draft before selecting a group."
+            },
+            {
+              "title": "Check the result",
+              "body": "Check published and pending cards. If a listing fails, correct the indicated issue before retrying; avoid duplicates. Do not list items no longer in stock."
             }
           ],
           "notice": {
-            "text": "Feature guide based on the current catalogue. Control labels may vary by app version."
+            "text": "The presentation uses a simulated interface and sample data. Control names and availability may vary; check actual settings before enabling automation."
           }
         },
         "fr": {
@@ -2101,13 +3357,28 @@
             {
               "title": "Contrôler le résultat",
               "body": "Repérez les publications terminées et celles à corriger."
+            },
+            {
+              "title": "Exemple pratique",
+              "body": "La démo montre une grille de brouillons et une barre de progression : les annonces sont publiées progressivement. Vérifiez chaque brouillon avant sélection."
+            },
+            {
+              "title": "Contrôlez le résultat",
+              "body": "Contrôlez les cartes publiées et en attente. En cas d’échec, corrigez le problème avant de réessayer ; évitez les doublons. Ne proposez pas d’articles indisponibles."
             }
           ],
           "notice": {
-            "text": "Guide fonctionnel basé sur le catalogue actuel. Les libellés des commandes peuvent varier selon la version."
+            "text": "La présentation utilise une interface simulée et des données d’exemple. Les libellés et la disponibilité peuvent varier ; vérifiez les réglages réels avant activation."
           }
         }
-      }
+      },
+      "presentation_clip": {
+        "locale": "es",
+        "start": 113,
+        "end": 119
+      },
+      "reading_time_minutes": 4,
+      "date": "2026-12-12"
     },
     {
       "slug": "inventario",
@@ -2135,10 +3406,18 @@
             {
               "title": "Comprobar el resultado",
               "body": "Corrige discrepancias antes de preparar nuevos anuncios."
+            },
+            {
+              "title": "Ejemplo práctico",
+              "body": "El vídeo muestra una cuadrícula de artículos y una vista de lotes. Separa artículos disponibles, borradores y vendidos; contrasta el estado del panel con el estado real del stock y de Vinted."
+            },
+            {
+              "title": "Comprueba el resultado",
+              "body": "Ejemplo de control: una prenda vendida no debe quedar disponible en otra publicación. Revisa las diferencias, localiza la prenda física y actualiza la situación antes de publicar o preparar el paquete."
             }
           ],
           "notice": {
-            "text": "Guía funcional basada en el catálogo actual. Los nombres de los controles pueden variar según la versión de la aplicación."
+            "text": "La presentación utiliza una interfaz simulada y datos de ejemplo. Los nombres de los controles y su disponibilidad pueden variar; verifica la configuración real antes de activarla."
           },
           "screenshots": [
             {
@@ -2163,10 +3442,18 @@
             {
               "title": "Comprovar el resultat",
               "body": "Corregeix discrepàncies abans de preparar nous anuncis."
+            },
+            {
+              "title": "Exemple pràctic",
+              "body": "El vídeo mostra una graella d’articles i una vista de lots. Separa disponibles, esborranys i venuts; contrasta el panell amb l’estoc real i Vinted."
+            },
+            {
+              "title": "Comprova el resultat",
+              "body": "Exemple de control: una peça venuda no ha de quedar disponible en una altra publicació. Revisa diferències, localitza la peça i actualitza la situació abans de publicar o preparar el paquet."
             }
           ],
           "notice": {
-            "text": "Guia funcional basada en el catàleg actual. Els noms dels controls poden variar segons la versió de l’aplicació."
+            "text": "La presentació utilitza una interfície simulada i dades d’exemple. Els noms i la disponibilitat dels controls poden variar; verifica la configuració real abans d’activar-la."
           },
           "screenshots": [
             {
@@ -2191,10 +3478,18 @@
             {
               "title": "Check the result",
               "body": "Resolve discrepancies before preparing new listings."
+            },
+            {
+              "title": "Practical example",
+              "body": "The video shows an item grid and a lot view. Separate available items, drafts and sold items; reconcile the dashboard with physical stock and Vinted status."
+            },
+            {
+              "title": "Check the result",
+              "body": "Example: a sold garment must not remain available in another listing. Investigate discrepancies, locate the physical item and update its status before publishing or packing."
             }
           ],
           "notice": {
-            "text": "Feature guide based on the current catalogue. Control labels may vary by app version."
+            "text": "The presentation uses a simulated interface and sample data. Control names and availability may vary; check actual settings before enabling automation."
           },
           "screenshots": [
             {
@@ -2219,10 +3514,18 @@
             {
               "title": "Contrôler le résultat",
               "body": "Corrigez les écarts avant de préparer de nouvelles annonces."
+            },
+            {
+              "title": "Exemple pratique",
+              "body": "La vidéo montre une grille d’articles et une vue des lots. Séparez disponibles, brouillons et vendus ; rapprochez le tableau de bord du stock physique et de Vinted."
+            },
+            {
+              "title": "Contrôlez le résultat",
+              "body": "Exemple : un vêtement vendu ne doit pas rester disponible ailleurs. Vérifiez les écarts, localisez l’article et actualisez son état avant publication ou préparation du colis."
             }
           ],
           "notice": {
-            "text": "Guide fonctionnel basé sur le catalogue actuel. Les libellés des commandes peuvent varier selon la version."
+            "text": "La présentation utilise une interface simulée et des données d’exemple. Les libellés et la disponibilité peuvent varier ; vérifiez les réglages réels avant activation."
           },
           "screenshots": [
             {
@@ -2231,7 +3534,14 @@
             }
           ]
         }
-      }
+      },
+      "presentation_clip": {
+        "locale": "es",
+        "start": 120,
+        "end": 128
+      },
+      "reading_time_minutes": 4,
+      "date": "2026-12-12"
     },
     {
       "slug": "lotes-rentabilidad",
@@ -2259,10 +3569,18 @@
             {
               "title": "Comprobar el resultado",
               "body": "Compara los resultados para valorar la rentabilidad real del lote."
+            },
+            {
+              "title": "Ejemplo práctico",
+              "body": "La demostración presenta lotes de mercadillo, ropa deportiva e invierno, con coste y resultado. Agrupa las prendas procedentes de una compra y registra el coste total; evita imputarlo dos veces."
+            },
+            {
+              "title": "Comprueba el resultado",
+              "body": "Ejemplo de cálculo: compras 12 prendas por 60 €; si vendes todas por 186 € y no hay otros gastos, el resultado es 126 € y el margen sobre ingresos es 67,7 %. Descuenta gastos adicionales y diferencia ventas realizadas de stock sin vender."
             }
           ],
           "notice": {
-            "text": "Guía funcional basada en el catálogo actual. Los nombres de los controles pueden variar según la versión de la aplicación."
+            "text": "La presentación utiliza una interfaz simulada y datos de ejemplo. Los nombres de los controles y su disponibilidad pueden variar; verifica la configuración real antes de activarla."
           }
         },
         "ca": {
@@ -2281,10 +3599,18 @@
             {
               "title": "Comprovar el resultat",
               "body": "Compara els resultats per valorar la rendibilitat real del lot."
+            },
+            {
+              "title": "Exemple pràctic",
+              "body": "La demostració presenta lots de mercat, roba esportiva i hivern amb cost i resultat. Agrupa les peces d’una compra i registra el cost total; evita comptar-lo dues vegades."
+            },
+            {
+              "title": "Comprova el resultat",
+              "body": "Exemple: compres 12 peces per 60 €; si les vens totes per 186 € i no hi ha altres despeses, el resultat és 126 € i el marge sobre ingressos és 67,7 %. Descompta despeses addicionals i diferencia vendes d’estoc pendent."
             }
           ],
           "notice": {
-            "text": "Guia funcional basada en el catàleg actual. Els noms dels controls poden variar segons la versió de l’aplicació."
+            "text": "La presentació utilitza una interfície simulada i dades d’exemple. Els noms i la disponibilitat dels controls poden variar; verifica la configuració real abans d’activar-la."
           }
         },
         "en": {
@@ -2303,10 +3629,18 @@
             {
               "title": "Check the result",
               "body": "Compare results to assess the actual profitability of the lot."
+            },
+            {
+              "title": "Practical example",
+              "body": "The demo shows market, sportswear and winter lots with costs and results. Group items from one purchase and record its total cost; avoid counting it twice."
+            },
+            {
+              "title": "Check the result",
+              "body": "Example: buy 12 items for €60; if all sell for €186 with no other costs, profit is €126 and revenue margin is 67.7%. Deduct additional expenses and distinguish realised sales from unsold stock."
             }
           ],
           "notice": {
-            "text": "Feature guide based on the current catalogue. Control labels may vary by app version."
+            "text": "The presentation uses a simulated interface and sample data. Control names and availability may vary; check actual settings before enabling automation."
           }
         },
         "fr": {
@@ -2325,13 +3659,28 @@
             {
               "title": "Contrôler le résultat",
               "body": "Comparez les résultats pour évaluer la rentabilité réelle."
+            },
+            {
+              "title": "Exemple pratique",
+              "body": "La démo présente des lots de marché, de sport et d’hiver avec coût et résultat. Regroupez les articles d’un même achat et saisissez son coût total sans le compter deux fois."
+            },
+            {
+              "title": "Contrôlez le résultat",
+              "body": "Exemple : achetez 12 articles pour 60 € ; s’ils sont tous vendus 186 € sans autre dépense, le bénéfice est de 126 € et la marge sur recettes de 67,7 %. Déduisez les autres frais et distinguez ventes réalisées et stock invendu."
             }
           ],
           "notice": {
-            "text": "Guide fonctionnel basé sur le catalogue actuel. Les libellés des commandes peuvent varier selon la version."
+            "text": "La présentation utilise une interface simulée et des données d’exemple. Les libellés et la disponibilité peuvent varier ; vérifiez les réglages réels avant activation."
           }
         }
-      }
+      },
+      "presentation_clip": {
+        "locale": "es",
+        "start": 123,
+        "end": 131
+      },
+      "reading_time_minutes": 4,
+      "date": "2026-12-12"
     },
     {
       "slug": "fotos-nube",
@@ -2359,10 +3708,18 @@
             {
               "title": "Comprobar el resultado",
               "body": "Comprueba que coinciden con el artículo actual y elimina datos personales visibles."
+            },
+            {
+              "title": "Ejemplo práctico",
+              "body": "El vídeo muestra una biblioteca con miniaturas para recuperar fotografías ya preparadas. Agrupa las imágenes por artículo y elige las que correspondan exactamente a la prenda."
+            },
+            {
+              "title": "Comprueba el resultado",
+              "body": "Antes de reutilizar una foto, comprueba estado, color, talla y derechos de uso; elimina de las imágenes etiquetas con datos personales. No uses fotos de otra prenda como si fueran propias."
             }
           ],
           "notice": {
-            "text": "Guía funcional basada en el catálogo actual. Los nombres de los controles pueden variar según la versión de la aplicación."
+            "text": "La presentación utiliza una interfaz simulada y datos de ejemplo. Los nombres de los controles y su disponibilidad pueden variar; verifica la configuración real antes de activarla."
           }
         },
         "ca": {
@@ -2381,10 +3738,18 @@
             {
               "title": "Comprovar el resultat",
               "body": "Comprova que coincideixen amb l’article i elimina dades personals visibles."
+            },
+            {
+              "title": "Exemple pràctic",
+              "body": "El vídeo mostra una biblioteca de miniatures per recuperar fotografies preparades. Agrupa-les per article i tria les que corresponguin exactament a la peça."
+            },
+            {
+              "title": "Comprova el resultat",
+              "body": "Abans de reutilitzar una foto, comprova estat, color, talla i drets d’ús; elimina dades personals de les etiquetes. No facis servir fotos d’una altra peça com si fossin pròpies."
             }
           ],
           "notice": {
-            "text": "Guia funcional basada en el catàleg actual. Els noms dels controls poden variar segons la versió de l’aplicació."
+            "text": "La presentació utilitza una interfície simulada i dades d’exemple. Els noms i la disponibilitat dels controls poden variar; verifica la configuració real abans d’activar-la."
           }
         },
         "en": {
@@ -2403,10 +3768,18 @@
             {
               "title": "Check the result",
               "body": "Check that they match the current item and remove visible personal data."
+            },
+            {
+              "title": "Practical example",
+              "body": "The video shows a thumbnail library for retrieving prepared images. Group images by item and select those matching the actual garment."
+            },
+            {
+              "title": "Check the result",
+              "body": "Before reusing photos, check condition, colour, size and usage rights; remove personal details from labels. Do not present another item's photos as your own."
             }
           ],
           "notice": {
-            "text": "Feature guide based on the current catalogue. Control labels may vary by app version."
+            "text": "The presentation uses a simulated interface and sample data. Control names and availability may vary; check actual settings before enabling automation."
           }
         },
         "fr": {
@@ -2425,13 +3798,28 @@
             {
               "title": "Contrôler le résultat",
               "body": "Vérifiez leur correspondance et retirez les données personnelles visibles."
+            },
+            {
+              "title": "Exemple pratique",
+              "body": "La vidéo montre une bibliothèque de miniatures pour retrouver les photos préparées. Regroupez-les par article et sélectionnez celles du vêtement concerné."
+            },
+            {
+              "title": "Contrôlez le résultat",
+              "body": "Avant réutilisation, vérifiez état, couleur, taille et droits d’utilisation ; retirez les données personnelles des étiquettes. Ne présentez pas les photos d’un autre article comme les vôtres."
             }
           ],
           "notice": {
-            "text": "Guide fonctionnel basé sur le catalogue actuel. Les libellés des commandes peuvent varier selon la version."
+            "text": "La présentation utilise une interface simulée et des données d’exemple. Les libellés et la disponibilité peuvent varier ; vérifiez les réglages réels avant activation."
           }
         }
-      }
+      },
+      "presentation_clip": {
+        "locale": "es",
+        "start": 132,
+        "end": 139
+      },
+      "reading_time_minutes": 4,
+      "date": "2026-12-12"
     },
     {
       "slug": "bandeja-chats",
@@ -2458,10 +3846,18 @@
             {
               "title": "Comprobar el resultado",
               "body": "Responde a las dudas y comprueba el historial antes de cerrar una conversación."
+            },
+            {
+              "title": "Ejemplo práctico",
+              "body": "En la vista de mensajería aparecen conversaciones resueltas y otras que necesitan atención. La demo enseña una petición de foto de etiqueta que requiere intervención del vendedor."
+            },
+            {
+              "title": "Comprueba el resultado",
+              "body": "Revisa primero las consultas pendientes y las ofertas que vencen; abre el historial para evitar respuestas contradictorias. Comprueba la cuenta y el artículo antes de enviar el mensaje."
             }
           ],
           "notice": {
-            "text": "Guía funcional basada en el catálogo actual. Los nombres de los controles pueden variar según la versión de la aplicación."
+            "text": "La presentación utiliza una interfaz simulada y datos de ejemplo. Los nombres de los controles y su disponibilidad pueden variar; verifica la configuración real antes de activarla."
           }
         },
         "ca": {
@@ -2480,10 +3876,18 @@
             {
               "title": "Comprovar el resultat",
               "body": "Respon els dubtes i comprova l’historial abans de tancar una conversa."
+            },
+            {
+              "title": "Exemple pràctic",
+              "body": "A la vista de missatgeria apareixen converses resoltes i d’altres que necessiten atenció. La demo ensenya una petició de foto d’etiqueta que requereix intervenció del venedor."
+            },
+            {
+              "title": "Comprova el resultat",
+              "body": "Revisa primer consultes pendents i ofertes que vencen; obre l’historial per evitar respostes contradictòries. Comprova el compte i l’article abans d’enviar."
             }
           ],
           "notice": {
-            "text": "Guia funcional basada en el catàleg actual. Els noms dels controls poden variar segons la versió de l’aplicació."
+            "text": "La presentació utilitza una interfície simulada i dades d’exemple. Els noms i la disponibilitat dels controls poden variar; verifica la configuració real abans d’activar-la."
           }
         },
         "en": {
@@ -2502,10 +3906,18 @@
             {
               "title": "Check the result",
               "body": "Answer questions and check the history before closing a conversation."
+            },
+            {
+              "title": "Practical example",
+              "body": "The messaging view shows resolved conversations and those needing attention. The demo shows a label photo request requiring seller intervention."
+            },
+            {
+              "title": "Check the result",
+              "body": "Review pending questions and expiring offers first; read the history to avoid contradictory replies. Confirm the account and item before sending."
             }
           ],
           "notice": {
-            "text": "Feature guide based on the current catalogue. Control labels may vary by app version."
+            "text": "The presentation uses a simulated interface and sample data. Control names and availability may vary; check actual settings before enabling automation."
           }
         },
         "fr": {
@@ -2524,13 +3936,28 @@
             {
               "title": "Contrôler le résultat",
               "body": "Répondez aux questions et consultez l’historique avant de clôturer."
+            },
+            {
+              "title": "Exemple pratique",
+              "body": "La messagerie affiche les conversations résolues et celles nécessitant une intervention. La démo montre une demande de photo d’étiquette à traiter par le vendeur."
+            },
+            {
+              "title": "Contrôlez le résultat",
+              "body": "Traitez d’abord les demandes en attente et les offres expirantes ; consultez l’historique pour éviter les contradictions. Vérifiez compte et article avant envoi."
             }
           ],
           "notice": {
-            "text": "Guide fonctionnel basé sur le catalogue actuel. Les libellés des commandes peuvent varier selon la version."
+            "text": "La présentation utilise une interface simulée et des données d’exemple. Les libellés et la disponibilité peuvent varier ; vérifiez les réglages réels avant activation."
           }
         }
-      }
+      },
+      "presentation_clip": {
+        "locale": "es",
+        "start": 140,
+        "end": 144
+      },
+      "reading_time_minutes": 4,
+      "date": "2026-12-12"
     },
     {
       "slug": "calendario-envios",
@@ -2557,10 +3984,18 @@
             {
               "title": "Comprobar el resultado",
               "body": "Contrasta el estado con la plataforma después de enviarlos."
+            },
+            {
+              "title": "Ejemplo práctico",
+              "body": "En el calendario de la demo, los pedidos se organizan por días y se destacan los que deben prepararse hoy. Úsalo como lista de trabajo, contrastando siempre las fechas límite reales de Vinted."
+            },
+            {
+              "title": "Comprueba el resultado",
+              "body": "Revisa a diario qué pedidos preparar, localiza la prenda, comprueba la etiqueta y confirma el envío en la plataforma. Una fecha del calendario no sustituye la confirmación del transportista."
             }
           ],
           "notice": {
-            "text": "Guía funcional basada en el catálogo actual. Los nombres de los controles pueden variar según la versión de la aplicación."
+            "text": "La presentación utiliza una interfaz simulada y datos de ejemplo. Los nombres de los controles y su disponibilidad pueden variar; verifica la configuración real antes de activarla."
           }
         },
         "ca": {
@@ -2579,10 +4014,18 @@
             {
               "title": "Comprovar el resultat",
               "body": "Contrasta l’estat amb la plataforma després d’enviar-los."
+            },
+            {
+              "title": "Exemple pràctic",
+              "body": "Al calendari de la demo, les comandes s’organitzen per dies i es destaquen les que cal preparar avui. Fes-lo servir com a llista de feina, contrastant les dates límit reals de Vinted."
+            },
+            {
+              "title": "Comprova el resultat",
+              "body": "Revisa cada dia les comandes, localitza la peça, comprova l’etiqueta i confirma l’enviament a la plataforma. La data del calendari no substitueix la confirmació del transportista."
             }
           ],
           "notice": {
-            "text": "Guia funcional basada en el catàleg actual. Els noms dels controls poden variar segons la versió de l’aplicació."
+            "text": "La presentació utilitza una interfície simulada i dades d’exemple. Els noms i la disponibilitat dels controls poden variar; verifica la configuració real abans d’activar-la."
           }
         },
         "en": {
@@ -2601,10 +4044,18 @@
             {
               "title": "Check the result",
               "body": "Check the platform status after shipping."
+            },
+            {
+              "title": "Practical example",
+              "body": "The demo calendar groups orders by day and highlights today's packing tasks. Use it as a work list, checking Vinted's actual deadlines."
+            },
+            {
+              "title": "Check the result",
+              "body": "Review orders daily, locate each garment, check the label and confirm shipment in the platform. Calendar dates do not replace carrier confirmation."
             }
           ],
           "notice": {
-            "text": "Feature guide based on the current catalogue. Control labels may vary by app version."
+            "text": "The presentation uses a simulated interface and sample data. Control names and availability may vary; check actual settings before enabling automation."
           }
         },
         "fr": {
@@ -2623,13 +4074,28 @@
             {
               "title": "Contrôler le résultat",
               "body": "Vérifiez leur état sur la plateforme après expédition."
+            },
+            {
+              "title": "Exemple pratique",
+              "body": "Le calendrier de la démo classe les commandes par jour et met en avant celles à préparer aujourd’hui. Utilisez-le comme liste de travail en vérifiant les délais réels Vinted."
+            },
+            {
+              "title": "Contrôlez le résultat",
+              "body": "Consultez les commandes chaque jour, localisez les articles, vérifiez les étiquettes et confirmez l’expédition. Le calendrier ne remplace pas la confirmation du transporteur."
             }
           ],
           "notice": {
-            "text": "Guide fonctionnel basé sur le catalogue actuel. Les libellés des commandes peuvent varier selon la version."
+            "text": "La présentation utilise une interface simulée et des données d’exemple. Les libellés et la disponibilité peuvent varier ; vérifiez les réglages réels avant activation."
           }
         }
-      }
+      },
+      "presentation_clip": {
+        "locale": "es",
+        "start": 145,
+        "end": 148
+      },
+      "reading_time_minutes": 4,
+      "date": "2026-12-12"
     },
     {
       "slug": "avisos-personalizados",
@@ -2656,10 +4122,18 @@
             {
               "title": "Comprobar el resultado",
               "body": "Revisa su utilidad y desactiva los avisos innecesarios."
+            },
+            {
+              "title": "Ejemplo práctico",
+              "body": "El capítulo de chats, pedidos y avisos muestra ajustes con activadores. Selecciona únicamente los avisos que te permiten tomar una decisión: pedido pendiente, oferta que necesita atención o incidencia, si están disponibles."
+            },
+            {
+              "title": "Comprueba el resultado",
+              "body": "Comprueba periódicamente los avisos y el estado del pedido original. Reduce notificaciones poco útiles y deja activos los avisos críticos. No presupongas que recibir un aviso equivale a haber completado una tarea."
             }
           ],
           "notice": {
-            "text": "Guía funcional basada en el catálogo actual. Los nombres de los controles pueden variar según la versión de la aplicación."
+            "text": "La presentación utiliza una interfaz simulada y datos de ejemplo. Los nombres de los controles y su disponibilidad pueden variar; verifica la configuración real antes de activarla."
           }
         },
         "ca": {
@@ -2678,10 +4152,18 @@
             {
               "title": "Comprovar el resultat",
               "body": "Revisa’n la utilitat i desactiva els innecessaris."
+            },
+            {
+              "title": "Exemple pràctic",
+              "body": "El capítol de xats, comandes i avisos mostra ajustos amb activadors. Selecciona els avisos que et permeten actuar: comanda pendent, oferta que necessita atenció o incidència, si estan disponibles."
+            },
+            {
+              "title": "Comprova el resultat",
+              "body": "Comprova els avisos i l’estat original de la comanda. Redueix notificacions poc útils i mantén les crítiques. Rebre un avís no vol dir haver completat una tasca."
             }
           ],
           "notice": {
-            "text": "Guia funcional basada en el catàleg actual. Els noms dels controls poden variar segons la versió de l’aplicació."
+            "text": "La presentació utilitza una interfície simulada i dades d’exemple. Els noms i la disponibilitat dels controls poden variar; verifica la configuració real abans d’activar-la."
           }
         },
         "en": {
@@ -2700,10 +4182,18 @@
             {
               "title": "Check the result",
               "body": "Review usefulness and disable unnecessary alerts."
+            },
+            {
+              "title": "Practical example",
+              "body": "The chats, orders and alerts chapter shows switch-based settings. Choose alerts that support a decision: pending order, offer requiring attention or issue, if available."
+            },
+            {
+              "title": "Check the result",
+              "body": "Review alerts against the original order status. Reduce low-value notifications and keep critical ones. Receiving an alert does not mean a task is complete."
             }
           ],
           "notice": {
-            "text": "Feature guide based on the current catalogue. Control labels may vary by app version."
+            "text": "The presentation uses a simulated interface and sample data. Control names and availability may vary; check actual settings before enabling automation."
           }
         },
         "fr": {
@@ -2722,13 +4212,28 @@
             {
               "title": "Contrôler le résultat",
               "body": "Évaluez leur utilité et désactivez les alertes superflues."
+            },
+            {
+              "title": "Exemple pratique",
+              "body": "Le chapitre chats, commandes et alertes montre des réglages par interrupteurs. Choisissez les alertes utiles à une décision : commande en attente, offre à traiter ou incident, si disponibles."
+            },
+            {
+              "title": "Contrôlez le résultat",
+              "body": "Vérifiez les alertes et l’état initial de la commande. Réduisez les notifications inutiles et conservez les critiques. Une alerte ne signifie pas que la tâche est terminée."
             }
           ],
           "notice": {
-            "text": "Guide fonctionnel basé sur le catalogue actuel. Les libellés des commandes peuvent varier selon la version."
+            "text": "La présentation utilise une interface simulée et des données d’exemple. Les libellés et la disponibilité peuvent varier ; vérifiez les réglages réels avant activation."
           }
         }
-      }
+      },
+      "presentation_clip": {
+        "locale": "es",
+        "start": 146,
+        "end": 149
+      },
+      "reading_time_minutes": 4,
+      "date": "2026-12-12"
     },
     {
       "slug": "analiticas-objetivos",
@@ -2756,10 +4261,18 @@
             {
               "title": "Comprobar el resultado",
               "body": "Compara con periodos anteriores y ajusta tu estrategia."
+            },
+            {
+              "title": "Ejemplo práctico",
+              "body": "El vídeo muestra ventas, ticket medio, porcentaje de ofertas aceptadas, tiempo hasta vender, categorías más vendidas y progreso hacia un objetivo. Compara periodos equivalentes, no un mes parcial frente a uno completo."
+            },
+            {
+              "title": "Comprueba el resultado",
+              "body": "Ejemplo: si ingresas 486,50 € de un objetivo de 600 €, has alcanzado aproximadamente el 81 %. Decide qué cambiar tras revisar ventas y margen; una cifra aislada no demuestra causalidad."
             }
           ],
           "notice": {
-            "text": "Guía funcional basada en el catálogo actual. Los nombres de los controles pueden variar según la versión de la aplicación."
+            "text": "La presentación utiliza una interfaz simulada y datos de ejemplo. Los nombres de los controles y su disponibilidad pueden variar; verifica la configuración real antes de activarla."
           }
         },
         "ca": {
@@ -2778,10 +4291,18 @@
             {
               "title": "Comprovar el resultat",
               "body": "Compara amb períodes anteriors i ajusta l’estratègia."
+            },
+            {
+              "title": "Exemple pràctic",
+              "body": "El vídeo mostra vendes, tiquet mitjà, percentatge d’ofertes acceptades, temps fins a vendre, categories i progrés de l’objectiu. Compara períodes equivalents, no un mes parcial amb un de complet."
+            },
+            {
+              "title": "Comprova el resultat",
+              "body": "Exemple: si ingressos 486,50 € d’un objectiu de 600 €, has assolit aproximadament el 81 %. Decideix què canviar després de revisar vendes i marge; una xifra aïllada no demostra causalitat."
             }
           ],
           "notice": {
-            "text": "Guia funcional basada en el catàleg actual. Els noms dels controls poden variar segons la versió de l’aplicació."
+            "text": "La presentació utilitza una interfície simulada i dades d’exemple. Els noms i la disponibilitat dels controls poden variar; verifica la configuració real abans d’activar-la."
           }
         },
         "en": {
@@ -2800,10 +4321,18 @@
             {
               "title": "Check the result",
               "body": "Compare previous periods and adjust your strategy."
+            },
+            {
+              "title": "Practical example",
+              "body": "The video shows sales, average order value, accepted-offer rate, time to sell, top categories and goal progress. Compare equivalent periods, not a partial month against a full one."
+            },
+            {
+              "title": "Check the result",
+              "body": "Example: €486.50 against a €600 target is about 81%. Decide what to change after reviewing sales and margins; one figure does not establish causation."
             }
           ],
           "notice": {
-            "text": "Feature guide based on the current catalogue. Control labels may vary by app version."
+            "text": "The presentation uses a simulated interface and sample data. Control names and availability may vary; check actual settings before enabling automation."
           }
         },
         "fr": {
@@ -2822,13 +4351,28 @@
             {
               "title": "Contrôler le résultat",
               "body": "Comparez les périodes précédentes et ajustez votre stratégie."
+            },
+            {
+              "title": "Exemple pratique",
+              "body": "La vidéo montre ventes, panier moyen, taux d’offres acceptées, délai de vente, catégories et progression d’objectif. Comparez des périodes équivalentes, pas un mois partiel à un mois complet."
+            },
+            {
+              "title": "Contrôlez le résultat",
+              "body": "Exemple : 486,50 € sur un objectif de 600 € représentent environ 81 %. Décidez des changements après analyse des ventes et marges ; un chiffre isolé ne prouve pas une causalité."
             }
           ],
           "notice": {
-            "text": "Guide fonctionnel basé sur le catalogue actuel. Les libellés des commandes peuvent varier selon la version."
+            "text": "La présentation utilise une interface simulée et des données d’exemple. Les libellés et la disponibilité peuvent varier ; vérifiez les réglages réels avant activation."
           }
         }
-      }
+      },
+      "presentation_clip": {
+        "locale": "es",
+        "start": 153,
+        "end": 164
+      },
+      "reading_time_minutes": 4,
+      "date": "2026-12-12"
     },
     {
       "slug": "contabilidad",
@@ -2856,10 +4400,18 @@
             {
               "title": "Comprobar el resultado",
               "body": "Utiliza el resultado como control de gestión, no como sustituto de tus obligaciones fiscales."
+            },
+            {
+              "title": "Ejemplo práctico",
+              "body": "En la demo, el resumen de dinero muestra 486,50 € de ingresos, 142,30 € de gastos y 344,20 € de beneficio. El margen mostrado es aproximadamente 71 %. Son cifras ilustrativas."
+            },
+            {
+              "title": "Comprueba el resultado",
+              "body": "Comprueba que todos los costes, comisiones y devoluciones estén incluidos en el periodo correcto y conserva los justificantes. Usa la vista para gestión interna; no sustituye contabilidad ni declaraciones fiscales."
             }
           ],
           "notice": {
-            "text": "Guía funcional basada en el catálogo actual. Los nombres de los controles pueden variar según la versión de la aplicación."
+            "text": "La presentación utiliza una interfaz simulada y datos de ejemplo. Los nombres de los controles y su disponibilidad pueden variar; verifica la configuración real antes de activarla."
           }
         },
         "ca": {
@@ -2878,10 +4430,18 @@
             {
               "title": "Comprovar el resultat",
               "body": "Utilitza el resultat com a control de gestió, no com a substitut de les obligacions fiscals."
+            },
+            {
+              "title": "Exemple pràctic",
+              "body": "A la demo, el resum de diners mostra 486,50 € d’ingressos, 142,30 € de despeses i 344,20 € de benefici. El marge és aproximadament 71 %. Són xifres il·lustratives."
+            },
+            {
+              "title": "Comprova el resultat",
+              "body": "Comprova costos, comissions i devolucions al període correcte i conserva justificants. Utilitza la vista per a gestió interna; no substitueix comptabilitat ni declaracions fiscals."
             }
           ],
           "notice": {
-            "text": "Guia funcional basada en el catàleg actual. Els noms dels controls poden variar segons la versió de l’aplicació."
+            "text": "La presentació utilitza una interfície simulada i dades d’exemple. Els noms i la disponibilitat dels controls poden variar; verifica la configuració real abans d’activar-la."
           }
         },
         "en": {
@@ -2900,10 +4460,18 @@
             {
               "title": "Check the result",
               "body": "Use results for management, not as a substitute for tax obligations."
+            },
+            {
+              "title": "Practical example",
+              "body": "In the demo, the money summary shows €486.50 revenue, €142.30 expenses and €344.20 profit, about a 71% margin. These are illustrative figures."
+            },
+            {
+              "title": "Check the result",
+              "body": "Check all costs, fees and refunds belong to the correct period and keep receipts. Use the view for internal management; it does not replace formal accounting or tax filings."
             }
           ],
           "notice": {
-            "text": "Feature guide based on the current catalogue. Control labels may vary by app version."
+            "text": "The presentation uses a simulated interface and sample data. Control names and availability may vary; check actual settings before enabling automation."
           }
         },
         "fr": {
@@ -2922,13 +4490,28 @@
             {
               "title": "Contrôler le résultat",
               "body": "Utilisez les résultats pour la gestion, sans remplacer vos obligations fiscales."
+            },
+            {
+              "title": "Exemple pratique",
+              "body": "Dans la démo, le résumé financier affiche 486,50 € de recettes, 142,30 € de dépenses et 344,20 € de bénéfice, soit environ 71 % de marge. Ce sont des chiffres d’exemple."
+            },
+            {
+              "title": "Contrôlez le résultat",
+              "body": "Vérifiez coûts, commissions et remboursements sur la bonne période, et conservez les justificatifs. Cet outil de gestion ne remplace pas la comptabilité ni les déclarations fiscales."
             }
           ],
           "notice": {
-            "text": "Guide fonctionnel basé sur le catalogue actuel. Les libellés des commandes peuvent varier selon la version."
+            "text": "La présentation utilise une interface simulée et des données d’exemple. Les libellés et la disponibilité peuvent varier ; vérifiez les réglages réels avant activation."
           }
         }
-      }
+      },
+      "presentation_clip": {
+        "locale": "es",
+        "start": 159,
+        "end": 164
+      },
+      "reading_time_minutes": 4,
+      "date": "2026-12-12"
     },
     {
       "slug": "seguidores",
@@ -2956,10 +4539,18 @@
             {
               "title": "Comprobar el resultado",
               "body": "Respeta las preferencias de los usuarios y evita acciones no autorizadas."
+            },
+            {
+              "title": "Ejemplo práctico",
+              "body": "La función aparece en el catálogo, pero el vídeo no desarrolla su configuración y la interfaz ilustrada la marca como próxima en una de las pantallas. Comprueba su disponibilidad antes de intentar activarla."
+            },
+            {
+              "title": "Comprueba el resultado",
+              "body": "Si está disponible, utiliza la información de audiencia para observar tendencias y no para contactar de forma masiva. Evita atribuir nuevas ventas a cambios de seguidores sin comprobar otros factores."
             }
           ],
           "notice": {
-            "text": "Guía funcional basada en el catálogo actual. Los nombres de los controles pueden variar según la versión de la aplicación."
+            "text": "La presentación utiliza una interfaz simulada y datos de ejemplo. Los nombres de los controles y su disponibilidad pueden variar; verifica la configuración real antes de activarla."
           }
         },
         "ca": {
@@ -2978,10 +4569,18 @@
             {
               "title": "Comprovar el resultat",
               "body": "Respecta les preferències dels usuaris i evita accions no autoritzades."
+            },
+            {
+              "title": "Exemple pràctic",
+              "body": "La funció apareix al catàleg, però el vídeo no explica la configuració i una pantalla il·lustrada la marca com a properament. Comprova’n la disponibilitat abans d’activar-la."
+            },
+            {
+              "title": "Comprova el resultat",
+              "body": "Si està disponible, utilitza la informació d’audiència per observar tendències, no per contactar massivament. No atribueixis vendes a canvis de seguidors sense comprovar altres factors."
             }
           ],
           "notice": {
-            "text": "Guia funcional basada en el catàleg actual. Els noms dels controls poden variar segons la versió de l’aplicació."
+            "text": "La presentació utilitza una interfície simulada i dades d’exemple. Els noms i la disponibilitat dels controls poden variar; verifica la configuració real abans d’activar-la."
           }
         },
         "en": {
@@ -3000,10 +4599,18 @@
             {
               "title": "Check the result",
               "body": "Respect user preferences and avoid unauthorised actions."
+            },
+            {
+              "title": "Practical example",
+              "body": "The catalogue lists this feature, but the video does not explain its setup and one illustrated screen marks it as coming soon. Check availability before enabling it."
+            },
+            {
+              "title": "Check the result",
+              "body": "If available, use audience information to observe trends rather than contact people in bulk. Do not attribute new sales to follower changes without checking other factors."
             }
           ],
           "notice": {
-            "text": "Feature guide based on the current catalogue. Control labels may vary by app version."
+            "text": "The presentation uses a simulated interface and sample data. Control names and availability may vary; check actual settings before enabling automation."
           }
         },
         "fr": {
@@ -3022,13 +4629,23 @@
             {
               "title": "Contrôler le résultat",
               "body": "Respectez les préférences et évitez les actions non autorisées."
+            },
+            {
+              "title": "Exemple pratique",
+              "body": "Le catalogue mentionne cette fonction, mais la vidéo ne détaille pas sa configuration et un écran l’indique comme à venir. Vérifiez sa disponibilité avant activation."
+            },
+            {
+              "title": "Contrôlez le résultat",
+              "body": "Si disponible, utilisez les informations d’audience pour observer les tendances, pas pour contacter massivement. N’attribuez pas les ventes aux abonnés sans examiner les autres facteurs."
             }
           ],
           "notice": {
-            "text": "Guide fonctionnel basé sur le catalogue actuel. Les libellés des commandes peuvent varier selon la version."
+            "text": "La présentation utilise une interface simulée et des données d’exemple. Les libellés et la disponibilité peuvent varier ; vérifiez les réglages réels avant activation."
           }
         }
-      }
+      },
+      "reading_time_minutes": 4,
+      "date": "2026-12-12"
     },
     {
       "slug": "asistente-integrado",
@@ -3056,10 +4673,18 @@
             {
               "title": "Comprobar el resultado",
               "body": "Ten presente el límite diario de tu plan: 3, 10 o 30 respuestas."
+            },
+            {
+              "title": "Ejemplo práctico",
+              "body": "La demo muestra una pregunta: «¿Cómo van mis ventas este mes?». El asistente responde con ventas, ingresos y una sugerencia. Según el catálogo, los límites son 3, 10 y 30 respuestas diarias para Básico, Pro y Enterprise."
+            },
+            {
+              "title": "Comprueba el resultado",
+              "body": "Pregunta por un periodo o indicador concreto y compara las cifras con el panel. Las sugerencias de IA son orientativas: no cambies precios o publicaciones sin comprobar que la decisión encaja con tu negocio."
             }
           ],
           "notice": {
-            "text": "Guía funcional basada en el catálogo actual. Los nombres de los controles pueden variar según la versión de la aplicación."
+            "text": "La presentación utiliza una interfaz simulada y datos de ejemplo. Los nombres de los controles y su disponibilidad pueden variar; verifica la configuración real antes de activarla."
           }
         },
         "ca": {
@@ -3078,10 +4703,18 @@
             {
               "title": "Comprovar el resultat",
               "body": "Tingues present el límit diari del pla: 3, 10 o 30 respostes."
+            },
+            {
+              "title": "Exemple pràctic",
+              "body": "La demo mostra la pregunta «Com van les vendes aquest mes?». L’assistent respon amb vendes, ingressos i un suggeriment. Segons el catàleg, els límits són 3, 10 i 30 respostes diàries per a Bàsic, Pro i Enterprise."
+            },
+            {
+              "title": "Comprova el resultat",
+              "body": "Pregunta per un període o indicador concret i contrasta les xifres amb el panell. Els suggeriments d’IA són orientatius: no canviïs preus o anuncis sense comprovar-ho."
             }
           ],
           "notice": {
-            "text": "Guia funcional basada en el catàleg actual. Els noms dels controls poden variar segons la versió de l’aplicació."
+            "text": "La presentació utilitza una interfície simulada i dades d’exemple. Els noms i la disponibilitat dels controls poden variar; verifica la configuració real abans d’activar-la."
           }
         },
         "en": {
@@ -3100,10 +4733,18 @@
             {
               "title": "Check the result",
               "body": "Keep your plan's daily limit in mind: 3, 10 or 30 replies."
+            },
+            {
+              "title": "Practical example",
+              "body": "The demo asks ‘How are my sales doing this month?’ and the assistant returns sales, revenue and a suggestion. The catalogue lists 3, 10 and 30 daily replies for Basic, Pro and Enterprise."
+            },
+            {
+              "title": "Check the result",
+              "body": "Ask about a specific period or metric and compare figures with the dashboard. AI suggestions are advisory: verify before changing prices or listings."
             }
           ],
           "notice": {
-            "text": "Feature guide based on the current catalogue. Control labels may vary by app version."
+            "text": "The presentation uses a simulated interface and sample data. Control names and availability may vary; check actual settings before enabling automation."
           }
         },
         "fr": {
@@ -3122,13 +4763,28 @@
             {
               "title": "Contrôler le résultat",
               "body": "Respectez la limite quotidienne du forfait : 3, 10 ou 30 réponses."
+            },
+            {
+              "title": "Exemple pratique",
+              "body": "La démo demande « Comment vont mes ventes ce mois-ci ? » ; l’assistant répond avec ventes, recettes et suggestion. Le catalogue prévoit 3, 10 et 30 réponses par jour pour Basic, Pro et Enterprise."
+            },
+            {
+              "title": "Contrôlez le résultat",
+              "body": "Posez une question sur une période ou un indicateur précis et comparez au tableau de bord. Les suggestions IA sont indicatives : vérifiez avant de modifier prix ou annonces."
             }
           ],
           "notice": {
-            "text": "Guide fonctionnel basé sur le catalogue actuel. Les libellés des commandes peuvent varier selon la version."
+            "text": "La présentation utilise une interface simulée et des données d’exemple. Les libellés et la disponibilité peuvent varier ; vérifiez les réglages réels avant activation."
           }
         }
-      }
+      },
+      "presentation_clip": {
+        "locale": "es",
+        "start": 165,
+        "end": 173
+      },
+      "reading_time_minutes": 4,
+      "date": "2026-12-12"
     },
     {
       "slug": "multicuenta",
@@ -3156,10 +4812,18 @@
             {
               "title": "Comprobar el resultado",
               "body": "Revisa cada operación y mantén separados los datos de las cuentas."
+            },
+            {
+              "title": "Ejemplo práctico",
+              "body": "La presentación muestra una bandeja unificada con etiquetas de cuenta, como principal, vintage y deporte. Enterprise incluye tres cuentas y el catálogo indica 19,99 €/mes por cada adicional."
+            },
+            {
+              "title": "Comprueba el resultado",
+              "body": "Identifica la cuenta de origen antes de responder, editar o revisar un pedido. Gestiona únicamente cuentas autorizadas y permitidas por Vinted. Mantén separados stock y operaciones para evitar errores."
             }
           ],
           "notice": {
-            "text": "Guía funcional basada en el catálogo actual. Los nombres de los controles pueden variar según la versión de la aplicación."
+            "text": "La presentación utiliza una interfaz simulada y datos de ejemplo. Los nombres de los controles y su disponibilidad pueden variar; verifica la configuración real antes de activarla."
           }
         },
         "ca": {
@@ -3178,10 +4842,18 @@
             {
               "title": "Comprovar el resultat",
               "body": "Revisa cada operació i mantén separades les dades dels comptes."
+            },
+            {
+              "title": "Exemple pràctic",
+              "body": "La presentació mostra una safata unificada amb etiquetes de compte, com principal, vintage i esport. Enterprise inclou tres comptes i el catàleg indica 19,99 €/mes per cada addicional."
+            },
+            {
+              "title": "Comprova el resultat",
+              "body": "Identifica el compte d’origen abans de respondre, editar o revisar una comanda. Gestiona només comptes autoritzats i permesos per Vinted. Mantén separats estoc i operacions."
             }
           ],
           "notice": {
-            "text": "Guia funcional basada en el catàleg actual. Els noms dels controls poden variar segons la versió de l’aplicació."
+            "text": "La presentació utilitza una interfície simulada i dades d’exemple. Els noms i la disponibilitat dels controls poden variar; verifica la configuració real abans d’activar-la."
           }
         },
         "en": {
@@ -3200,10 +4872,18 @@
             {
               "title": "Check the result",
               "body": "Review each action and keep account data separate."
+            },
+            {
+              "title": "Practical example",
+              "body": "The presentation shows a unified inbox with account labels such as main, vintage and sport. Enterprise includes three accounts; the catalogue lists €19.99/month per extra account."
+            },
+            {
+              "title": "Check the result",
+              "body": "Identify the source account before replying, editing or reviewing an order. Manage only authorised accounts permitted by Vinted. Keep stock and operations separate to avoid mistakes."
             }
           ],
           "notice": {
-            "text": "Feature guide based on the current catalogue. Control labels may vary by app version."
+            "text": "The presentation uses a simulated interface and sample data. Control names and availability may vary; check actual settings before enabling automation."
           }
         },
         "fr": {
@@ -3222,13 +4902,28 @@
             {
               "title": "Contrôler le résultat",
               "body": "Vérifiez chaque opération et séparez les données des comptes."
+            },
+            {
+              "title": "Exemple pratique",
+              "body": "La présentation montre une boîte unifiée avec des étiquettes de compte, comme principal, vintage et sport. Enterprise inclut trois comptes ; le catalogue indique 19,99 €/mois par compte supplémentaire."
+            },
+            {
+              "title": "Contrôlez le résultat",
+              "body": "Identifiez le compte source avant réponse, modification ou vérification. Gérez seulement les comptes autorisés par Vinted et séparez stocks et opérations."
             }
           ],
           "notice": {
-            "text": "Guide fonctionnel basé sur le catalogue actuel. Les libellés des commandes peuvent varier selon la version."
+            "text": "La présentation utilise une interface simulée et des données d’exemple. Les libellés et la disponibilité peuvent varier ; vérifiez les réglages réels avant activation."
           }
         }
-      }
+      },
+      "presentation_clip": {
+        "locale": "es",
+        "start": 174,
+        "end": 178
+      },
+      "reading_time_minutes": 4,
+      "date": "2026-12-12"
     },
     {
       "slug": "mover-anuncios",
@@ -3256,10 +4951,18 @@
             {
               "title": "Comprobar el resultado",
               "body": "Verifica el resultado y evita mantener anuncios duplicados prohibidos."
+            },
+            {
+              "title": "Ejemplo práctico",
+              "body": "La demo muestra una cuenta origen y otra destino con artículos seleccionados. Antes de moverlos, comprueba que la transferencia esté permitida, que controles las cuentas y que los artículos no estén vendidos ni reservados."
+            },
+            {
+              "title": "Comprueba el resultado",
+              "body": "Verifica los datos en destino y elimina duplicidades no permitidas. No utilices esta función para eludir bloqueos o restricciones de Vinted; si una cuenta está bloqueada, consulta el soporte de la plataforma."
             }
           ],
           "notice": {
-            "text": "Guía funcional basada en el catálogo actual. Los nombres de los controles pueden variar según la versión de la aplicación."
+            "text": "La presentación utiliza una interfaz simulada y datos de ejemplo. Los nombres de los controles y su disponibilidad pueden variar; verifica la configuración real antes de activarla."
           }
         },
         "ca": {
@@ -3278,10 +4981,18 @@
             {
               "title": "Comprovar el resultat",
               "body": "Verifica el resultat i evita duplicats prohibits."
+            },
+            {
+              "title": "Exemple pràctic",
+              "body": "La demo mostra un compte origen i un destí amb articles seleccionats. Abans de moure’ls, comprova que el trasllat estigui permès, que controlis els comptes i que no estiguin venuts ni reservats."
+            },
+            {
+              "title": "Comprova el resultat",
+              "body": "Verifica les dades al destí i elimina duplicats no permesos. No utilitzis la funció per eludir bloquejos o restriccions; si un compte està bloquejat, consulta el suport de Vinted."
             }
           ],
           "notice": {
-            "text": "Guia funcional basada en el catàleg actual. Els noms dels controls poden variar segons la versió de l’aplicació."
+            "text": "La presentació utilitza una interfície simulada i dades d’exemple. Els noms i la disponibilitat dels controls poden variar; verifica la configuració real abans d’activar-la."
           }
         },
         "en": {
@@ -3300,10 +5011,18 @@
             {
               "title": "Check the result",
               "body": "Verify the result and avoid prohibited duplicate listings."
+            },
+            {
+              "title": "Practical example",
+              "body": "The demo shows source and destination accounts with selected items. Before moving, ensure the transfer is allowed, you control both accounts, and items are not sold or reserved."
+            },
+            {
+              "title": "Check the result",
+              "body": "Verify destination details and resolve prohibited duplicates. Do not use this feature to bypass Vinted restrictions or blocks; contact platform support if an account is blocked."
             }
           ],
           "notice": {
-            "text": "Feature guide based on the current catalogue. Control labels may vary by app version."
+            "text": "The presentation uses a simulated interface and sample data. Control names and availability may vary; check actual settings before enabling automation."
           }
         },
         "fr": {
@@ -3322,13 +5041,28 @@
             {
               "title": "Contrôler le résultat",
               "body": "Contrôlez le résultat et évitez les doublons interdits."
+            },
+            {
+              "title": "Exemple pratique",
+              "body": "La démo montre un compte source et un compte destination avec des articles sélectionnés. Vérifiez que le transfert est autorisé, que vous contrôlez les comptes et que les articles ne sont ni vendus ni réservés."
+            },
+            {
+              "title": "Contrôlez le résultat",
+              "body": "Vérifiez les données à destination et corrigez les doublons interdits. N’utilisez pas la fonction pour contourner les blocages ou restrictions Vinted ; contactez son assistance."
             }
           ],
           "notice": {
-            "text": "Guide fonctionnel basé sur le catalogue actuel. Les libellés des commandes peuvent varier selon la version."
+            "text": "La présentation utilise une interface simulée et des données d’exemple. Les libellés et la disponibilité peuvent varier ; vérifiez les réglages réels avant activation."
           }
         }
-      }
+      },
+      "presentation_clip": {
+        "locale": "es",
+        "start": 179,
+        "end": 184
+      },
+      "reading_time_minutes": 4,
+      "date": "2026-12-12"
     },
     {
       "slug": "satisfaccion-compradores",
@@ -3356,10 +5090,18 @@
             {
               "title": "Comprobar el resultado",
               "body": "Contrasta el indicador con comentarios y experiencias reales."
+            },
+            {
+              "title": "Ejemplo práctico",
+              "body": "La demo indica satisfacción estimada a partir de valoraciones y conversaciones y muestra una escala de −100 a +100. Es una función beta, no una encuesta NPS real validada."
+            },
+            {
+              "title": "Comprueba el resultado",
+              "body": "Revisa qué aspectos aparecen destacados —envío rápido, fidelidad a las fotos, trato o embalaje— y contrástalos con comentarios reales. No interpretes la cifra de ejemplo como resultado de tu tienda."
             }
           ],
           "notice": {
-            "text": "Guía funcional basada en el catálogo actual. Los nombres de los controles pueden variar según la versión de la aplicación."
+            "text": "La presentación utiliza una interfaz simulada y datos de ejemplo. Los nombres de los controles y su disponibilidad pueden variar; verifica la configuración real antes de activarla."
           }
         },
         "ca": {
@@ -3378,10 +5120,18 @@
             {
               "title": "Comprovar el resultat",
               "body": "Contrasta l’indicador amb comentaris i experiències reals."
+            },
+            {
+              "title": "Exemple pràctic",
+              "body": "La demo indica satisfacció estimada a partir de valoracions i converses i mostra una escala de −100 a +100. És una funció beta, no una enquesta NPS real validada."
+            },
+            {
+              "title": "Comprova el resultat",
+              "body": "Revisa aspectes destacats —enviament ràpid, fidelitat a les fotos, tracte o embalatge— i contrasta’ls amb comentaris reals. No interpretis la xifra d’exemple com a resultat de la botiga."
             }
           ],
           "notice": {
-            "text": "Guia funcional basada en el catàleg actual. Els noms dels controls poden variar segons la versió de l’aplicació."
+            "text": "La presentació utilitza una interfície simulada i dades d’exemple. Els noms i la disponibilitat dels controls poden variar; verifica la configuració real abans d’activar-la."
           }
         },
         "en": {
@@ -3400,10 +5150,18 @@
             {
               "title": "Check the result",
               "body": "Compare it with real feedback and experiences."
+            },
+            {
+              "title": "Practical example",
+              "body": "The demo shows estimated satisfaction from reviews and conversations on a −100 to +100 scale. It is a beta feature, not a validated NPS survey."
+            },
+            {
+              "title": "Check the result",
+              "body": "Review highlighted aspects—fast shipping, matching photos, service or packaging—and compare with real feedback. Do not treat the sample score as your shop's result."
             }
           ],
           "notice": {
-            "text": "Feature guide based on the current catalogue. Control labels may vary by app version."
+            "text": "The presentation uses a simulated interface and sample data. Control names and availability may vary; check actual settings before enabling automation."
           }
         },
         "fr": {
@@ -3422,13 +5180,28 @@
             {
               "title": "Contrôler le résultat",
               "body": "Comparez-le aux commentaires et expériences réels."
+            },
+            {
+              "title": "Exemple pratique",
+              "body": "La démo indique une satisfaction estimée à partir d’avis et de conversations sur une échelle de −100 à +100. C’est une fonction bêta, pas une enquête NPS validée."
+            },
+            {
+              "title": "Contrôlez le résultat",
+              "body": "Examinez les aspects mis en avant — envoi rapide, conformité aux photos, accueil, emballage — et comparez aux avis réels. Le score d’exemple n’est pas celui de votre boutique."
             }
           ],
           "notice": {
-            "text": "Guide fonctionnel basé sur le catalogue actuel. Les libellés des commandes peuvent varier selon la version."
+            "text": "La présentation utilise une interface simulée et des données d’exemple. Les libellés et la disponibilité peuvent varier ; vérifiez les réglages réels avant activation."
           }
         }
-      }
+      },
+      "presentation_clip": {
+        "locale": "es",
+        "start": 184,
+        "end": 188
+      },
+      "reading_time_minutes": 4,
+      "date": "2026-12-12"
     },
     {
       "slug": "modo-privado",
@@ -3454,10 +5227,18 @@
             {
               "title": "Comprobar el resultado",
               "body": "Revisa la captura completa antes de enviarla a terceros."
+            },
+            {
+              "title": "Ejemplo práctico",
+              "body": "En el vídeo, el modo privado difumina datos de cuentas y chats al compartir pantalla. Es una ayuda de visualización, no una garantía de anonimización ni una política de eliminación de datos."
+            },
+            {
+              "title": "Comprueba el resultado",
+              "body": "Actívalo antes de grabar o mostrar el panel. Revisa manualmente cada zona visible: nombres, fotos, direcciones, notificaciones y pestañas. Si queda información personal, ocúltala antes de compartir."
             }
           ],
           "notice": {
-            "text": "Guía funcional basada en el catálogo actual. Los nombres de los controles pueden variar según la versión de la aplicación."
+            "text": "La presentación utiliza una interfaz simulada y datos de ejemplo. Los nombres de los controles y su disponibilidad pueden variar; verifica la configuración real antes de activarla."
           }
         },
         "ca": {
@@ -3476,10 +5257,18 @@
             {
               "title": "Comprovar el resultat",
               "body": "Revisa la captura completa abans d’enviar-la a tercers."
+            },
+            {
+              "title": "Exemple pràctic",
+              "body": "Al vídeo, el mode privat difumina dades de comptes i xats quan comparteixes pantalla. És una ajuda visual, no una garantia d’anonimització ni una política d’eliminació."
+            },
+            {
+              "title": "Comprova el resultat",
+              "body": "Activa’l abans de gravar o mostrar el panell. Revisa manualment noms, fotos, adreces, notificacions i pestanyes. Si hi ha informació personal, oculta-la abans de compartir."
             }
           ],
           "notice": {
-            "text": "Guia funcional basada en el catàleg actual. Els noms dels controls poden variar segons la versió de l’aplicació."
+            "text": "La presentació utilitza una interfície simulada i dades d’exemple. Els noms i la disponibilitat dels controls poden variar; verifica la configuració real abans d’activar-la."
           }
         },
         "en": {
@@ -3498,10 +5287,18 @@
             {
               "title": "Check the result",
               "body": "Review the entire screenshot before sharing it with others."
+            },
+            {
+              "title": "Practical example",
+              "body": "In the video, private mode blurs account and chat details for screen sharing. It is a display aid, not a guarantee of anonymisation or a data-deletion policy."
+            },
+            {
+              "title": "Check the result",
+              "body": "Enable it before recording or showing the dashboard. Manually check names, photos, addresses, notifications and tabs. Hide any remaining personal information before sharing."
             }
           ],
           "notice": {
-            "text": "Feature guide based on the current catalogue. Control labels may vary by app version."
+            "text": "The presentation uses a simulated interface and sample data. Control names and availability may vary; check actual settings before enabling automation."
           }
         },
         "fr": {
@@ -3520,13 +5317,28 @@
             {
               "title": "Contrôler le résultat",
               "body": "Examinez la capture complète avant de la transmettre."
+            },
+            {
+              "title": "Exemple pratique",
+              "body": "Dans la vidéo, le mode privé floute les comptes et chats lors du partage d’écran. C’est une aide visuelle, pas une garantie d’anonymisation ni une politique de suppression."
+            },
+            {
+              "title": "Contrôlez le résultat",
+              "body": "Activez-le avant d’enregistrer ou de montrer le tableau de bord. Vérifiez noms, photos, adresses, notifications et onglets. Masquez toute donnée personnelle restante."
             }
           ],
           "notice": {
-            "text": "Guide fonctionnel basé sur le catalogue actuel. Les libellés des commandes peuvent varier selon la version."
+            "text": "La présentation utilise une interface simulée et des données d’exemple. Les libellés et la disponibilité peuvent varier ; vérifiez les réglages réels avant activation."
           }
         }
-      }
+      },
+      "presentation_clip": {
+        "locale": "es",
+        "start": 193,
+        "end": 198
+      },
+      "reading_time_minutes": 4,
+      "date": "2026-12-12"
     },
     {
       "slug": "acceso-movil",
@@ -3552,10 +5364,18 @@
             {
               "title": "Comprobar el resultado",
               "body": "Accede y comprueba las funciones disponibles en tu dispositivo."
+            },
+            {
+              "title": "Ejemplo práctico",
+              "body": "La presentación enseña el panel de actividad en un teléfono junto a la vista de ordenador: ventas, ingresos, chats y pedidos por enviar. No presupone que todas las acciones estén disponibles en todos los dispositivos."
+            },
+            {
+              "title": "Comprueba el resultado",
+              "body": "Abre start.vinbot.app en tu navegador, revisa la cuenta y comprueba el panel y los pedidos. Si compartes el dispositivo, cierra sesión al terminar; no guardes credenciales en dispositivos ajenos."
             }
           ],
           "notice": {
-            "text": "Guía funcional basada en el catálogo actual. Los nombres de los controles pueden variar según la versión de la aplicación."
+            "text": "La presentación utiliza una interfaz simulada y datos de ejemplo. Los nombres de los controles y su disponibilidad pueden variar; verifica la configuración real antes de activarla."
           }
         },
         "ca": {
@@ -3574,10 +5394,18 @@
             {
               "title": "Comprovar el resultat",
               "body": "Accedeix-hi i comprova les funcions disponibles al dispositiu."
+            },
+            {
+              "title": "Exemple pràctic",
+              "body": "La presentació ensenya el panell d’activitat al mòbil al costat de l’ordinador: vendes, ingressos, xats i comandes per enviar. No pressuposa totes les accions disponibles en tots els dispositius."
+            },
+            {
+              "title": "Comprova el resultat",
+              "body": "Obre start.vinbot.app al navegador, comprova el compte, el panell i les comandes. Si comparteixes dispositiu, tanca sessió en acabar; no desis credencials en dispositius aliens."
             }
           ],
           "notice": {
-            "text": "Guia funcional basada en el catàleg actual. Els noms dels controls poden variar segons la versió de l’aplicació."
+            "text": "La presentació utilitza una interfície simulada i dades d’exemple. Els noms i la disponibilitat dels controls poden variar; verifica la configuració real abans d’activar-la."
           }
         },
         "en": {
@@ -3596,10 +5424,18 @@
             {
               "title": "Check the result",
               "body": "Sign in and check the features available on your device."
+            },
+            {
+              "title": "Practical example",
+              "body": "The presentation shows a phone activity dashboard beside the desktop: sales, revenue, chats and orders awaiting shipment. It does not establish that every action is available on every device."
+            },
+            {
+              "title": "Check the result",
+              "body": "Open start.vinbot.app in your browser, check the account and review dashboard and orders. Sign out on shared devices; do not save credentials on other people's devices."
             }
           ],
           "notice": {
-            "text": "Feature guide based on the current catalogue. Control labels may vary by app version."
+            "text": "The presentation uses a simulated interface and sample data. Control names and availability may vary; check actual settings before enabling automation."
           }
         },
         "fr": {
@@ -3618,13 +5454,28 @@
             {
               "title": "Contrôler le résultat",
               "body": "Connectez-vous et vérifiez les fonctions disponibles sur votre appareil."
+            },
+            {
+              "title": "Exemple pratique",
+              "body": "La présentation montre le tableau de bord mobile à côté de l’ordinateur : ventes, recettes, chats et commandes à expédier. Elle ne confirme pas que toutes les actions existent sur chaque appareil."
+            },
+            {
+              "title": "Contrôlez le résultat",
+              "body": "Ouvrez start.vinbot.app dans le navigateur, vérifiez le compte et consultez les commandes. Déconnectez-vous sur les appareils partagés ; n’y enregistrez pas vos identifiants."
             }
           ],
           "notice": {
-            "text": "Guide fonctionnel basé sur le catalogue actuel. Les libellés des commandes peuvent varier selon la version."
+            "text": "La présentation utilise une interface simulée et des données d’exemple. Les libellés et la disponibilité peuvent varier ; vérifiez les réglages réels avant activation."
           }
         }
-      }
+      },
+      "presentation_clip": {
+        "locale": "es",
+        "start": 189,
+        "end": 193
+      },
+      "reading_time_minutes": 4,
+      "date": "2026-12-12"
     }
   ]
 }

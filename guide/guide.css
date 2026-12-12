@@ -1139,3 +1139,5 @@ select {
     transition-duration: .01ms !important;
   }
 }
+
+.article-presentation-clip{margin:28px 0;padding:20px;border:1px solid #dce7f3;border-radius:16px}.article-presentation-clip video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#101a2b;border-radius:12px;margin-top:12px}.article-presentation-clip .clip-time{font-variant-numeric:tabular-nums;font-weight:650;color:#1765dc}.article-presentation-clip button[hidden]{display:none!important}.article-step p{line-height:1.75}
