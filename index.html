@@ -25,13 +25,14 @@
 
     <link rel="stylesheet" href="/styles.css?v=20261212-compact-catalog" />
     <script src="/assets/icons-local.js"></script>
-    <script src="/main.js?v=20261212-conversion2" defer></script>
+    <script src="/main.js?v=20261212-growth3" defer></script>
     <title>Vinbot | Automatiza tus ventas en Vinted</title>
     <link rel="stylesheet" href="/assets/site-refresh.css?v=20261212-brand" />
     <script defer src="/assets/privacy.js?v=2"></script>
 
-      <link rel="stylesheet" href="/assets/storefront.css?v=9" />
-  </head>
+      <link rel="stylesheet" href="/assets/storefront.css?v=10" />
+  <script defer src="/assets/conversion-events.js?v=1"></script>
+</head>
   <body>
     <a class="skip-link" href="#contenido" data-copy="skip">Saltar al contenido</a>
 
@@ -72,7 +73,7 @@
             </div>
           </div>
           <a class="nav-login" href="https://start.vinbot.app/" data-copy="login">Iniciar sesión</a>
-          <a class="button button-primary button-small" href="https://start.vinbot.app/" data-storefront="trialAction">Probar gratis</a>
+          <a class="button button-primary button-small" href="https://start.vinbot.app/" data-conversion-source="header" data-storefront="trialAction">Probar gratis</a>
         </div>
       </nav>
     </header>
@@ -84,7 +85,7 @@
             <div class="storefront-hero-title-row"><img class="storefront-hero-mascot" src="/assets/vinbot/mascota/vinbot-hero-salutacio.webp" alt="" width="210" height="280" fetchpriority="high" /><h1 data-storefront="headline">Tu negocio de Vinted, al siguiente nivel.</h1></div>
             <p class="hero-description" data-storefront="sub">Automatiza negociaciones, crea anuncios con IA, organiza tus envíos y controla tu actividad desde una única plataforma.</p>
             <div class="hero-actions">
-              <a class="button button-primary" href="https://start.vinbot.app/" data-copy="heroPrimary">Probar 7 días gratis <i data-lucide="arrow-right" aria-hidden="true"></i></a>
+              <a class="button button-primary" href="https://start.vinbot.app/" data-conversion-source="hero" data-copy="heroPrimary">Probar 7 días gratis <i data-lucide="arrow-right" aria-hidden="true"></i></a>
               <a class="button button-secondary" href="#presentacion" data-conversion="video">Ver vídeo de presentación</a>
             </div>
             <p class="hero-note"><i data-lucide="circle-check" aria-hidden="true"></i><span data-storefront="note">Sin tarjeta · 7 días gratis</span></p>
@@ -113,9 +114,11 @@
       <section class="product-section surface-light" id="funcionalidades">
         <div class="container">
           <h2 class="storefront-heading" data-storefront="features">Funcionalidades</h2>
-          <div id="product-groups"></div>
+          <div class="feature-filters" id="feature-filters" role="group"></div><div id="product-groups"></div>
         </div>
       </section>
+
+      <section class="container time-estimator" id="ahorro-tiempo" aria-labelledby="time-title"><div class="time-controls"><h2 id="time-title" data-growth="title">¿Cuánto tiempo podrías recuperar?</h2><p data-growth="intro">Estima las horas que podrías liberar de tareas repetitivas según tu propia operativa.</p><div class="time-input"><label for="time-hours" data-growth="hours">Horas que dedicas a tareas repetitivas por semana</label><div><input id="time-hours" type="range" min="1" max="40" step="1" value="10"><output id="time-hours-value" for="time-hours">10 h</output></div></div><div class="time-input"><label for="time-share" data-growth="share">Porcentaje de ese trabajo que podrías ahorrar</label><div><input id="time-share" type="range" min="0" max="100" step="5" value="50"><output id="time-share-value" for="time-share">50 %</output></div></div></div><div class="time-results" aria-live="polite"><p data-growth="year">Horas recuperadas al año</p><strong id="time-year">260 h</strong><div class="time-small-results"><div><span data-growth="week">Horas por semana</span><b id="time-week">5 h</b></div><div><span data-growth="month">Horas por mes</span><b id="time-month">21,7 h</b></div></div><a class="button button-primary" href="https://start.vinbot.app/" data-conversion-source="time_estimator" data-growth="trial">Prueba Vinbot 7 días gratis</a><small data-growth="note">Sin tarjeta · 0 € hoy</small></div><p class="time-disclaimer" data-growth="estimate">Simulación basada en tus hipótesis: 52 semanas al año. No mide ni garantiza el ahorro real de Vinbot.</p></section>
 
       <section class="pricing-section surface-light" id="planes">
         <div class="container">
@@ -164,7 +167,7 @@
         </div>
       </section>
 
-      <section id="resenas" class="reviews-section"><div class="container"><header class="storefront-section-header"><h2 class="storefront-heading" data-storefront="reviews">Opiniones sobre Vinbot</h2><p data-storefront="reviewDesc">Experiencias de nuestra comunidad de vendedores.</p></header><div class="reviews-grid" id="reviews-grid" hidden></div><div class="review-invite"><p data-storefront="reviewEmpty">¿Ya utilizas Vinbot? Cuéntanos tu experiencia.</p><a id="review-contact" class="button button-secondary" href="mailto:pol@vinbot.app" data-storefront="reviewCTA">Compartir mi opinión</a></div><div class="conversion-review-action"><a class="button button-primary" href="https://start.vinbot.app/" data-conversion="trial">Empieza tus 7 días gratis</a><p data-conversion="note">Sin tarjeta · 0 € hoy</p></div></div></section>
+      <section id="resenas" class="reviews-section"><div class="container"><header class="storefront-section-header"><h2 class="storefront-heading" data-storefront="reviews">Opiniones sobre Vinbot</h2><p data-storefront="reviewDesc">Experiencias de nuestra comunidad de vendedores.</p></header><div class="reviews-grid" id="reviews-grid" hidden></div><div class="review-invite"><p data-storefront="reviewEmpty">¿Ya utilizas Vinbot? Cuéntanos tu experiencia.</p><a id="review-contact" class="button button-secondary" href="mailto:pol@vinbot.app" data-storefront="reviewCTA">Compartir mi opinión</a></div><div class="conversion-review-action"><a class="button button-primary" href="https://start.vinbot.app/" data-conversion-source="reviews" data-conversion="trial">Empieza tus 7 días gratis</a><p data-conversion="note">Sin tarjeta · 0 € hoy</p></div></div></section>
 
       <section class="faq-section surface-light" id="preguntas">
         <div class="container faq-layout">
@@ -174,7 +177,7 @@
             
             
           </div>
-          <div class="faq-list" id="faq-list"></div>
+          <div class="faq-list" id="faq-list"></div><div class="conversion-support"><p data-growth="contact">¿Tienes dudas antes de empezar?</p><a href="mailto:pol@vinbot.app" data-growth="contactAction">Habla con nuestro equipo</a></div>
         </div>
       </section>
 
@@ -205,7 +208,7 @@
       </div>
     </footer>
     <div class="mobile-cta">
-      <a class="button button-primary" href="https://start.vinbot.app/" data-copy="mobileCta">Probar 7 días gratis</a>
+      <a class="button button-primary" href="https://start.vinbot.app/" data-conversion-source="mobile" data-copy="mobileCta">Probar 7 días gratis</a>
     </div>
   </body>
 </html>
