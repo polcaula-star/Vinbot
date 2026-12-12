@@ -70,3 +70,8 @@ Cuando DNS, Pages, Access y OAuth estén configurados, abre <https://vinbot.app/
 En Cloudflare Pages: `GITHUB_CLIENT_ID`, `GITHUB_CLIENT_SECRET`, `ALLOWED_GITHUB_LOGIN`, `GITHUB_OAUTH_SCOPE`, `CF_ACCESS_TEAM_DOMAIN`, `CF_ACCESS_AUD` y `ADMIN_EMAIL`. En `admin/config.yml`: el propietario real del repositorio. En GitHub: la OAuth App con callback `https://vinbot.app/api/callback`. En Zero Trust: proveedor GitHub y política Access limitada a tu correo.
 
 Conecta el dominio `vinbot.app` antes de iniciar OAuth, porque GitHub valida el callback exacto. La dashboard existente no se modifica y los botones de prueba y acceso apuntan a <https://start.vinbot.app/>.
+
+## Vídeo de presentación
+El MP4 español actual está en `assets/vinbot/presentation/vinbot-es.mp4` y se declara en `content/presentation.json`. La presentación aparece en la sección principal; catalán, inglés y francés usan el vídeo español hasta que se configuren versiones propias. El reproductor no se reproduce automáticamente y usa `preload="none"`.
+
+Para sustituirlo, guarda el MP4 en `assets/vinbot/presentation/` y actualiza `videos.es.src`. Puedes añadir una portada y subtítulos WebVTT mediante `poster` y `captions`, o configurar archivos independientes para ca, en y fr. El recurso debe servirse desde el mismo origen, con un Content-Type de vídeo válido y soporte para solicitudes HEAD. Comprueba la reproducción en móvil y escritorio antes de publicar.

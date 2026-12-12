@@ -1,0 +1,238 @@
+{
+  "reviews": [
+    {
+      "name": "Pablo García",
+      "originalLocale": "es",
+      "text": "Es una pasada, me ha quitado muchas horas de trabajo y me ha automatizado todo mi armario. Ahora solo me conecto para hacer los paquetes.",
+      "locales": {
+        "es": "Es una pasada, me ha quitado muchas horas de trabajo y me ha automatizado todo mi armario. Ahora solo me conecto para hacer los paquetes.",
+        "en": "It's amazing. It's saved me many hours of work and automated my entire wardrobe. Now I only log in to prepare parcels.",
+        "ca": "És una passada, m'ha estalviat moltes hores de feina i m'ha automatitzat tot l'armari. Ara només em connecto per preparar els paquets.",
+        "fr": "C’est génial, j’ai économisé beaucoup d’heures de travail et automatisé toute ma garde-robe. Maintenant, je ne me connecte que pour préparer les colis.",
+        "de": "Es ist unglaublich, ich spare viele Arbeitsstunden und mein ganzer Kleiderschrank ist automatisiert. Jetzt melde ich mich nur noch an, um Pakete vorzubereiten.",
+        "it": "È fantastico, mi ha fatto risparmiare molte ore di lavoro e ha automatizzato tutto il mio armadio. Ora accedo solo per preparare i pacchi.",
+        "pt": "É incrível, poupou-me muitas horas de trabalho e automatizou todo o meu armário. Agora só entro para preparar as encomendas."
+      },
+      "rating": null,
+      "confirmed": true,
+      "published": true,
+      "photoConsent": false
+    },
+    {
+      "name": "Pedro Jimenez",
+      "originalLocale": "es",
+      "text": "La republicación de productos hace que venda mucho más.",
+      "locales": {
+        "es": "La republicación de productos hace que venda mucho más.",
+        "en": "Relisting products helps me sell much more.",
+        "ca": "La republicació de productes fa que vengui molt més.",
+        "fr": "La republication des articles me permet de vendre beaucoup plus.",
+        "de": "Durch das Neueinstellen von Artikeln verkaufe ich viel mehr.",
+        "it": "Ripubblicare i prodotti mi fa vendere molto di più.",
+        "pt": "A republicação dos produtos faz-me vender muito mais."
+      },
+      "rating": null,
+      "confirmed": true,
+      "published": true,
+      "photoConsent": false
+    },
+    {
+      "name": "Marc Garcia",
+      "originalLocale": "en",
+      "text": "Literally amazing! As a big seller, it saves me so much time and effort. The developer is incredibly helpful and always willing to assist. Highly recommend this extension!",
+      "locales": {
+        "es": "¡Literalmente increíble! Como gran vendedor, me ahorra muchísimo tiempo y esfuerzo. El desarrollador es muy servicial y siempre está dispuesto a ayudar. ¡Recomiendo mucho esta extensión!",
+        "en": "Literally amazing! As a big seller, it saves me so much time and effort. The developer is incredibly helpful and always willing to assist. Highly recommend this extension!",
+        "ca": "Literalment increïble! Com a gran venedor, m'estalvia moltíssim temps i esforç. El desenvolupador és molt atent i sempre disposat a ajudar. Recomano molt aquesta extensió!",
+        "fr": "Vraiment incroyable ! En tant que gros vendeur, je gagne énormément de temps et d’efforts. Le développeur est très serviable et toujours prêt à aider. Je recommande vivement cette extension !",
+        "de": "Einfach unglaublich! Als Großverkäufer spare ich sehr viel Zeit und Aufwand. Der Entwickler ist sehr hilfsbereit und immer bereit zu helfen. Ich empfehle diese Erweiterung sehr!",
+        "it": "Davvero incredibile! Come grande venditore, risparmio moltissimo tempo e fatica. Lo sviluppatore è molto disponibile e sempre pronto ad aiutare. Consiglio vivamente questa estensione!",
+        "pt": "Literalmente incrível! Como grande vendedor, poupa-me imenso tempo e esforço. O programador é muito prestável e está sempre disposto a ajudar. Recomendo vivamente esta extensão!"
+      },
+      "rating": null,
+      "confirmed": true,
+      "published": true,
+      "photoConsent": false
+    },
+    {
+      "name": "Maria Vazquez",
+      "originalLocale": "en",
+      "text": "Very handy extension for managing your Vinted listings!",
+      "locales": {
+        "es": "¡Una extensión muy práctica para gestionar tus anuncios de Vinted!",
+        "en": "Very handy extension for managing your Vinted listings!",
+        "ca": "Una extensió molt pràctica per gestionar els anuncis de Vinted!",
+        "fr": "Une extension très pratique pour gérer vos annonces Vinted !",
+        "de": "Eine sehr praktische Erweiterung zur Verwaltung deiner Vinted-Anzeigen!",
+        "it": "Un’estensione molto pratica per gestire gli annunci Vinted!",
+        "pt": "Uma extensão muito prática para gerir os anúncios da Vinted!"
+      },
+      "rating": null,
+      "confirmed": true,
+      "published": true,
+      "photoConsent": false
+    },
+    {
+      "name": "Jana Velazquez",
+      "originalLocale": "en",
+      "text": "Amazing app, no issues. I've been selling a lot more since using it. And it saves so much time.",
+      "locales": {
+        "es": "Aplicación increíble, sin problemas. Vendo mucho más desde que la utilizo y me ahorra muchísimo tiempo.",
+        "en": "Amazing app, no issues. I've been selling a lot more since using it. And it saves so much time.",
+        "ca": "Aplicació increïble, sense problemes. Venc molt més des que la faig servir i m'estalvia moltíssim temps.",
+        "fr": "Une application incroyable, aucun problème. Je vends beaucoup plus depuis que je l’utilise et je gagne énormément de temps.",
+        "de": "Tolle App, keine Probleme. Seit ich sie nutze, verkaufe ich viel mehr und spare sehr viel Zeit.",
+        "it": "App fantastica, nessun problema. Vendo molto di più da quando la uso e risparmio moltissimo tempo.",
+        "pt": "Aplicação incrível, sem problemas. Vendo muito mais desde que a utilizo e poupa-me imenso tempo."
+      },
+      "rating": null,
+      "confirmed": true,
+      "published": true,
+      "photoConsent": false
+    },
+    {
+      "name": "Alex Canoves",
+      "originalLocale": "es",
+      "text": "Me permite sacarme un sobresueldo mientras puedo centrarme en mi trabajo.",
+      "locales": {
+        "es": "Me permite sacarme un sobresueldo mientras puedo centrarme en mi trabajo.",
+        "en": "It lets me earn extra income while focusing on my job.",
+        "ca": "Em permet treure'm un sobresou mentre em centro en la meva feina.",
+        "fr": "Cela me permet de gagner un revenu complémentaire tout en me concentrant sur mon travail.",
+        "de": "So kann ich etwas dazuverdienen und mich gleichzeitig auf meine Arbeit konzentrieren.",
+        "it": "Mi permette di guadagnare qualcosa in più mentre mi concentro sul lavoro.",
+        "pt": "Permite-me obter um rendimento extra enquanto me concentro no meu trabalho."
+      },
+      "rating": null,
+      "confirmed": true,
+      "published": true,
+      "photoConsent": false
+    },
+    {
+      "name": "Maria Cardenas",
+      "originalLocale": "es",
+      "text": "Automatizar mi Vinted ha sido lo mejor que he hecho para aumentar mis ventas.",
+      "locales": {
+        "es": "Automatizar mi Vinted ha sido lo mejor que he hecho para aumentar mis ventas.",
+        "en": "Automating my Vinted has been the best thing I've done to increase my sales.",
+        "ca": "Automatitzar el meu Vinted ha estat el millor que he fet per augmentar les vendes.",
+        "fr": "Automatiser mon Vinted est la meilleure chose que j’ai faite pour augmenter mes ventes.",
+        "de": "Mein Vinted zu automatisieren war das Beste, was ich zur Steigerung meiner Verkäufe getan habe.",
+        "it": "Automatizzare il mio Vinted è stata la cosa migliore che ho fatto per aumentare le vendite.",
+        "pt": "Automatizar a minha Vinted foi a melhor coisa que fiz para aumentar as vendas."
+      },
+      "rating": null,
+      "confirmed": true,
+      "published": true,
+      "photoConsent": false
+    },
+    {
+      "name": "Mario Ramos",
+      "originalLocale": "es",
+      "text": "La nueva función de control de lotes es una pasada.",
+      "locales": {
+        "es": "La nueva función de control de lotes es una pasada.",
+        "en": "The new lot management feature is amazing.",
+        "ca": "La nova funció de control de lots és una passada.",
+        "fr": "La nouvelle fonction de gestion des lots est géniale.",
+        "de": "Die neue Funktion zur Paketverwaltung ist klasse.",
+        "it": "La nuova funzione di gestione dei lotti è fantastica.",
+        "pt": "A nova função de gestão de lotes é incrível."
+      },
+      "rating": null,
+      "confirmed": true,
+      "published": true,
+      "photoConsent": false
+    },
+    {
+      "name": "Paco Jimenez",
+      "originalLocale": "es",
+      "text": "Todo bien.",
+      "locales": {
+        "es": "Todo bien.",
+        "en": "All good.",
+        "ca": "Tot bé.",
+        "fr": "Tout va bien.",
+        "de": "Alles gut.",
+        "it": "Tutto bene.",
+        "pt": "Tudo bem."
+      },
+      "rating": null,
+      "confirmed": true,
+      "published": true,
+      "photoConsent": false
+    },
+    {
+      "name": "Aniol Gomez",
+      "originalLocale": "es",
+      "text": "Todo súper bien, la creación automática de anuncios me ayuda muchísimo y me ahorra mucho trabajo.",
+      "locales": {
+        "es": "Todo súper bien, la creación automática de anuncios me ayuda muchísimo y me ahorra mucho trabajo.",
+        "en": "Everything's great. Automatic listing creation helps me a lot and saves me a lot of work.",
+        "ca": "Tot súper bé, la creació automàtica d'anuncis m'ajuda moltíssim i m'estalvia molta feina.",
+        "fr": "Tout est super, la création automatique d’annonces m’aide énormément et m’épargne beaucoup de travail.",
+        "de": "Alles super, das automatische Erstellen von Anzeigen hilft mir sehr und spart viel Arbeit.",
+        "it": "Tutto benissimo, la creazione automatica degli annunci mi aiuta tantissimo e mi risparmia molto lavoro.",
+        "pt": "Tudo ótimo, a criação automática de anúncios ajuda-me imenso e poupa-me muito trabalho."
+      },
+      "rating": null,
+      "confirmed": true,
+      "published": true,
+      "photoConsent": false
+    },
+    {
+      "name": "Sergi Gamez",
+      "originalLocale": "es",
+      "text": "La posibilidad de pasarme los items de una cuenta a la otra me da mucha tranquilidad en caso de bloqueo de alguna cuenta.",
+      "locales": {
+        "es": "La posibilidad de pasarme los items de una cuenta a la otra me da mucha tranquilidad en caso de bloqueo de alguna cuenta.",
+        "en": "Being able to move items from one account to another gives me peace of mind if an account is blocked.",
+        "ca": "Poder passar els articles d'un compte a un altre em dona molta tranquil·litat en cas de bloqueig d'un compte.",
+        "fr": "Pouvoir transférer des articles d’un compte à un autre me rassure en cas de blocage d’un compte.",
+        "de": "Artikel zwischen Konten verschieben zu können, beruhigt mich, falls ein Konto gesperrt wird.",
+        "it": "Poter trasferire gli articoli da un account all’altro mi dà tranquillità se un account viene bloccato.",
+        "pt": "Poder transferir artigos de uma conta para outra dá-me tranquilidade caso uma conta seja bloqueada."
+      },
+      "rating": null,
+      "confirmed": true,
+      "published": true,
+      "photoConsent": false
+    },
+    {
+      "name": "Iker Aceña",
+      "originalLocale": "es",
+      "text": "Los likes automáticos a mis artículos me permiten vender los artículos en pocas horas.",
+      "locales": {
+        "es": "Los likes automáticos a mis artículos me permiten vender los artículos en pocas horas.",
+        "en": "Automatic likes on my items help me sell them within a few hours.",
+        "ca": "Els m'agrada automàtics als meus articles em permeten vendre'ls en poques hores.",
+        "fr": "Les favoris automatiques sur mes articles me permettent de les vendre en quelques heures.",
+        "de": "Automatische Likes für meine Artikel helfen mir, sie in wenigen Stunden zu verkaufen.",
+        "it": "I like automatici ai miei articoli mi permettono di venderli in poche ore.",
+        "pt": "Os gostos automáticos nos meus artigos permitem-me vendê-los em poucas horas."
+      },
+      "rating": null,
+      "confirmed": true,
+      "published": true,
+      "photoConsent": false
+    },
+    {
+      "name": "Jan Gutierrez",
+      "originalLocale": "es",
+      "text": "Una pasada, funciona muy bien, me parece barata.",
+      "locales": {
+        "es": "Una pasada, funciona muy bien, me parece barata.",
+        "en": "Amazing, it works very well and I find it affordable.",
+        "ca": "Una passada, funciona molt bé i em sembla barata.",
+        "fr": "Génial, ça fonctionne très bien et je trouve le prix abordable.",
+        "de": "Super, es funktioniert sehr gut und ich finde es günstig.",
+        "it": "Fantastico, funziona molto bene e lo trovo economico.",
+        "pt": "Incrível, funciona muito bem e acho o preço acessível."
+      },
+      "rating": null,
+      "confirmed": true,
+      "published": true,
+      "photoConsent": false
+    }
+  ]
+}

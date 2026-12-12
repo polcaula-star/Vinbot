@@ -1,0 +1,5 @@
+# Full-body Vinbot assistant
+
+Original full-body greeting mascot; dismissible speech bubble with three bounded messages; no automatic opening. Browser-local retrieval uses complete published guide steps/examples, product catalogue, plan features, canonical prices, affiliate FAQ, approved reviews and shared legal draft. Legal status disclosed. Last identified topic/plan remains in page memory, clears on reset/refresh; no questions leave browser. Seven UI languages; English document fallback labeled for DE/IT/PT. Deterministic retrieval, not generative AI, no API or external tracking. Test browser layout, mobile and signup before production.
+
+Maintenance: `node scripts/sync-helper-catalogue.cjs` regenerates plan/feature knowledge from main.js; `node scripts/sync-helper-catalogue.cjs --check` detects stale catalogue; `node scripts/check-helper.cjs` checks representative multilingual questions and follow-ups. `node scripts/check-storefront.cjs` remains the site integrity check. Scripts are not yet wired into CI. Price and legal data are shared at runtime; guide/affiliate/review data read from source JSON. Changes to FAQ or aliases still need review.

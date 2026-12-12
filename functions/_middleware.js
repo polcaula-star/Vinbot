@@ -28,7 +28,15 @@ async function verifyAccessToken(token, env) {
 
 export async function onRequest({ request, env, next }) {
   const path = new URL(request.url).pathname;
-  if (path !== '/admin' && !path.startsWith('/admin/')) return next();
+  if (path !== '/admin' && !path.startsWith('/admin/')) {
+    const response=await next(); const headers=new Headers(response.headers);
+    headers.set('X-Content-Type-Options','nosniff');
+    headers.set('Referrer-Policy','strict-origin-when-cross-origin');
+    headers.set('X-Frame-Options','DENY');
+    headers.set('Permissions-Policy','camera=(), microphone=(), geolocation=(), payment=()');
+    if (!path.startsWith('/api/')) headers.set('Content-Security-Policy',"default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; media-src 'self'; frame-src https://www.youtube-nocookie.com https://player.vimeo.com; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'");
+    return new Response(response.body,{status:response.status,statusText:response.statusText,headers});
+  }
 
   const token = request.headers.get('cf-access-jwt-assertion');
   try {

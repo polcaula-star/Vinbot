@@ -8,3 +8,17 @@
 /en/ /index.html 200
 /fr /index.html 200
 /fr/ /index.html 200
+/privacy /legal/index.html 200
+/terms /legal/index.html 200
+/contact /legal/index.html 200
+/cookies /legal/index.html 200
+/security /legal/index.html 200
+/de /index.html 200
+/de/ /index.html 200
+/it /index.html 200
+/it/ /index.html 200
+/pt /index.html 200
+/pt/ /index.html 200
+
+/affiliates /afiliados/ 302
+/affiliates/ /afiliados/ 302

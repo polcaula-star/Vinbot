@@ -1,0 +1,3 @@
+# Storefront review
+
+Homepage follows a compact independent SaaS layout: introduction, video, features, plans, reviews, FAQ, guides, footer. Removed planner, duplicate workflow and standalone trust/CTA sections from homepage. All 24 feature links and the full guide library remain. Prices and legal/cookie pages preserved. The free-trial card reflects the existing seven-day no-card offer. Reviews JSON is intentionally empty: add only authorised, genuine Vinbot customer feedback; no copied reviews or invented ratings. Verify mobile layout and playback before production. Existing presentation video files remain untouched.

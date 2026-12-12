@@ -1,0 +1,185 @@
+{
+  "notice": "FICTIONAL DESIGN EXAMPLES ONLY — not customer feedback, not verified ratings, never publish as testimonials.",
+  "examples": [
+    {
+      "id": 1,
+      "locales": {
+        "es": "El negociador me ayuda a mantener mis márgenes sin estar pendiente de cada oferta.",
+        "ca": "El negociador m’ajuda a mantenir els marges sense estar pendent de cada oferta.",
+        "en": "The negotiation tool helps me protect my margins without watching every offer.",
+        "fr": "Le négociateur m’aide à préserver mes marges sans surveiller chaque offre."
+      }
+    },
+    {
+      "id": 2,
+      "locales": {
+        "es": "Preparar anuncios con IA me resulta mucho más cómodo que empezar cada descripción desde cero.",
+        "ca": "Preparar anuncis amb IA em resulta molt més còmode que començar cada descripció de zero.",
+        "en": "Preparing listings with AI is much easier than writing every description from scratch.",
+        "fr": "Préparer mes annonces avec l’IA est plus pratique que de rédiger chaque description de zéro."
+      }
+    },
+    {
+      "id": 3,
+      "locales": {
+        "es": "Me gusta poder revisar todo el inventario desde un único sitio.",
+        "ca": "M’agrada poder revisar tot l’inventari des d’un sol lloc.",
+        "en": "I like being able to review my entire inventory in one place.",
+        "fr": "J’apprécie de pouvoir consulter tout mon inventaire au même endroit."
+      }
+    },
+    {
+      "id": 4,
+      "locales": {
+        "es": "Las respuestas a compradores me ayudan a organizar mejor las conversaciones.",
+        "ca": "Les respostes als compradors m’ajuden a organitzar millor les converses.",
+        "en": "Buyer replies help me keep conversations better organised.",
+        "fr": "Les réponses aux acheteurs m’aident à mieux organiser les conversations."
+      }
+    },
+    {
+      "id": 5,
+      "locales": {
+        "es": "Puedo definir mis reglas de negociación y seguir teniendo el control de los precios.",
+        "ca": "Puc definir les regles de negociació i continuar controlant els preus.",
+        "en": "I can set my own negotiation rules and keep control of prices.",
+        "fr": "Je peux définir mes règles de négociation et garder la maîtrise des prix."
+      }
+    },
+    {
+      "id": 6,
+      "locales": {
+        "es": "El calendario de envíos me facilita saber qué pedidos tengo pendientes.",
+        "ca": "El calendari d’enviaments em facilita saber quines comandes tinc pendents.",
+        "en": "The shipping calendar helps me see which orders are pending.",
+        "fr": "Le calendrier des expéditions m’aide à repérer les commandes en attente."
+      }
+    },
+    {
+      "id": 7,
+      "locales": {
+        "es": "Las ofertas a favoritos me permiten gestionar el interés por mis artículos de forma más ordenada.",
+        "ca": "Les ofertes a favorits em permeten gestionar l’interès pels articles de manera més ordenada.",
+        "en": "Offers to favourites help me manage interest in my items more systematically.",
+        "fr": "Les offres aux favoris m’aident à mieux gérer l’intérêt pour mes articles."
+      }
+    },
+    {
+      "id": 8,
+      "locales": {
+        "es": "La posibilidad de organizar las renovaciones me ayuda a planificar mi catálogo.",
+        "ca": "Poder organitzar les renovacions m’ajuda a planificar el catàleg.",
+        "en": "Organising renewals helps me plan my catalogue.",
+        "fr": "Organiser les renouvellements m’aide à planifier mon catalogue."
+      }
+    },
+    {
+      "id": 9,
+      "locales": {
+        "es": "Me resulta útil preparar varios borradores y revisarlos antes de publicarlos.",
+        "ca": "Em resulta útil preparar diversos esborranys i revisar-los abans de publicar-los.",
+        "en": "I find it useful to prepare several drafts and review them before publishing.",
+        "fr": "Je trouve pratique de préparer plusieurs brouillons et de les vérifier avant publication."
+      }
+    },
+    {
+      "id": 10,
+      "locales": {
+        "es": "Las estadísticas me permiten entender mejor cómo evoluciona mi tienda.",
+        "ca": "Les estadístiques em permeten entendre millor com evoluciona la botiga.",
+        "en": "The statistics help me understand how my shop is progressing.",
+        "fr": "Les statistiques m’aident à comprendre l’évolution de ma boutique."
+      }
+    },
+    {
+      "id": 11,
+      "locales": {
+        "es": "Con los lotes puedo organizar las compras y revisar la rentabilidad con más claridad.",
+        "ca": "Amb els lots puc organitzar les compres i revisar la rendibilitat amb més claredat.",
+        "en": "Lots help me organise purchases and review profitability more clearly.",
+        "fr": "Les lots m’aident à organiser mes achats et à mieux analyser leur rentabilité."
+      }
+    },
+    {
+      "id": 12,
+      "locales": {
+        "es": "Tener las fotos organizadas me facilita preparar nuevos anuncios.",
+        "ca": "Tenir les fotos organitzades em facilita preparar nous anuncis.",
+        "en": "Keeping my photos organised makes preparing new listings easier.",
+        "fr": "Organiser mes photos facilite la préparation de nouvelles annonces."
+      }
+    },
+    {
+      "id": 13,
+      "locales": {
+        "es": "Los mensajes posventa me ayudan a mantener una comunicación más constante.",
+        "ca": "Els missatges postvenda m’ajuden a mantenir una comunicació més constant.",
+        "en": "After-sales messages help me maintain more consistent communication.",
+        "fr": "Les messages après-vente m’aident à communiquer de manière plus régulière."
+      }
+    },
+    {
+      "id": 14,
+      "locales": {
+        "es": "Me gusta poder consultar ingresos y gastos junto con el resto de la actividad.",
+        "ca": "M’agrada poder consultar ingressos i despeses amb la resta de l’activitat.",
+        "en": "I like reviewing income and expenses alongside my other activity.",
+        "fr": "J’apprécie de consulter les recettes et dépenses avec le reste de mon activité."
+      }
+    },
+    {
+      "id": 15,
+      "locales": {
+        "es": "La bandeja de chats me ayuda a identificar qué conversaciones necesitan mi atención.",
+        "ca": "La safata de xats m’ajuda a identificar quines converses necessiten la meva atenció.",
+        "en": "The chat inbox helps me identify conversations that need my attention.",
+        "fr": "La messagerie m’aide à identifier les conversations qui nécessitent mon attention."
+      }
+    },
+    {
+      "id": 16,
+      "locales": {
+        "es": "Los avisos personalizados me permiten concentrarme en las tareas importantes.",
+        "ca": "Els avisos personalitzats em permeten concentrar-me en les tasques importants.",
+        "en": "Custom alerts help me focus on important tasks.",
+        "fr": "Les alertes personnalisées m’aident à me concentrer sur les tâches importantes."
+      }
+    },
+    {
+      "id": 17,
+      "locales": {
+        "es": "Valoro poder elegir las automatizaciones que encajan con mi forma de vender.",
+        "ca": "Valoro poder triar les automatitzacions que encaixen amb la meva manera de vendre.",
+        "en": "I appreciate choosing the automations that suit the way I sell.",
+        "fr": "J’apprécie de choisir les automatisations adaptées à ma façon de vendre."
+      }
+    },
+    {
+      "id": 18,
+      "locales": {
+        "es": "Las guías me ayudan a entender cada herramienta antes de activarla.",
+        "ca": "Les guies m’ajuden a entendre cada eina abans d’activar-la.",
+        "en": "The guides help me understand each tool before enabling it.",
+        "fr": "Les guides m’aident à comprendre chaque outil avant de l’activer."
+      }
+    },
+    {
+      "id": 19,
+      "locales": {
+        "es": "Poder consultar la actividad desde el móvil me resulta muy práctico.",
+        "ca": "Poder consultar l’activitat des del mòbil em resulta molt pràctic.",
+        "en": "Checking my activity from my phone is very convenient.",
+        "fr": "Consulter mon activité depuis mon téléphone est très pratique."
+      }
+    },
+    {
+      "id": 20,
+      "locales": {
+        "es": "La gestión de varias cuentas me ayuda a organizar mi trabajo en un único panel.",
+        "ca": "La gestió de diversos comptes m’ajuda a organitzar la feina en un sol tauler.",
+        "en": "Multi-account management helps me organise my work in one dashboard.",
+        "fr": "La gestion multicomptes m’aide à organiser mon travail dans un seul tableau de bord."
+      }
+    }
+  ]
+}

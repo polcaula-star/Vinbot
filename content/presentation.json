@@ -1,0 +1,39 @@
+{
+  "videos": {
+    "es": {
+      "src": "/assets/vinbot/presentation/vinbot-es.mp4",
+      "poster": "/assets/vinbot/presentation/poster-es.webp",
+      "captions": ""
+    },
+    "ca": {
+      "src": "/assets/vinbot/presentation/vinbot-ca.mp4",
+      "poster": "/assets/vinbot/presentation/poster-ca.webp",
+      "captions": ""
+    },
+    "en": {
+      "src": "/assets/vinbot/presentation/vinbot-en.mp4",
+      "poster": "/assets/vinbot/presentation/poster-en.webp",
+      "captions": ""
+    },
+    "fr": {
+      "src": "/assets/vinbot/presentation/vinbot-fr.mp4",
+      "poster": "/assets/vinbot/presentation/poster-fr.webp",
+      "captions": ""
+    },
+    "de": {
+      "src": "/assets/vinbot/presentation/vinbot-de.mp4",
+      "poster": "/assets/vinbot/presentation/poster-de.webp",
+      "captions": ""
+    },
+    "it": {
+      "src": "/assets/vinbot/presentation/vinbot-it.mp4",
+      "poster": "/assets/vinbot/presentation/poster-it.webp",
+      "captions": ""
+    },
+    "pt": {
+      "src": "/assets/vinbot/presentation/vinbot-pt.mp4",
+      "poster": "/assets/vinbot/presentation/poster-pt.webp",
+      "captions": ""
+    }
+  }
+}
