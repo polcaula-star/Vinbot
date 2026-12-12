@@ -25,12 +25,13 @@
 
     <link rel="stylesheet" href="/styles.css?v=20261212-compact-catalog" />
     <script defer src="/assets/icons-local.js?v=3"></script>
-    <script src="/main.js?v=20261212-plan-match" defer></script>
+    <script defer src="/assets/catalog-prices.js?v=1"></script>
+    <script src="/main.js?v=20261212-polish" defer></script>
     <title>Vinbot | Automatiza tus ventas en Vinted</title>
     <link rel="stylesheet" href="/assets/site-refresh.css?v=20261212-brand" />
     <script defer src="/assets/privacy.js?v=2"></script>
 
-      <link rel="stylesheet" href="/assets/storefront.css?v=12" />
+      <link rel="stylesheet" href="/assets/storefront.css?v=13" />
   <script defer src="/assets/conversion-events.js?v=3"></script>
 </head>
   <body>
@@ -52,7 +53,7 @@
           <a href="#funcionalidades" data-storefront="features">Funcionalidades</a>
           <a href="#planes" data-storefront="pricing">Precios</a>
           <a href="#resenas" data-storefront="reviewNav">Opiniones</a>
-          <a href="#guias" data-copy="navGuides">Guías</a><a href="/afiliados/" data-affiliate-link>Afiliados</a>
+          <a href="/guide/?lang=es" data-guide-library data-copy="navGuides">Guías</a><a href="/afiliados/" data-affiliate-link>Afiliados</a>
           <a href="#preguntas" data-copy="navFaq">Preguntas</a>
         </div>
         <div class="nav-actions">
@@ -118,7 +119,7 @@
         </div>
       </section>
 
-      <section class="container time-estimator" id="ahorro-tiempo" aria-labelledby="time-title"><div class="time-controls"><h2 id="time-title" data-growth="title">¿Cuánto tiempo podrías recuperar?</h2><p data-growth="intro">Estima las horas que podrías liberar de tareas repetitivas según tu propia operativa.</p><div class="time-input"><label for="time-hours" data-growth="hours">Horas que dedicas a tareas repetitivas por semana</label><div><input id="time-hours" type="range" min="1" max="40" step="1" value="10"><output id="time-hours-value" for="time-hours">10 h</output></div></div><div class="time-input"><label for="time-share" data-growth="share">Porcentaje de ese trabajo que podrías ahorrar</label><div><input id="time-share" type="range" min="0" max="100" step="5" value="50"><output id="time-share-value" for="time-share">50 %</output></div></div></div><div class="time-results" aria-live="polite"><p data-growth="year">Horas recuperadas al año</p><strong id="time-year">260 h</strong><div class="time-small-results"><div><span data-growth="week">Horas por semana</span><b id="time-week">5 h</b></div><div><span data-growth="month">Horas por mes</span><b id="time-month">21,7 h</b></div></div><a class="button button-primary" href="https://start.vinbot.app/" data-conversion-source="time_estimator" data-growth="trial">Prueba Vinbot 7 días gratis</a><small data-growth="note">Sin tarjeta · 0 € hoy</small></div><p class="time-disclaimer" data-growth="estimate">Simulación basada en tus hipótesis: 52 semanas al año. No mide ni garantiza el ahorro real de Vinbot.</p></section>
+      
 
       <section class="pricing-section surface-light" id="planes">
         <div class="container">
@@ -128,7 +129,7 @@
             
           </div>
           <p class="storefront-trial-line" id="pricing-trial-line">Pruébalo 7 días gratis · Sin tarjeta · 0 € hoy</p>
-          <section class="plan-match" id="plan-match" aria-labelledby="plan-match-title"><div class="plan-match-heading"><h3 id="plan-match-title" data-match="0">Encuentra tu plan</h3><p data-match="1">Elige según tu tienda, sin necesidad de registrarte.</p></div><form id="plan-match-form"><div class="plan-match-fields"><label><span data-match="2">Cuentas de Vinted autorizadas</span><select id="match-accounts"><option value="one" data-match="3">Una</option><option value="multiple" data-match="4">Dos o más</option></select></label><label><span data-match="5">Anuncios activos</span><select id="match-volume"><option value="small" data-match="6">Hasta 150</option><option value="large" data-match="7">Más de 150</option></select></label><label><span data-match="8">¿Qué necesitas?</span><select id="match-needs"><option value="basic" data-match="9">Funciones esenciales y hasta 30 anuncios con IA al mes</option><option value="advanced" data-match="10">IA avanzada, más anuncios con IA o analíticas</option></select></label></div><button type="submit" class="button button-primary" data-match="11">Ver mi plan</button></form><div class="plan-match-result" id="plan-match-result" aria-live="polite" hidden></div><p class="plan-match-note" data-match="14">La recomendación se basa en los límites del catálogo, no cambia tu suscripción.</p></section>
+          
           <div class="billing-toggle" role="group" aria-label="Periodo de facturación">
             <button class="billing-option is-active" type="button" data-billing-period="monthly" aria-pressed="true" data-copy="monthlyLabel">Mensual</button>
             <button class="billing-option" type="button" data-billing-period="annual" aria-pressed="false" data-copy="annualLabel">Anual (20 % de descuento)</button>
@@ -157,6 +158,7 @@
             </article>
           </div>
           <p class="pricing-note" data-copy="pricingNote">Los botones abren Vinbot para consultar o gestionar tu suscripción; esta web no activa cargos ni modifica planes.</p>
+          <details class="plan-match" id="plan-match"><summary data-polish="2">¿No sabes qué plan elegir?</summary><div class="plan-match-content"><div class="plan-match-heading"><h3 id="plan-match-title" data-match="0">Encuentra tu plan</h3><p data-match="1">Elige según tu tienda, sin necesidad de registrarte.</p></div><form id="plan-match-form"><div class="plan-match-fields"><label><span data-match="2">Cuentas de Vinted autorizadas</span><select id="match-accounts"><option value="one" data-match="3">Una</option><option value="multiple" data-match="4">Dos o más</option></select></label><label><span data-match="5">Anuncios activos</span><select id="match-volume"><option value="small" data-match="6">Hasta 150</option><option value="large" data-match="7">Más de 150</option></select></label><label><span data-match="8">¿Qué necesitas?</span><select id="match-needs"><option value="basic" data-match="9">Funciones esenciales y hasta 30 anuncios con IA al mes</option><option value="advanced" data-match="10">IA avanzada, más anuncios con IA o analíticas</option></select></label></div><button type="submit" class="button button-primary" data-match="11">Ver mi plan</button></form><div class="plan-match-result" id="plan-match-result" aria-live="polite" hidden></div><p class="plan-match-note" data-match="14">La recomendación se basa en los límites del catálogo, no cambia tu suscripción.</p></div></details>
           <details class="pricing-comparison">
             <summary data-copy="comparisonTitle">Compara todas las funcionalidades</summary>
             <div class="comparison-content">
@@ -182,19 +184,9 @@
         </div>
       </section>
 
-      <section class="guides-section surface-ice" id="guias">
-        <div class="container guides-layout guides-directory-layout">
-          <div class="guides-intro">
-            
-            <h2 data-storefront="guides">Configura Vinbot paso a paso.</h2>
-            <p data-storefront="guideDesc">Vídeos breves y explicaciones claras para activar cada función y aprovecharla al máximo.</p>
-            
-          </div>
-          <div class="guide-grid guide-directory" id="guide-grid" aria-live="polite"></div>
-        </div>
-      </section>
+      <section class="guides-section surface-ice compact-guide-section" id="guias"><div class="container compact-guide-inner"><div><h2 data-storefront="guides">Guías y consejos</h2><p data-storefront="guideDesc">Configura Vinbot paso a paso.</p></div><div class="compact-guide-actions"><a class="button button-secondary" href="/guide/?lang=es" data-guide-library data-polish="1">Ver todas las guías</a><a class="button button-primary" href="https://start.vinbot.app/" data-conversion-source="onboarding" data-conversion="trial">Empieza tus 7 días gratis</a></div></div></section>
 
-    <section class="conversion-start container" aria-labelledby="conversion-start-title"><div class="conversion-start-head"><h2 id="conversion-start-title" data-match="15">Sigue a tu ritmo</h2><p data-match="25">Consulta la documentación antes de activar tus herramientas.</p></div><div class="conversion-start-steps"><article><span aria-hidden="true">01</span><h3 data-match="16">Crea tu cuenta</h3><p data-match="17">Regístrate e inicia los 7 días gratis.</p></article><article><span aria-hidden="true">02</span><h3 data-match="18">Configura Vinbot</h3><p data-match="19">Sigue la guía de primeros pasos.</p></article><article><span aria-hidden="true">03</span><h3 data-match="20">Prueba una función</h3><p data-match="21">Comprueba el resultado en tu propia tienda.</p></article></div><div class="conversion-start-actions"><a class="button button-primary" href="https://start.vinbot.app/" data-conversion-source="onboarding" data-match="22">Empezar gratis</a><a class="button button-secondary" href="/guide/?category=empezar-con-vinbot&amp;lang=es" data-start-guide data-match="23">Ver guía de inicio</a></div><small data-match="24">Sin tarjeta · 0 € hoy</small></section>
+    
 </main>
 
     <footer class="site-footer">

@@ -2925,7 +2925,10 @@ function renderPricing(pageCopy, recommendedPlanId = selectedRecommendedPlan) {
     priceNote.textContent = plan.id === 'enterprise' ? pageCopy.enterpriseAccountNote : pageCopy.pricePerAccount;
     const features = document.createElement('ul');
     features.className = 'pricing-features';
-    plan.features.forEach(feature => {
+    const highlights=plan.id==='basic'?[0,1,2,3,7,8]:plan.id==='pro'?[0,1,3,4,9,14,15,17,18]:[0,1,3,4,5,6,7];
+    const primaryFeatures=plan.features.filter((_,index)=>highlights.includes(index));
+    const remainingFeatures=plan.features.filter((_,index)=>!highlights.includes(index));
+    const buildFeature=feature=>{
       const item = document.createElement('li');
       if (feature.comingSoon) {
         item.classList.add('is-coming-soon');
@@ -2938,8 +2941,11 @@ function renderPricing(pageCopy, recommendedPlanId = selectedRecommendedPlan) {
         status.textContent = pageCopy.comingSoon;
         item.append(status);
       }
-      features.append(item);
-    });
+      return item;
+    };
+    primaryFeatures.forEach(feature=>features.append(buildFeature(feature)));
+    const expanded=document.createElement('details');expanded.className='pricing-extra-features';
+    if(remainingFeatures.length){const summary=document.createElement('summary');summary.textContent=polishCopy[activeLocale][0];const rest=document.createElement('ul');rest.className='pricing-features';remainingFeatures.forEach(feature=>rest.append(buildFeature(feature)));expanded.append(summary,rest);}
     const choose = document.createElement('a');
     choose.className = plan.id === recommendedPlanId || (!recommendedPlanId && plan.id === 'pro')
       ? 'button button-primary'
@@ -2956,7 +2962,7 @@ function renderPricing(pageCopy, recommendedPlanId = selectedRecommendedPlan) {
     trial.textContent = presentationCopy[activeLocale].trial;
     const annualDetails=document.createElement('div');annualDetails.className='pricing-annual-details';
     if(isAnnual){const parsePrice=s=>Number(String(s).replace(/[^0-9.,]/g,'').replace(/,(?=\d{2}$)/,'.'));const monthlyAmount=parsePrice(plan.price),annualAmount=parsePrice(plan.annualPrice);if(Number.isFinite(monthlyAmount)&&Number.isFinite(annualAmount)&&annualAmount>0){const t=conversionCopy[activeLocale];const fmt=new Intl.NumberFormat(activeLocale,{style:'currency',currency:'EUR'});const equivalent=document.createElement('p');equivalent.className='pricing-equivalent';equivalent.textContent=t.equiv.replace('{monthly}',fmt.format(annualAmount/12));const saving=document.createElement('p');saving.className='pricing-saving';saving.textContent=t.save.replace('{saving}',fmt.format(Math.max(0,monthlyAmount*12-annualAmount)));annualDetails.append(equivalent,saving);}}
-    card.append(badges,title,description,price,taxNote,annualDetails,priceNote,choose,trial,features);
+    card.append(badges,title,description,price,taxNote,annualDetails,priceNote,choose,trial,features);if(remainingFeatures.length)card.append(expanded);
     return card;
   }));
 
@@ -3348,34 +3354,36 @@ function setupPlanMatch(pageCopy){
  form.addEventListener('change',()=>{if(!selectedRecommendedPlan)return;selectedRecommendedPlan=null;const result=document.querySelector('#plan-match-result');result.hidden=true;result.replaceChildren();renderPricing(pageCopy,null);window.lucide?.createIcons();});
 }
 
+const polishCopy={"es":["Todas las funciones del plan","Ver todas las guías","¿No sabes qué plan elegir?"],"ca":["Totes les funcions del pla","Veure totes les guies","No saps quin pla triar?"],"en":["All plan features","Browse all guides","Not sure which plan to choose?"],"fr":["Toutes les fonctions de la formule","Voir tous les guides","Vous hésitez entre les formules ?"],"de":["Alle Tariffunktionen","Alle Anleitungen (EN)","Unsicher, welcher Tarif passt?"],"it":["Tutte le funzioni del piano","Tutte le guide (EN)","Non sai quale piano scegliere?"],"pt":["Todas as funções do plano","Ver todos os guias (EN)","Não sabes qual plano escolher?"]};
+function applyPriceCatalogue(pageCopy){
+ const prices=window.VinbotPrices;if(!prices)return;
+ const fmt=new Intl.NumberFormat(activeLocale,{minimumFractionDigits:2,maximumFractionDigits:2,useGrouping:false});
+ for(const plan of pageCopy.plans){const p=prices[plan.id];if(p){plan.price=fmt.format(p.monthly/100);plan.annualPrice=fmt.format(p.annual/100);}}
+}
+function polishLanding(){
+ const t=polishCopy[activeLocale];document.querySelectorAll('[data-polish]').forEach(e=>{e.textContent=t[Number(e.dataset.polish)]||e.textContent;});
+ document.querySelectorAll('[data-guide-library]').forEach(a=>a.href='/guide/?lang='+guideLocale);
+}
 async function loadLanding() {
   const pageCopy = copy[activeLocale];
+  applyPriceCatalogue(pageCopy);
   applyCopy(pageCopy);
+  polishLanding();
   storefrontText();
   document.querySelectorAll('[data-conversion]').forEach(e=>{e.textContent=conversionCopy[activeLocale][e.dataset.conversion]||e.textContent;});
   document.querySelectorAll('[data-affiliate-link]').forEach(a=>{a.textContent=({"es":"Afiliados","ca":"Afiliats","en":"Affiliates","fr":"Affiliation","de":"Partnerprogramm","it":"Affiliati","pt":"Afiliados"})[activeLocale]||'Afiliados';a.href='/afiliados/?lang='+activeLocale;});
   renderStorefrontReviews();
   renderProductFeatures();
-  initTimeEstimator();
+  document.querySelectorAll('[data-growth]').forEach(e=>{e.textContent=growthCopy[activeLocale][e.dataset.growth]||e.textContent;});
   setupCampaignLanding();
   setUpPresentation();
   renderLanguageSwitchers(pageCopy);
   setUpMenu(pageCopy);
-  setUpPlanner(pageCopy);
   setupPlanMatch(pageCopy);
   setUpBillingToggle(pageCopy);
   renderPricing(pageCopy);
   renderComparison(pageCopy);
   renderFaq(pageCopy);
-
-  try {
-    const response = await fetch('/content/guide.json', { cache: 'no-cache' });
-    if (!response.ok) throw new Error(`Could not load guide content (${response.status}).`);
-    renderGuides(await response.json());
-  } catch (error) {
-    console.error('Vinbot guide directory could not be loaded.', error);
-    renderGuideDirectoryError();
-  }
 
   try {
     window.localStorage.setItem('vinbot-locale', activeLocale);

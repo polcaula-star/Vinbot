@@ -1,0 +1,3 @@
+# Storefront consolidation
+
+Removed the homepage time estimator and redundant onboarding section, retained an optional collapsed plan matcher below pricing, reduced the guide area to a compact direct link plus trial CTA, and kept all plan features available in collapsible lists and the full comparison. All 24 app features and 37 guide articles remain accessible. Campaign variants, testimonials and unlimited affiliate estimator remain intact. Central public pricing catalogue `assets/catalog-prices.js` supplies price values to homepage and affiliate estimator; existing HTML/JSON values remain fallbacks and must match during future releases. No production deployment. Actual signup, affiliate panel URLs, consent-managed analytics, and browser validation remain pending.
