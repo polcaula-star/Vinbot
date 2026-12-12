@@ -551,34 +551,44 @@
       "status": "published",
       "related": [
         "preparar-tu-primera-operativa",
+        "acceso-movil",
         "anuncios-ia",
-        "bot-negociador"
+        "bot-negociador",
+        "calendario-envios"
       ],
       "locales": {
         "es": {
-          "title": "Cómo empezar con Vinbot",
-          "summary": "Conoce el recorrido básico de Vinbot: preparar un artículo, revisar un borrador y elegir qué herramientas quieres activar.",
-          "introduction": "Puedes empezar con un artículo y decidir paso a paso qué parte de tu operativa quieres organizar con Vinbot.",
+          "title": "Primeros pasos con Vinbot",
+          "summary": "Crea tu cuenta, activa la prueba de 7 días y prepara tu primera automatización.",
+          "introduction": "Empieza por conectar tu operativa a Vinbot y comprobar una función antes de ampliar el uso. No necesitas contratar un plan de pago para iniciar la prueba anunciada.",
           "steps": [
             {
-              "title": "Accede a Vinbot",
-              "body": "Entra en tu panel para tener una visión ordenada de tu operativa."
+              "title": "Crea tu cuenta de Vinbot",
+              "body": "Accede a start.vinbot.app desde tu navegador y sigue el registro. Utiliza una dirección de correo a la que tengas acceso.",
+              "link": {
+                "href": "https://start.vinbot.app/",
+                "label": "Crear mi cuenta"
+              }
             },
             {
-              "title": "Añade la información esencial de un artículo",
-              "body": "Sube las fotografías y completa los datos básicos que necesitas para preparar una publicación."
+              "title": "Activa los 7 días gratuitos",
+              "body": "Inicia la prueba desde tu cuenta. No necesitas introducir una tarjeta y no se realiza un cargo automático al finalizar la prueba."
             },
             {
-              "title": "Revisa el borrador",
-              "body": "Vinbot puede ayudarte a estructurar el título y la descripción. Antes de la primera publicación, tú revisas y decides el resultado."
+              "title": "Conecta tu cuenta de Vinted",
+              "body": "Sigue las indicaciones del autenticador de Vinbot para vincular una cuenta que estés autorizado a utilizar. Comprueba que el panel corresponde a la cuenta correcta. No compartas contraseñas ni códigos de sesión con soporte."
             },
             {
-              "title": "Configura solo las herramientas que necesitas",
-              "body": "Activa una función cada vez, según tu plan. Revisa el vídeo, las reglas de la plataforma y el resultado en una prueba pequeña. Las ofertas a favoritos están descritas en el catálogo de Pro y Enterprise; comprueba su disponibilidad efectiva."
+              "title": "Prepara tu primer artículo",
+              "body": "Selecciona una prenda disponible y añade sus fotografías, talla, estado y medidas. Revisa los datos generados antes de publicar."
             },
             {
-              "title": "Consulta la actividad desde tu panel",
-              "body": "Revisa inventario, artículos activos, borradores y tareas pendientes desde una misma operativa."
+              "title": "Elige tu primera automatización",
+              "body": "Empieza con una herramienta, por ejemplo el negociador. Define tus límites, comprueba el historial y ajusta la configuración antes de activar otras funciones. Respeta las normas de Vinted."
+            },
+            {
+              "title": "Comprueba que todo funciona",
+              "body": "Revisa anuncios, ofertas, mensajes y pedidos desde el panel. Si hay una incidencia, detén la acción y contacta con soporte."
             }
           ],
           "cta_title": "¿Quieres verlo en tu propia operativa?",
@@ -587,29 +597,37 @@
           }
         },
         "ca": {
-          "title": "Com començar amb Vinbot",
-          "summary": "Descobreix el recorregut bàsic de Vinbot: prepara un article, revisa un esborrany i tria quines eines vols activar.",
-          "introduction": "Pots començar amb un article i decidir pas a pas quina part de la teva operativa vols organitzar amb Vinbot.",
+          "title": "Primers passos amb Vinbot",
+          "summary": "Crea el compte, activa la prova de 7 dies i prepara la primera automatització.",
+          "introduction": "Comença connectant l’operativa a Vinbot i comprovant una funció abans d’ampliar l’ús. No cal contractar un pla de pagament per iniciar la prova anunciada.",
           "steps": [
             {
-              "title": "Accedeix a Vinbot",
-              "body": "Entra al teu tauler per tenir una visió ordenada de la teva operativa."
+              "title": "Crea el compte de Vinbot",
+              "body": "Accedeix a start.vinbot.app des del navegador i segueix el registre. Utilitza un correu al qual tinguis accés.",
+              "link": {
+                "href": "https://start.vinbot.app/",
+                "label": "Crear el meu compte"
+              }
             },
             {
-              "title": "Afegeix la informació essencial d’un article",
-              "body": "Puja les fotografies i completa les dades bàsiques que necessites per preparar una publicació."
+              "title": "Activa els 7 dies gratuïts",
+              "body": "Inicia la prova des del compte. No cal introduir cap targeta i no es fa cap càrrec automàtic al final."
             },
             {
-              "title": "Revisa l’esborrany",
-              "body": "Vinbot et pot ajudar a estructurar el títol i la descripció. Abans de la primera publicació, tu revises i decideixes el resultat."
+              "title": "Connecta el compte de Vinted",
+              "body": "Segueix les indicacions de l’autenticador de Vinbot per vincular un compte que estiguis autoritzat a utilitzar. Comprova que el panell correspon al compte correcte. No comparteixis contrasenyes ni codis de sessió amb suport."
             },
             {
-              "title": "Configura només les eines que necessites",
-              "body": "Activa una funció cada vegada, segons el pla. Revisa el vídeo, les normes de la plataforma i el resultat en una prova petita. Les ofertes a favorits figuren al catàleg de Pro i Enterprise; comprova’n la disponibilitat."
+              "title": "Prepara el primer article",
+              "body": "Selecciona una peça disponible i afegeix fotos, talla, estat i mides. Revisa les dades generades abans de publicar."
             },
             {
-              "title": "Consulta l’activitat des del teu tauler",
-              "body": "Revisa l’inventari, els articles actius, els esborranys i les tasques pendents des d’una mateixa operativa."
+              "title": "Tria la primera automatització",
+              "body": "Comença amb una eina, per exemple el negociador. Defineix els límits, comprova l’historial i ajusta la configuració abans d’activar altres funcions. Respecta les normes de Vinted."
+            },
+            {
+              "title": "Comprova que tot funciona",
+              "body": "Revisa anuncis, ofertes, missatges i comandes des del panell. Si hi ha una incidència, atura l’acció i contacta amb suport."
             }
           ],
           "cta_title": "Vols veure-ho en la teva pròpia operativa?",
@@ -619,28 +637,36 @@
         },
         "en": {
           "title": "Getting started with Vinbot",
-          "summary": "Learn the basic Vinbot workflow: prepare an item, review a draft and choose which tools you want to activate.",
-          "introduction": "Start with one item and decide step by step which parts of your workflow you want to organise with Vinbot.",
+          "summary": "Create your account, start the 7-day trial and set up your first automation.",
+          "introduction": "Connect your workflow to Vinbot and check one feature before expanding your usage. You do not need a paid plan to start the advertised trial.",
           "steps": [
             {
-              "title": "Sign in to Vinbot",
-              "body": "Open your dashboard for an organised view of your workflow."
+              "title": "Create your Vinbot account",
+              "body": "Visit start.vinbot.app in your browser and follow registration. Use an email address you can access.",
+              "link": {
+                "href": "https://start.vinbot.app/",
+                "label": "Create my account"
+              }
             },
             {
-              "title": "Add the essential details for an item",
-              "body": "Upload photos and complete the basic details you need to prepare a listing."
+              "title": "Start your free 7 days",
+              "body": "Start the trial from your account. No card is required and there is no automatic charge at the end of the trial."
             },
             {
-              "title": "Review the draft",
-              "body": "Vinbot can help structure the title and description. You review the result and decide what to publish."
+              "title": "Connect your Vinted account",
+              "body": "Follow Vinbot’s authenticator instructions to link an account you are authorised to use. Check that the dashboard shows the correct account. Do not share passwords or session codes with support."
             },
             {
-              "title": "Configure only the tools you need",
-              "body": "Enable one feature at a time according to your plan. Review the video, platform rules and a small test. Offers to favourites are listed for Pro and Enterprise; check actual availability."
+              "title": "Prepare your first item",
+              "body": "Select an available garment and add photos, size, condition and measurements. Check generated information before publishing."
             },
             {
-              "title": "Check activity from your dashboard",
-              "body": "Review inventory, active items, drafts and pending tasks in one workflow."
+              "title": "Choose your first automation",
+              "body": "Start with one tool, such as the negotiator. Set limits, check history and adjust settings before enabling other features. Respect Vinted’s rules."
+            },
+            {
+              "title": "Check everything is working",
+              "body": "Review listings, offers, messages and orders in the dashboard. If a problem occurs, stop the action and contact support."
             }
           ],
           "cta_title": "Want to see it in your own workflow?",
@@ -649,29 +675,37 @@
           }
         },
         "fr": {
-          "title": "Bien démarrer avec Vinbot",
-          "summary": "Découvrez le parcours de base dans Vinbot : préparer un article, vérifier un brouillon et choisir les outils à activer.",
-          "introduction": "Commencez par un article et décidez étape par étape quelles parties de votre activité vous souhaitez organiser avec Vinbot.",
+          "title": "Premiers pas avec Vinbot",
+          "summary": "Créez votre compte, activez l’essai de 7 jours et préparez votre première automatisation.",
+          "introduction": "Connectez votre activité à Vinbot et vérifiez une fonction avant d’élargir l’utilisation. Aucune formule payante n’est nécessaire pour commencer l’essai annoncé.",
           "steps": [
             {
-              "title": "Accédez à Vinbot",
-              "body": "Ouvrez votre tableau de bord pour avoir une vue organisée de votre activité."
+              "title": "Créez votre compte Vinbot",
+              "body": "Accédez à start.vinbot.app depuis votre navigateur et suivez l’inscription. Utilisez une adresse e-mail accessible.",
+              "link": {
+                "href": "https://start.vinbot.app/",
+                "label": "Créer mon compte"
+              }
             },
             {
-              "title": "Ajoutez les informations essentielles d’un article",
-              "body": "Ajoutez les photos et renseignez les informations de base nécessaires à la préparation d’une annonce."
+              "title": "Activez les 7 jours gratuits",
+              "body": "Démarrez l’essai depuis votre compte. Aucune carte n’est requise et aucun prélèvement automatique n’a lieu à la fin de l’essai."
             },
             {
-              "title": "Vérifiez le brouillon",
-              "body": "Vinbot peut vous aider à structurer le titre et la description. Vous vérifiez le résultat et décidez quoi publier."
+              "title": "Connectez votre compte Vinted",
+              "body": "Suivez les instructions de l’authentificateur Vinbot pour lier un compte que vous êtes autorisé à utiliser. Vérifiez le compte affiché. Ne partagez aucun mot de passe ni code de session avec l’assistance."
             },
             {
-              "title": "Configurez seulement les outils nécessaires",
-              "body": "Activez une fonction à la fois selon votre formule. Consultez la vidéo, les règles de la plateforme et un petit test. Les offres aux favoris figurent au catalogue Pro et Enterprise ; vérifiez leur disponibilité."
+              "title": "Préparez votre premier article",
+              "body": "Sélectionnez un vêtement disponible et ajoutez photos, taille, état et mesures. Vérifiez les données générées avant publication."
             },
             {
-              "title": "Consultez l’activité depuis votre tableau de bord",
-              "body": "Vérifiez l’inventaire, les articles actifs, les brouillons et les tâches en attente dans une même activité."
+              "title": "Choisissez votre première automatisation",
+              "body": "Commencez par un outil, par exemple le négociateur. Définissez vos limites, vérifiez l’historique et ajustez les réglages avant d’activer d’autres fonctions. Respectez les règles de Vinted."
+            },
+            {
+              "title": "Vérifiez que tout fonctionne",
+              "body": "Consultez annonces, offres, messages et commandes dans le tableau de bord. En cas d’incident, arrêtez l’action et contactez l’assistance."
             }
           ],
           "cta_title": "Envie de le voir dans votre propre activité ?",
@@ -5477,5 +5511,180 @@
       "reading_time_minutes": 4,
       "date": "2026-12-12"
     }
-  ]
+  ],
+  "documentation": {
+    "groups": [
+      {
+        "titles": {
+          "es": "Primeros pasos",
+          "ca": "Primers passos",
+          "en": "Getting started",
+          "fr": "Premiers pas"
+        },
+        "slugs": [
+          "empezar-con-vinbot",
+          "preparar-tu-primera-operativa",
+          "acceso-movil"
+        ]
+      },
+      {
+        "titles": {
+          "es": "Anuncios e inventario",
+          "ca": "Anuncis i inventari",
+          "en": "Listings and inventory",
+          "fr": "Annonces et inventaire"
+        },
+        "slugs": [
+          "anuncios-ia",
+          "crear-borrador-con-ia",
+          "revisar-titulo-descripcion",
+          "publicar-borradores",
+          "inventario",
+          "revisar-inventario-publicaciones",
+          "estados-articulos",
+          "fotos-nube"
+        ]
+      },
+      {
+        "titles": {
+          "es": "Automatización y ventas",
+          "ca": "Automatització i vendes",
+          "en": "Automation and sales",
+          "fr": "Automatisation et ventes"
+        },
+        "slugs": [
+          "bot-negociador",
+          "funciona-negociador-vinbot",
+          "crear-estrategia-negociacion",
+          "ofertas-favoritos",
+          "configurar-respuestas-likes",
+          "republicacion-automatica",
+          "organizar-renovaciones",
+          "republicacion-horas-punta"
+        ]
+      },
+      {
+        "titles": {
+          "es": "Mensajes y compradores",
+          "ca": "Missatges i compradors",
+          "en": "Messages and buyers",
+          "fr": "Messages et acheteurs"
+        },
+        "slugs": [
+          "ia-respuestas",
+          "bandeja-chats",
+          "seguimiento-chats",
+          "mensajes-automaticos-eventos",
+          "atencion-posventa"
+        ]
+      },
+      {
+        "titles": {
+          "es": "Pedidos y envíos",
+          "ca": "Comandes i enviaments",
+          "en": "Orders and shipping",
+          "fr": "Commandes et expéditions"
+        },
+        "slugs": [
+          "calendario-envios",
+          "avisos-personalizados"
+        ]
+      },
+      {
+        "titles": {
+          "es": "Gestión del negocio",
+          "ca": "Gestió del negoci",
+          "en": "Business management",
+          "fr": "Gestion de l’activité"
+        },
+        "slugs": [
+          "lotes-rentabilidad",
+          "analiticas-objetivos",
+          "contabilidad",
+          "asistente-integrado",
+          "seguidores",
+          "satisfaccion-compradores"
+        ]
+      },
+      {
+        "titles": {
+          "es": "Cuentas y privacidad",
+          "ca": "Comptes i privacitat",
+          "en": "Accounts and privacy",
+          "fr": "Comptes et confidentialité"
+        },
+        "slugs": [
+          "multicuenta",
+          "mover-anuncios",
+          "modo-privado"
+        ]
+      },
+      {
+        "titles": {
+          "es": "Ayuda y soporte",
+          "ca": "Ajuda i suport",
+          "en": "Help and support",
+          "fr": "Aide et assistance"
+        },
+        "slugs": [
+          "preguntas-frecuentes-vinbot",
+          "reportar-incidencia"
+        ]
+      }
+    ],
+    "labels": {
+      "es": {
+        "menu": "Documentación",
+        "search": "Buscar en la documentación",
+        "nothing": "No se han encontrado guías.",
+        "home": "Volver a Vinbot",
+        "video": "Demostración en vídeo",
+        "next": "Siguiente paso",
+        "all": "Todas las guías",
+        "start": "Primeros pasos con Vinbot",
+        "read": "Guías de esta categoría",
+        "close": "Cerrar navegación",
+        "open": "Abrir navegación"
+      },
+      "ca": {
+        "menu": "Documentació",
+        "search": "Cerca a la documentació",
+        "nothing": "No s’han trobat guies.",
+        "home": "Tornar a Vinbot",
+        "video": "Demostració en vídeo",
+        "next": "Pas següent",
+        "all": "Totes les guies",
+        "start": "Primers passos amb Vinbot",
+        "read": "Guies d’aquesta categoria",
+        "close": "Tanca la navegació",
+        "open": "Obre la navegació"
+      },
+      "en": {
+        "menu": "Documentation",
+        "search": "Search documentation",
+        "nothing": "No matching guides.",
+        "home": "Back to Vinbot",
+        "video": "Video demonstration",
+        "next": "Next step",
+        "all": "All guides",
+        "start": "Getting started with Vinbot",
+        "read": "Guides in this category",
+        "close": "Close navigation",
+        "open": "Open navigation"
+      },
+      "fr": {
+        "menu": "Documentation",
+        "search": "Rechercher dans la documentation",
+        "nothing": "Aucun guide trouvé.",
+        "home": "Retour à Vinbot",
+        "video": "Démonstration vidéo",
+        "next": "Étape suivante",
+        "all": "Tous les guides",
+        "start": "Premiers pas avec Vinbot",
+        "read": "Guides de cette catégorie",
+        "close": "Fermer la navigation",
+        "open": "Ouvrir la navigation"
+      }
+    }
+  }
 }
