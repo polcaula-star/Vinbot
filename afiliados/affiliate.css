@@ -3,3 +3,28 @@
 .aff-calclink{display:inline-block;margin-top:16px;color:#1765dc;font-weight:650;font-size:14px;text-decoration:underline!important;text-underline-offset:3px}.aff-presets{display:flex;flex-wrap:wrap;gap:7px;margin:12px 0 0}.aff-presets button{border:1px solid #d5e0ee;background:#fff;color:#284462;min-height:34px;min-width:43px;padding:5px 10px;border-radius:7px;font:650 13px system-ui,sans-serif;cursor:pointer}.aff-presets button[aria-pressed="true"]{background:#e8f1ff;border-color:#1765dc;color:#1765dc}.aff-results .aff-big{font-size:clamp(35px,5.5vw,57px)}.aff-results .aff-annual{padding-top:17px;border-top:1px solid #ffffff26;margin-top:19px}.aff-results-cta{margin-top:22px;align-self:stretch;background:#fff!important;color:#1765dc!important}.aff-results-cta:hover{background:#eaf2ff!important}#simulador{scroll-margin-top:85px}.aff-hero{padding-bottom:18px}@media(max-width:640px){.aff-results .aff-big{font-size:40px}.aff-presets button{flex:1;min-width:34px}.aff-results-cta{margin-top:17px}}
 
 .aff-number input{width:100%;max-width:290px;padding:12px 15px;border:1px solid #cbd9ed;border-radius:10px;font:750 27px/1.3 system-ui,sans-serif;color:#142b4c;background:#fff;font-variant-numeric:tabular-nums}.aff-number input[aria-invalid="true"]{border-color:#b42318}.aff-number p{font-size:12px;margin:6px 0 0}.aff-number #aff-users-error{color:#b42318}.aff-presets{margin-bottom:20px}.aff-presets button{min-width:45px}.aff-big{overflow-wrap:anywhere}@media(max-width:640px){.aff-number input{max-width:none}.aff-presets button{flex:0 1 auto;padding-inline:12px}}
+
+/* Clear, legible headings and a calmer path through the affiliate programme. */
+.affiliate-page .aff-hero h1,
+.affiliate-page .aff-hero h1::first-line { color:#fff!important; text-align:center; text-wrap:balance; }
+.affiliate-page .aff-hero .aff-eyebrow,
+.affiliate-page .aff-hero .aff-lead { text-align:center; margin-left:auto; margin-right:auto; }
+.affiliate-page .aff-actions { justify-content:center; }
+.affiliate-page .aff-calclink { display:table; margin-left:auto; margin-right:auto; text-align:center; }
+.affiliate-page .aff-section h2 { text-wrap:balance; }
+.affiliate-page .aff-calc h2 { text-align:center; }
+.affiliate-page .aff-tier { border-color:#cddced; box-shadow:0 6px 22px #1434600d; }
+.affiliate-page .aff-tier.featured { border-color:#1758be; }
+.affiliate-page .aff-step,.affiliate-page .aff-audience-card { border-color:#d0dfef; box-shadow:0 5px 16px #1434600b; }
+.affiliate-page .aff-question summary { min-height:44px; display:flex; align-items:center; }
+.affiliate-page .aff-question summary:focus-visible,.affiliate-page .aff-terms summary:focus-visible { outline:3px solid #1758be; outline-offset:3px; }
+.affiliate-page .aff-results-cta { color:#164991!important; }
+@media (max-width:640px) {
+  .affiliate-page .aff-hero h1 { font-size:clamp(31px,9vw,44px); }
+  .affiliate-page .aff-hero .aff-actions .aff-btn { flex:1 1 190px; min-height:46px; }
+  .affiliate-page .aff-tier { min-height:145px; }
+}
+@media (max-width:370px) {
+  .affiliate-page .aff-header { flex-wrap:wrap; }
+  .affiliate-page .aff-nav { margin-left:auto; flex-wrap:wrap; justify-content:flex-end; }
+}
