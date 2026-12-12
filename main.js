@@ -2749,58 +2749,10 @@ const productContent = {
     ]
   }
 };
-function renderProductFeatures() {
-  const d = productContent[activeLocale];
-  document.querySelector('#product-title').textContent = d.heading;
-  document.querySelector('#product-description').textContent = d.description;
-  const root = document.querySelector('#product-groups');
-  const jump = document.querySelector('#product-jump');
-  if (jump) {
-    jump.setAttribute('aria-label', presentationCopy[activeLocale].nav);
-    jump.replaceChildren(...d.groups.map((group,index) => {const a=document.createElement('a');a.href='#product-group-'+index;a.textContent=group.title;return a;}));
-  }
-  root.replaceChildren(...d.groups.map((group,index) => {
-    const section = document.createElement('section');
-    section.className = 'product-group';
-    section.id = 'product-group-' + index;
-    const title = document.createElement('h3');
-    title.textContent = group.title;
-    const grid = document.createElement('div');
-    grid.className = 'product-grid';
-    for (const item of group.items) {
-      const card = document.createElement('article');
-      card.className = 'product-feature';
-      const heading = document.createElement('h4');
-      heading.textContent = item.title;
-      const description = document.createElement('p');
-      description.textContent = item.description;
-      const symbol = document.createElement('span');
-      symbol.className = 'product-symbol';
-      symbol.append(makeIcon(item.icon));
-      card.append(symbol, heading);
-      if (item.plan) {
-        const plan = document.createElement('small');
-        plan.className = 'product-plan';
-        plan.textContent = item.plan;
-        card.append(plan);
-      }
-      card.append(description);
-      grid.append(card);
-    }
-    const images = ['04-negociador.png','01-borradores-ia.png','06-inventario-demo.png','02-renovaciones.png','03-respuestas-likes.png']; 
-    const groupTitle = group.title.toLowerCase();
-    const imageName = /negoci|vente|sales|vendes|automat/.test(groupTitle) ? images[0] : /anunci|catalog|annonce|listing|catàleg/.test(groupTitle) ? images[1] : /invent|gesti|management|gestion|business/.test(groupTitle) ? images[2] : /chat|messag|missatg|convers/.test(groupTitle) ? images[4] : /renov|renew/.test(groupTitle) ? images[3] : null;
-    const head = document.createElement('div'); head.className='product-group-heading';
-    const number = document.createElement('span'); number.className='product-index'; number.textContent=String(index+1).padStart(2,'0');
-    head.append(number,title); section.append(head);
-    if(imageName && !root.querySelector('[data-group-preview="'+imageName+'"]')) {
-      const figure=document.createElement('button'); figure.type='button'; figure.className='product-preview'; figure.dataset.screenshot=''; figure.dataset.groupPreview=imageName;
-      const image=document.createElement('img'); image.src='/assets/vinbot/screenshots/'+imageName; image.alt=group.title; image.loading='lazy'; image.decoding='async'; figure.append(image); section.append(figure);
-    }
-    section.append(grid);
-    return section;
-  }));
-}
+const featureGuideIds=[["bot-negociador","ia-respuestas","ofertas-favoritos","seguimiento-chats","atencion-posventa"],["anuncios-ia","republicacion-automatica","republicacion-horas-punta","publicar-borradores","inventario","lotes-rentabilidad","fotos-nube"],["bandeja-chats","calendario-envios","avisos-personalizados"],["analiticas-objetivos","contabilidad","seguidores","asistente-integrado","multicuenta","mover-anuncios","satisfaccion-compradores"],["modo-privado","acceso-movil"]];
+const featureGuideCategories=["ventas-automatizacion","anuncios-inventario","chats-envios","gestion-negocio","control-privacidad"];
+const featureGuideLabels={"es":{"open":"Ver cómo funciona","all":"Ver todas las guías","search":"Buscar una guía","intro":"Cómo utilizar esta función","plan":"Disponibilidad","step":["Preparar","Configurar o revisar","Comprobar el resultado"],"note":"Guía funcional basada en el catálogo actual. Los nombres de los controles pueden variar según la versión de la aplicación."},"ca":{"open":"Veure com funciona","all":"Veure totes les guies","search":"Cerca una guia","intro":"Com utilitzar aquesta funció","plan":"Disponibilitat","step":["Preparar","Configurar o revisar","Comprovar el resultat"],"note":"Guia funcional basada en el catàleg actual. Els noms dels controls poden variar segons la versió de l’aplicació."},"en":{"open":"See how it works","all":"Browse all guides","search":"Search guides","intro":"How to use this feature","plan":"Availability","step":["Prepare","Configure or review","Check the result"],"note":"Feature guide based on the current catalogue. Control labels may vary by app version."},"fr":{"open":"Voir le fonctionnement","all":"Voir tous les guides","search":"Rechercher un guide","intro":"Comment utiliser cette fonction","plan":"Disponibilité","step":["Préparer","Configurer ou vérifier","Contrôler le résultat"],"note":"Guide fonctionnel basé sur le catalogue actuel. Les libellés des commandes peuvent varier selon la version."}};
+function renderProductFeatures(){const d=productContent[activeLocale],lab=featureGuideLabels[activeLocale],root=document.querySelector('#product-groups'),jump=document.querySelector('#product-jump');if(!root)return;if(jump){jump.setAttribute('aria-label',presentationCopy[activeLocale].nav);jump.replaceChildren(...d.groups.map((g,i)=>{const a=document.createElement('a');a.href='#product-group-'+i;a.textContent=g.title;return a;}));}root.replaceChildren(...d.groups.map((g,gi)=>{const section=document.createElement('section');section.className='product-group feature-group-new';section.id='product-group-'+gi;const head=document.createElement('div');head.className='product-group-heading';const heading=document.createElement('h2');heading.textContent=g.title;const count=document.createElement('span');count.className='feature-count';count.textContent=String(g.items.length).padStart(2,'0');head.append(heading,count);const grid=document.createElement('div');grid.className='product-grid feature-grid-new';g.items.forEach((item,ii)=>{const card=document.createElement('a');card.href=guideUrl(featureGuideIds[gi][ii]);card.className='product-feature feature-link';const symbol=document.createElement('span');symbol.className='product-symbol';symbol.append(makeIcon(item.icon));const title=document.createElement('h3');title.textContent=item.title;const description=document.createElement('p');description.textContent=item.description;card.append(symbol,title,description);const bottom=document.createElement('div');bottom.className='feature-card-bottom';if(item.plan){const plan=document.createElement('small');plan.className='product-plan';plan.textContent=item.plan;bottom.append(plan);}const more=document.createElement('span');more.className='feature-more';more.append(document.createTextNode(lab.open+' '),makeIcon('arrow-right'));bottom.append(more);card.append(bottom);grid.append(card);});section.append(head,grid);return section;}));}
 const presentationCopy = {
   "es": {
     "kicker": "VINBOT EN ACCIÓN",
@@ -3245,108 +3197,7 @@ function guideUrl(category) {
   return '/guide/?category=' + encodeURIComponent(category) + '&lang=' + activeLocale;
 }
 
-function renderGuides(items, pageCopy) {
-  const grid = document.querySelector('#guide-grid');
-  if (!grid) return;
-
-  grid.replaceChildren(...items.map((item, index) => {
-    const detail = document.createElement('details');
-    detail.className = 'guide-card';
-    detail.dataset.featureId = item.id;
-    detail.id = 'guide-' + item.id;
-    detail.tabIndex = -1;
-
-    const summary = document.createElement('summary');
-    const number = document.createElement('span');
-    number.className = 'guide-number';
-    number.textContent = String(index + 1).padStart(2, '0');
-    const icon = document.createElement('span');
-    icon.className = 'guide-icon';
-    icon.append(makeIcon(item.icon));
-    const text = document.createElement('span');
-    text.className = 'guide-summary-copy';
-    const title = document.createElement('strong');
-    title.textContent = item.title;
-    const cue = document.createElement('small');
-    cue.textContent = pageCopy.guideExpand;
-    text.append(title, cue);
-    summary.append(number, icon, text, makeIcon('chevron-down'));
-
-    const body = document.createElement('div');
-    body.className = 'guide-body';
-    const description = document.createElement('p');
-    description.className = 'guide-description';
-    description.textContent = item.longDescription;
-    body.append(description);
-
-    const screenshot = document.createElement('figure');
-    screenshot.className = 'guide-screenshot';
-    if (item.id === 'event-messages' && item.videoUrl) {
-      let videoUrl;
-      try {
-        const parsedUrl = new URL(item.videoUrl);
-        if (parsedUrl.protocol !== 'https:' || !['www.youtube.com', 'www.youtube-nocookie.com'].includes(parsedUrl.hostname)) {
-          throw new Error('Unsupported video host');
-        }
-        videoUrl = parsedUrl.href;
-      } catch (error) {
-        console.error('Vinbot guide video URL must use a supported HTTPS video host.', error);
-      }
-      if (videoUrl) {
-        const frame = document.createElement('iframe');
-        // Source is set only by addVideoConsent after an explicit click.
-        frame.title = `${pageCopy.guideVideo}: ${item.title}`;
-        frame.loading = 'lazy';
-        frame.allow = 'accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
-        frame.allowFullscreen = true;
-        frame.referrerPolicy = 'strict-origin-when-cross-origin';
-        screenshot.classList.add('guide-video-frame');
-        addVideoConsent(screenshot,frame,videoUrl);
-      }
-    } else {
-      screenshot.append(screenshotButton(item.image, item.title, pageCopy));
-    }
-    body.append(screenshot);
-
-    if (item.points.length) {
-      const heading = document.createElement('h4');
-      heading.className = 'guide-subheading';
-      heading.textContent = pageCopy.guideSteps;
-      const list = document.createElement('ol');
-      list.className = 'guide-points';
-      item.points.forEach((point, stepIndex) => {
-        const listItem = document.createElement('li');
-        listItem.textContent = point;
-        const stepScreenshot = item.stepScreenshots[stepIndex];
-        if (stepScreenshot?.src && stepScreenshot?.alt) {
-          listItem.append(screenshotButton(stepScreenshot.src, stepScreenshot.alt, pageCopy));
-        }
-        list.append(listItem);
-      });
-      body.append(heading, list);
-    }
-
-    if (item.closing) {
-      const tip = document.createElement('aside');
-      tip.className = 'guide-tip';
-      const heading = document.createElement('strong');
-      heading.textContent = pageCopy.guideTip;
-      tip.append(heading, document.createTextNode(item.closing));
-      body.append(tip);
-    }
-
-    if (item.id !== 'event-messages') body.append(createGuideVideo(item, pageCopy));
-
-    const link = document.createElement('a');
-    link.className = 'guide-link';
-    link.href = guideUrl(item.article || item.category);
-    link.append(document.createTextNode(pageCopy.guideWritten + ' '), makeIcon('arrow-up-right'));
-    body.append(link);
-
-    detail.append(summary, body);
-    return detail;
-  }));
-}
+function renderGuides(items,pageCopy){const root=document.querySelector('#guide-grid');if(!root)return;const d=productContent[activeLocale],lab=featureGuideLabels[activeLocale];root.replaceChildren(...d.groups.map((g,i)=>{const link=document.createElement('a');link.className='landing-guide-link';link.href=guideUrl(featureGuideCategories[i]);const icon=document.createElement('span');icon.className='product-symbol';icon.append(makeIcon(g.items[0].icon));const title=document.createElement('strong');title.textContent=g.title;const detail=document.createElement('span');detail.textContent=g.items.map(x=>x.title).join(' · ');const content=document.createElement('div');content.append(title,detail);link.append(icon,content,makeIcon('arrow-right'));return link;}));const all=document.createElement('a');all.className='button button-primary landing-guide-all';all.href='/guide/?lang='+activeLocale;all.append(document.createTextNode(lab.all+' '),makeIcon('arrow-right'));root.append(all);}
 
 function addVideoConsent(container,frame,url) {
   const d=({es:['Cargar vídeo externo','Al cargarlo, YouTube o Vimeo recibirá datos de conexión y podrá usar cookies.','Retirar permiso y ocultar vídeo'],ca:['Carrega el vídeo extern','En carregar-lo, YouTube o Vimeo rebrà dades de connexió i podrà utilitzar galetes.','Retira el permís i amaga el vídeo'],en:['Load external video','Loading this sends connection data to YouTube or Vimeo, which may use cookies.','Withdraw permission and hide video'],fr:['Charger la vidéo externe','Le chargement transmet des données de connexion à YouTube ou Vimeo, qui peuvent utiliser des cookies.','Retirer l’autorisation et masquer la vidéo']})[activeLocale];

@@ -199,7 +199,7 @@ function renderGuideHome(guide, copy) {
     link.append(number, iconWrap, categoryText, arrow);
     grid.append(link);
   });
-  page.append(intro, grid);
+  const searchWrap=make('section','guide-search-panel');const label=make('label','',{"es":"Buscar una guía","ca":"Cerca una guia","en":"Search guides","fr":"Rechercher un guide"}[locale]);const search=document.createElement('input');search.type='search';search.id='guide-search';search.placeholder=label.textContent;label.htmlFor=search.id;const results=make('div','guide-article-list guide-search-results');const status=make('p','guide-search-status');status.setAttribute('aria-live','polite');const published=guide.articles.filter(a=>isCompleteTranslation(a,locale));const draw=()=>{const q=search.value.trim().toLocaleLowerCase(locale);const norm=s=>s.normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').toLocaleLowerCase(locale);const hits=q?published.filter(a=>norm(a.locales[locale].title+' '+a.locales[locale].summary).includes(norm(q))):published;results.replaceChildren(...hits.map(a=>articleLink(a,copy)));status.textContent=String(hits.length)+' / '+String(published.length);grid.hidden=Boolean(q);window.lucide?.createIcons();};search.addEventListener('input',draw);searchWrap.append(label,search,status,results);page.append(intro,grid,searchWrap);draw();
   window.lucide?.createIcons();
 }
 
