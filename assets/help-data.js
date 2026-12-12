@@ -1949,7 +1949,7 @@ window.VinbotHelpData={
         }
       ],
       "comingSoon": "Próximamente",
-      "hero": "Dedica menos tiempo a las tareas repetitivas con las herramientas de IA, ventas e inventario de Vinbot."
+      "hero": "Automatiza ofertas y republicaciones, crea anuncios con IA y gestiona tu tienda desde un solo lugar."
     },
     "ca": {
       "product": [
@@ -2123,7 +2123,7 @@ window.VinbotHelpData={
         }
       ],
       "comingSoon": "Pròximament",
-      "hero": "Dedica menys temps a les tasques repetitives amb les eines d’IA, vendes i inventari de Vinbot."
+      "hero": "Automatitza ofertes i republicacions, crea anuncis amb IA i gestiona la botiga des d’un sol lloc."
     },
     "en": {
       "product": [
@@ -2297,7 +2297,7 @@ window.VinbotHelpData={
         }
       ],
       "comingSoon": "Coming soon",
-      "hero": "Spend less time on repetitive tasks with Vinbot’s AI, sales and inventory tools."
+      "hero": "Automate offers and relisting, create AI listings and manage your shop in one place."
     },
     "fr": {
       "product": [
@@ -2471,7 +2471,7 @@ window.VinbotHelpData={
         }
       ],
       "comingSoon": "Prochainement",
-      "hero": "Consacrez moins de temps aux tâches répétitives avec les outils IA, vente et inventaire de Vinbot."
+      "hero": "Automatisez les offres et les republications, créez des annonces avec l’IA et gérez votre boutique au même endroit."
     },
     "de": {
       "product": [
@@ -2645,7 +2645,7 @@ window.VinbotHelpData={
         }
       ],
       "comingSoon": "Demnächst",
-      "hero": "Spare Zeit bei wiederkehrenden Aufgaben mit den KI-, Verkaufs- und Inventar-Tools von Vinbot."
+      "hero": "Automatisiere Angebote und das erneute Einstellen, erstelle Anzeigen mit KI und verwalte deinen Shop an einem Ort."
     },
     "it": {
       "product": [
@@ -2819,7 +2819,7 @@ window.VinbotHelpData={
         }
       ],
       "comingSoon": "In arrivo",
-      "hero": "Dedica meno tempo alle attività ripetitive con gli strumenti di IA, vendita e inventario di Vinbot."
+      "hero": "Automatizza offerte e ripubblicazioni, crea annunci con l’IA e gestisci il negozio da un unico posto."
     },
     "pt": {
       "product": [
@@ -2993,7 +2993,7 @@ window.VinbotHelpData={
         }
       ],
       "comingSoon": "Em breve",
-      "hero": "Dedica menos tempo a tarefas repetitivas com as ferramentas de IA, vendas e inventário da Vinbot."
+      "hero": "Automatiza ofertas e republicações, cria anúncios com IA e gere a tua loja num só lugar."
     }
   }
 };

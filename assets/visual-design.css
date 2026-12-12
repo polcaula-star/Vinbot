@@ -265,3 +265,8 @@ body:has(.hero-layout) .review-invite p { color:#344c6c; }
   body:has(.hero-layout) .faq-item summary { padding:16px; }
   body:has(.hero-layout) .faq-item p { padding:0 16px 18px; }
 }
+
+/* Section introductions explain where each existing card leads. */
+body:has(.hero-layout) .product-section .storefront-heading { margin-bottom:10px!important; }
+.storefront-feature-intro { max-width:650px; margin:0 auto 24px; color:#425673; font-size:15px; line-height:1.55; text-align:center; }
+@media (max-width:640px) { .storefront-feature-intro { margin-bottom:18px; font-size:14px; } }
