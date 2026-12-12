@@ -19,6 +19,21 @@
       "src": "/assets/vinbot/presentation/vinbot-fr.mp4",
       "poster": "/assets/vinbot/presentation/poster-fr.webp",
       "captions": ""
+    },
+    "de": {
+      "src": "/assets/vinbot/presentation/vinbot-de.mp4",
+      "poster": "/assets/vinbot/presentation/poster-de.webp",
+      "captions": ""
+    },
+    "it": {
+      "src": "/assets/vinbot/presentation/vinbot-it.mp4",
+      "poster": "/assets/vinbot/presentation/poster-it.webp",
+      "captions": ""
+    },
+    "pt": {
+      "src": "/assets/vinbot/presentation/vinbot-pt.mp4",
+      "poster": "/assets/vinbot/presentation/poster-pt.webp",
+      "captions": ""
     }
   }
 }

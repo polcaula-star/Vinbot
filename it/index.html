@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#eef7ff" />
+    <meta name="description" content="Automatiza tus ventas en Vinted con Vinbot. Gestiona tus anuncios, utiliza herramientas de inteligencia artificial y ahorra tiempo." />
+    <meta property="og:title" content="Vinbot | Automatiza tus ventas en Vinted" />
+    <meta property="og:description" content="Automatiza tus ventas en Vinted con Vinbot. Gestiona tus anuncios, utiliza herramientas de inteligencia artificial y ahorra tiempo." />
+    <meta property="og:type" content="website" />
+    <script>
+      (() => {
+        const supported = ['es', 'ca', 'en', 'fr', 'de', 'it', 'pt'];
+        const routeLocale = location.pathname.split('/').filter(Boolean)[0] || '';
+        const queryLocale = new URLSearchParams(location.search).get('lang');
+        let savedLocale = 'es';
+        try { savedLocale = localStorage.getItem('vinbot-locale') || 'es'; } catch {}
+        const requested = supported.includes(queryLocale) ? queryLocale : (supported.includes(routeLocale) ? routeLocale : savedLocale);
+        document.documentElement.lang = supported.includes(requested) ? requested : 'es';
+      })();
+    </script>
+    <link rel="icon" href="/assets/vinbot/brand/image-1797092650584.jpg" type="image/jpeg" />
+
+
+
+    <link rel="stylesheet" href="/styles.css?v=20261212-compact-catalog" />
+    <script src="/assets/icons-local.js"></script>
+    <script src="/main.js?v=20261212-seven-locales" defer></script>
+    <title>Vinbot | Automatiza tus ventas en Vinted</title>
+    <link rel="stylesheet" href="/assets/site-refresh.css?v=20261212-brand" />
+    <script defer src="/assets/privacy.js?v=2"></script>
+
+      <link rel="stylesheet" href="/assets/storefront.css?v=8" />
+  </head>
+  <body>
+    <a class="skip-link" href="#contenido" data-copy="skip">Saltar al contenido</a>
+
+    <header class="site-header" id="site-header">
+      <a class="brand" href="#inicio" aria-label="Vinbot, inicio">
+        <img src="/assets/vinbot/brand/image-1797092650584.jpg" alt="" width="40" height="40" />
+        <span>Vinbot</span>
+      </a>
+
+      <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false">
+        <i data-lucide="menu" aria-hidden="true"></i>
+      </button>
+
+      <nav class="main-nav" id="main-navigation" aria-label="Navegación principal">
+        <div class="nav-links">
+
+          <a href="#funcionalidades" data-storefront="features">Funcionalidades</a>
+          <a href="#planes" data-storefront="pricing">Precios</a>
+          <a href="#resenas" data-storefront="reviewNav">Opiniones</a>
+          <a href="#guias" data-copy="navGuides">Guías</a>
+          <a href="#preguntas" data-copy="navFaq">Preguntas</a>
+        </div>
+        <div class="nav-actions">
+          <div class="language-select" data-language-switcher>
+            <button class="language-trigger" type="button" aria-label="Cambiar idioma" aria-haspopup="menu" aria-expanded="false">
+              <img data-language-current-flag src="/assets/flags/es.svg" alt="" width="18" height="13" />
+              <span data-language-current-name>Español</span>
+              <i data-lucide="chevron-down" aria-hidden="true"></i>
+            </button>
+            <div class="language-options" role="menu" hidden>
+              <button class="language-option" type="button" role="menuitemradio" data-locale="es"><img src="/assets/flags/es.svg" alt="" width="18" height="13" /><span>Español</span></button>
+              <button class="language-option" type="button" role="menuitemradio" data-locale="ca"><img src="/assets/flags/ca.svg" alt="" width="18" height="13" /><span>Català</span></button>
+              <button class="language-option" type="button" role="menuitemradio" data-locale="en"><img src="/assets/flags/en.svg" alt="" width="18" height="13" /><span>English</span></button>
+              <button class="language-option" type="button" role="menuitemradio" data-locale="fr"><img src="/assets/flags/fr.svg" alt="" width="18" height="13" /><span>Français</span></button>
+              <button class="language-option" type="button" role="menuitemradio" data-locale="de"><img src="/assets/flags/de.svg" alt="" width="18" height="13" /><span>Deutsch</span></button>
+              <button class="language-option" type="button" role="menuitemradio" data-locale="it"><img src="/assets/flags/it.svg" alt="" width="18" height="13" /><span>Italiano</span></button>
+              <button class="language-option" type="button" role="menuitemradio" data-locale="pt"><img src="/assets/flags/pt.svg" alt="" width="18" height="13" /><span>Português</span></button>
+            </div>
+          </div>
+          <a class="nav-login" href="https://start.vinbot.app/" data-copy="login">Iniciar sesión</a>
+          <a class="button button-primary button-small" href="https://start.vinbot.app/" data-storefront="trialAction">Probar gratis</a>
+        </div>
+      </nav>
+    </header>
+
+    <main id="contenido">
+      <section class="hero surface-ice" id="inicio">
+        <div class="container hero-layout">
+          <div class="hero-copy">
+            <div class="storefront-hero-title-row"><img class="storefront-hero-mascot" src="/assets/vinbot/mascota/vinbot-hero-salutacio.webp" alt="" width="210" height="280" fetchpriority="high" /><h1 data-storefront="headline">Tu negocio de Vinted, al siguiente nivel.</h1></div>
+            <p class="hero-description" data-storefront="sub">Automatiza negociaciones, crea anuncios con IA, organiza tus envíos y controla tu actividad desde una única plataforma.</p>
+            <div class="hero-actions">
+              <a class="button button-primary" href="https://start.vinbot.app/" data-copy="heroPrimary">Probar 7 días gratis <i data-lucide="arrow-right" aria-hidden="true"></i></a>
+              <a class="button button-secondary" href="#funcionalidades" data-storefront="more">Descubre cómo funciona</a>
+            </div>
+            <p class="hero-note"><i data-lucide="circle-check" aria-hidden="true"></i><span data-storefront="note">Sin tarjeta · 7 días gratis</span></p>
+          </div>
+
+          <section class="hero-presentation" id="presentacion" aria-labelledby="presentation-title">
+            <div class="hero-presentation-head">
+              <span class="hero-demo-label"><i data-lucide="monitor-play" aria-hidden="true"></i><span id="presentation-kicker">VINBOT EN ACCIÓN</span></span>
+              <span class="hero-demo-brand"><img src="/assets/vinbot/brand/image-1797092650584.jpg" alt="" width="24" height="24" /> Vinbot</span>
+            </div>
+            <h2 id="presentation-title">Descubre cómo funciona Vinbot</h2>
+            <p class="presentation-description">Conoce las herramientas que te ayudan a gestionar tu tienda.</p>
+            <div class="hero-demo-frame">
+              <video controls playsinline preload="none" hidden aria-labelledby="presentation-title"></video>
+              <div class="hero-demo-preview">
+                <img id="presentation-image" src="/assets/vinbot/screenshots/06-inventario-demo.png" alt="Inventario de Vinbot con datos de demostración" fetchpriority="high" />
+                <span class="hero-demo-caption" id="presentation-image-caption">Captura de demostración</span>
+                <div class="hero-video-placeholder" hidden><span class="hero-video-symbol"><i data-lucide="film" aria-hidden="true"></i></span><strong id="presentation-placeholder-title">Aquí irá tu vídeo de presentación</strong><span id="presentation-placeholder-note">Vista previa · Pendiente del archivo definitivo</span></div>
+              </div>
+            </div>
+            <div class="hero-demo-footer"><span id="presentation-benefits">Automatización · IA · Gestión de ventas</span><a href="#funcionalidades" id="presentation-explore">Explorar funciones <i data-lucide="arrow-down-right" aria-hidden="true"></i></a></div>
+          </section>
+        </div>
+      </section>
+
+      <section class="product-section surface-light" id="funcionalidades">
+        <div class="container">
+          <h2 class="storefront-heading" data-storefront="features">Funcionalidades</h2>
+          <div id="product-groups"></div>
+        </div>
+      </section>
+
+      <section class="pricing-section surface-light" id="planes">
+        <div class="container">
+          <div class="section-heading">
+            
+            <h2 data-storefront="pricing">El plan adecuado para cada forma de vender.</h2>
+            
+          </div>
+          <p class="storefront-trial-line" id="pricing-trial-line">Pruébalo 7 días gratis · Sin tarjeta · 0 € hoy</p>
+          <div class="billing-toggle" role="group" aria-label="Periodo de facturación">
+            <button class="billing-option is-active" type="button" data-billing-period="monthly" aria-pressed="true" data-copy="monthlyLabel">Mensual</button>
+            <button class="billing-option" type="button" data-billing-period="annual" aria-pressed="false" data-copy="annualLabel">Anual (20 % de descuento)</button>
+          </div>
+          <div class="pricing-grid" id="pricing-grid" aria-live="polite">
+            <article class="pricing-card" data-plan-id="basic">
+              <h3>Básico</h3><p class="pricing-description">Lo esencial para automatizar tu tienda.</p>
+              <p class="pricing-price">29,99 €<span>/mes</span></p><span class="pricing-tax-note">IVA incluido</span>
+              <p class="pricing-account-note">1 cuenta de Vinted incluida.</p>
+              <ul class="pricing-features"><li><i data-lucide="check" aria-hidden="true"></i>Anuncios activos: 150</li><li><i data-lucide="check" aria-hidden="true"></i>Anuncios con IA al mes: 30</li><li><i data-lucide="check" aria-hidden="true"></i>Bot negociador</li><li><i data-lucide="check" aria-hidden="true"></i>Republicación automática</li><li><i data-lucide="check" aria-hidden="true"></i>Bandeja de chats y ofertas</li><li><i data-lucide="check" aria-hidden="true"></i>Calendario de envíos</li><li><i data-lucide="check" aria-hidden="true"></i>Avisos personalizados</li><li><i data-lucide="check" aria-hidden="true"></i>Respuestas del asistente al día: 3</li><li><i data-lucide="check" aria-hidden="true"></i>Soporte: Correo</li></ul>
+              <a class="button button-secondary" href="https://start.vinbot.app/">Probar 7 días gratis</a>
+            </article>
+            <article class="pricing-card" data-plan-id="pro">
+              <h3>Pro</h3><p class="pricing-description">IA, ofertas automáticas y analíticas para gestionar tus ventas.</p>
+              <p class="pricing-price">49,99 €<span>/mes</span></p><span class="pricing-tax-note">IVA incluido</span>
+              <p class="pricing-account-note">1 cuenta de Vinted incluida.</p>
+              <ul class="pricing-features"><li><i data-lucide="check" aria-hidden="true"></i>Anuncios activos: Ilimitados</li><li><i data-lucide="check" aria-hidden="true"></i>Anuncios con IA al mes: Ilimitados</li><li><i data-lucide="check" aria-hidden="true"></i>Bot negociador</li><li><i data-lucide="check" aria-hidden="true"></i>IA que responde a compradores</li><li><i data-lucide="check" aria-hidden="true"></i>Ofertas a favoritos</li><li><i data-lucide="check" aria-hidden="true"></i>Seguimiento de chats fríos</li><li><i data-lucide="check" aria-hidden="true"></i>Republicación automática</li><li><i data-lucide="check" aria-hidden="true"></i>Republicación en horas punta</li><li><i data-lucide="check" aria-hidden="true"></i>Publicación de borradores</li><li><i data-lucide="check" aria-hidden="true"></i>Lotes y rentabilidad</li><li><i data-lucide="check" aria-hidden="true"></i>Fotos en la nube</li><li><i data-lucide="check" aria-hidden="true"></i>Bandeja de chats y ofertas</li><li><i data-lucide="check" aria-hidden="true"></i>Calendario de envíos</li><li><i data-lucide="check" aria-hidden="true"></i>Avisos personalizados</li><li><i data-lucide="check" aria-hidden="true"></i>Analíticas y objetivos</li><li><i data-lucide="check" aria-hidden="true"></i>Contabilidad</li><li><i data-lucide="check" aria-hidden="true"></i>Seguidores</li><li><i data-lucide="check" aria-hidden="true"></i>Respuestas del asistente al día: 10</li><li><i data-lucide="check" aria-hidden="true"></i>Soporte: Correo prioritario</li></ul>
+              <a class="button button-primary" href="https://start.vinbot.app/">Probar 7 días gratis</a>
+            </article>
+            <article class="pricing-card" data-plan-id="enterprise">
+              <h3>Enterprise</h3><p class="pricing-description">Todo lo de Pro y gestión centralizada de varias cuentas.</p>
+              <p class="pricing-price">69,99 €<span>/mes</span></p><span class="pricing-tax-note">IVA incluido</span>
+              <p class="pricing-account-note">3 cuentas de Vinted incluidas. Cada cuenta extra: 19,99 €/mes.</p>
+              <ul class="pricing-features"><li><i data-lucide="check" aria-hidden="true"></i>Todo lo de Pro</li><li><i data-lucide="check" aria-hidden="true"></i>Cuentas incluidas: 3</li><li><i data-lucide="check" aria-hidden="true"></i>3 cuentas de Vinted incluidas. Cada cuenta extra: 19,99 €/mes.</li><li><i data-lucide="check" aria-hidden="true"></i>Gestión multicuenta</li><li><i data-lucide="check" aria-hidden="true"></i>Mover anuncios entre cuentas</li><li><i data-lucide="check" aria-hidden="true"></i>Satisfacción de compradores (beta)</li><li><i data-lucide="check" aria-hidden="true"></i>Respuestas del asistente al día: 30</li><li><i data-lucide="check" aria-hidden="true"></i>Soporte: Prioritario con llamada</li></ul>
+              <a class="button button-secondary" href="https://start.vinbot.app/">Probar 7 días gratis</a>
+            </article>
+          </div>
+          <p class="pricing-note" data-copy="pricingNote">Los botones abren Vinbot para consultar o gestionar tu suscripción; esta web no activa cargos ni modifica planes.</p>
+          <details class="pricing-comparison">
+            <summary data-copy="comparisonTitle">Compara todas las funcionalidades</summary>
+            <div class="comparison-content">
+              <div class="comparison-scroll" id="comparison-table" role="region" aria-label="Tabla comparativa de planes" tabindex="0"></div>
+              <p class="pricing-note" data-copy="pendingFeaturesNote">NPS estimado: beta.</p>
+              <p class="pricing-note" data-copy="comparisonAccountLabel">3 cuentas de Vinted incluidas. Cada cuenta extra: 19,99 €/mes.</p>
+            </div>
+          </details>
+        </div>
+      </section>
+
+      <section id="resenas" class="reviews-section"><div class="container"><header class="storefront-section-header"><h2 class="storefront-heading" data-storefront="reviews">Opiniones sobre Vinbot</h2><p data-storefront="reviewDesc">Experiencias de nuestra comunidad de vendedores.</p></header><div class="reviews-grid" id="reviews-grid" hidden></div><div class="review-invite"><p data-storefront="reviewEmpty">¿Ya utilizas Vinbot? Cuéntanos tu experiencia.</p><a id="review-contact" class="button button-secondary" href="mailto:pol@vinbot.app" data-storefront="reviewCTA">Compartir mi opinión</a></div></div></section>
+
+      <section class="faq-section surface-light" id="preguntas">
+        <div class="container faq-layout">
+          <div class="faq-copy">
+            
+            <h2 data-storefront="faq">Todo claro antes de empezar.</h2>
+            
+            
+          </div>
+          <div class="faq-list" id="faq-list"></div>
+        </div>
+      </section>
+
+      <section class="guides-section surface-ice" id="guias">
+        <div class="container guides-layout guides-directory-layout">
+          <div class="guides-intro">
+            
+            <h2 data-storefront="guides">Configura Vinbot paso a paso.</h2>
+            <p data-storefront="guideDesc">Vídeos breves y explicaciones claras para activar cada función y aprovecharla al máximo.</p>
+            
+          </div>
+          <div class="guide-grid guide-directory" id="guide-grid" aria-live="polite"></div>
+        </div>
+      </section>
+
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <a class="brand brand--footer" href="#inicio"><img src="/assets/vinbot/brand/image-1797092650584.jpg" alt="" width="40" height="40" /><span>Vinbot</span></a>
+          <p data-copy="footerTagline">Tu asistente de automatización para Vinted.</p>
+          <p class="footer-notice" data-copy="footerNotice">Vinbot es una herramienta independiente y no está afiliada a Vinted.</p>
+        </div>
+        <nav aria-label="Producto"><h2 data-copy="footerProduct">Producto</h2><a href="#funcionalidades" data-copy="navFeatures">Funciones y guías</a><a href="#planes" data-copy="navPlans">Planes</a><a href="#guias" data-copy="navGuides">Guías</a></nav>
+        <nav aria-label="Acceso"><h2 data-copy="footerAccess">Acceso</h2><a href="https://start.vinbot.app/" data-copy="login">Iniciar sesión</a><a href="#resenas" data-storefront="reviewNav">Opiniones</a><a href="#preguntas" data-copy="navFaq">Preguntas</a></nav>
+        <nav aria-label="Legal"><h2 data-copy="footerLegal">Legal</h2><a href="/legal/?section=privacy" data-copy="footerPrivacy">Privacidad</a><a href="/legal/?section=terms" data-copy="footerTerms">Términos</a><a href="/legal/?section=contact" data-copy="footerContact">Contacto</a><a href="/legal/?section=legal" data-legal-label="legal">Aviso legal</a><a href="/legal/?section=cookies" data-legal-label="cookies">Cookies</a><a href="/legal/?section=security" data-legal-label="security">Seguridad</a><button type="button" class="privacy-link" data-cookie-settings>Configurar cookies</button></nav>
+      </div>
+    </footer>
+    <div class="mobile-cta">
+      <a class="button button-primary" href="https://start.vinbot.app/" data-copy="mobileCta">Probar 7 días gratis</a>
+    </div>
+  </body>
+</html>

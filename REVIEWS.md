@@ -9,3 +9,5 @@ Añadir opcionalmente `photo` con una ruta local `/assets/vinbot/reviews/nombre.
 
 ## Presentación en movimiento
 El carrusel muestra dos filas en bucle sin contadores. Los duplicados del bucle quedan ocultos a tecnologías de asistencia. Pausa manual, pausa al pasar el ratón o enfocar, y modo de desplazamiento manual para usuarios con movimiento reducido. Los ejemplos no se publican como opiniones reales.
+
+13 user-supplied testimonials added. Minor punctuation/spelling corrections and faithful translations. Individual ratings and image/name associations were not supplied; no star scores or photo associations invented. Confirm rating and photo permission before displaying each. Translation text is not an independent review.

@@ -10,7 +10,7 @@
     <meta property="og:type" content="website" />
     <script>
       (() => {
-        const supported = ['es', 'ca', 'en', 'fr'];
+        const supported = ['es', 'ca', 'en', 'fr', 'de', 'it', 'pt'];
         const routeLocale = location.pathname.split('/').filter(Boolean)[0] || '';
         const queryLocale = new URLSearchParams(location.search).get('lang');
         let savedLocale = 'es';
@@ -25,12 +25,12 @@
 
     <link rel="stylesheet" href="/styles.css?v=20261212-compact-catalog" />
     <script src="/assets/icons-local.js"></script>
-    <script src="/main.js?v=20261212-localized-posters" defer></script>
+    <script src="/main.js?v=20261212-seven-locales" defer></script>
     <title>Vinbot | Automatiza tus ventas en Vinted</title>
     <link rel="stylesheet" href="/assets/site-refresh.css?v=20261212-brand" />
-    <script defer src="/assets/privacy.js?v=1"></script>
+    <script defer src="/assets/privacy.js?v=2"></script>
 
-      <link rel="stylesheet" href="/assets/storefront.css?v=7" />
+      <link rel="stylesheet" href="/assets/storefront.css?v=8" />
   </head>
   <body>
     <a class="skip-link" href="#contenido" data-copy="skip">Saltar al contenido</a>
@@ -66,6 +66,9 @@
               <button class="language-option" type="button" role="menuitemradio" data-locale="ca"><img src="/assets/flags/ca.svg" alt="" width="18" height="13" /><span>Català</span></button>
               <button class="language-option" type="button" role="menuitemradio" data-locale="en"><img src="/assets/flags/en.svg" alt="" width="18" height="13" /><span>English</span></button>
               <button class="language-option" type="button" role="menuitemradio" data-locale="fr"><img src="/assets/flags/fr.svg" alt="" width="18" height="13" /><span>Français</span></button>
+              <button class="language-option" type="button" role="menuitemradio" data-locale="de"><img src="/assets/flags/de.svg" alt="" width="18" height="13" /><span>Deutsch</span></button>
+              <button class="language-option" type="button" role="menuitemradio" data-locale="it"><img src="/assets/flags/it.svg" alt="" width="18" height="13" /><span>Italiano</span></button>
+              <button class="language-option" type="button" role="menuitemradio" data-locale="pt"><img src="/assets/flags/pt.svg" alt="" width="18" height="13" /><span>Português</span></button>
             </div>
           </div>
           <a class="nav-login" href="https://start.vinbot.app/" data-copy="login">Iniciar sesión</a>
