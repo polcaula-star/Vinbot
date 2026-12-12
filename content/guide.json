@@ -1468,7 +1468,14 @@
           ],
           "notice": {
             "text": "La presentació utilitza una interfície simulada i dades d’exemple. Els noms i la disponibilitat dels controls poden variar; verifica la configuració real abans d’activar-la."
-          }
+          },
+          "screenshots": [
+            {
+              "src": "/assets/Estrategia%20negociaci%C3%B3%20Vinbot.png",
+              "alt": "",
+              "caption": "Captura de referència · "
+            }
+          ]
         },
         "en": {
           "title": "",
@@ -1490,7 +1497,14 @@
           ],
           "notice": {
             "text": "The presentation uses a simulated interface and sample data. Control names and availability may vary; check actual settings before enabling automation."
-          }
+          },
+          "screenshots": [
+            {
+              "src": "/assets/STATS%20NEGOTIATION.png",
+              "alt": "",
+              "caption": "Reference screenshot · "
+            }
+          ]
         },
         "fr": {
           "title": "",
@@ -1512,7 +1526,14 @@
           ],
           "notice": {
             "text": "La présentation utilise une interface simulée et des données d’exemple. Les libellés et la disponibilité peuvent varier ; vérifiez les réglages réels avant activation."
-          }
+          },
+          "screenshots": [
+            {
+              "src": "/assets/STRATEGIE%20FR%20IA.png",
+              "alt": "",
+              "caption": "Capture de référence · "
+            }
+          ]
         }
       },
       "date": "2026-12-12",
@@ -1633,6 +1654,16 @@
         "locale": "es",
         "start": 30,
         "end": 39
+      },
+      "visual_example": {
+        "type": "neg",
+        "values": [
+          30,
+          27,
+          20,
+          28,
+          27
+        ]
       }
     },
     {
@@ -2084,8 +2115,9 @@
           },
           "screenshots": [
             {
-              "src": "/assets/vinbot/screenshots/04-negociador.png",
-              "alt": "Bot negociador"
+              "src": "/assets/BOT%20NEGOCIADOR%20IA.png",
+              "alt": "Bot negociador",
+              "caption": "Captura de referencia · Bot negociador"
             }
           ]
         },
@@ -2120,8 +2152,9 @@
           },
           "screenshots": [
             {
-              "src": "/assets/vinbot/screenshots/04-negociador.png",
-              "alt": "Bot negociador"
+              "src": "/assets/NEGOCIACI%C3%93%20IA.png",
+              "alt": "Bot negociador",
+              "caption": "Captura de referència · Bot negociador"
             }
           ]
         },
@@ -2156,8 +2189,9 @@
           },
           "screenshots": [
             {
-              "src": "/assets/vinbot/screenshots/04-negociador.png",
-              "alt": "Negotiation bot"
+              "src": "/assets/NEGITIATION%20IA.png",
+              "alt": "Negotiation bot",
+              "caption": "Reference screenshot · Negotiation bot"
             }
           ]
         },
@@ -2192,8 +2226,9 @@
           },
           "screenshots": [
             {
-              "src": "/assets/vinbot/screenshots/04-negociador.png",
-              "alt": "Bot négociateur"
+              "src": "/assets/BOT%20NEGOCIATEUR%20IA.png",
+              "alt": "Bot négociateur",
+              "caption": "Capture de référence · Bot négociateur"
             }
           ]
         }
@@ -2204,7 +2239,17 @@
         "end": 39
       },
       "reading_time_minutes": 4,
-      "date": "2026-12-12"
+      "date": "2026-12-12",
+      "visual_example": {
+        "type": "neg",
+        "values": [
+          30,
+          27,
+          20,
+          28,
+          27
+        ]
+      }
     },
     {
       "slug": "ia-respuestas",
@@ -2827,8 +2872,9 @@
           },
           "screenshots": [
             {
-              "src": "/assets/vinbot/screenshots/01-borradores-ia.png",
-              "alt": "Anuncios con IA desde fotos"
+              "src": "/assets/Borradores%20con%20IA%20vinbot.png",
+              "alt": "Anuncios con IA desde fotos",
+              "caption": "Captura de referencia · Anuncios con IA desde fotos"
             }
           ]
         },
@@ -2863,8 +2909,9 @@
           },
           "screenshots": [
             {
-              "src": "/assets/vinbot/screenshots/01-borradores-ia.png",
-              "alt": "Anuncis amb IA des de fotos"
+              "src": "/assets/Esborranys%20IA.png",
+              "alt": "Anuncis amb IA des de fotos",
+              "caption": "Captura de referència · Anuncis amb IA des de fotos"
             }
           ]
         },
@@ -2899,8 +2946,9 @@
           },
           "screenshots": [
             {
-              "src": "/assets/vinbot/screenshots/01-borradores-ia.png",
-              "alt": "AI listings from photos"
+              "src": "/assets/DRAFTS%20IA.png",
+              "alt": "AI listings from photos",
+              "caption": "Reference screenshot · AI listings from photos"
             }
           ]
         },
@@ -2935,8 +2983,9 @@
           },
           "screenshots": [
             {
-              "src": "/assets/vinbot/screenshots/01-borradores-ia.png",
-              "alt": "Annonces IA à partir de photos"
+              "src": "/assets/BROUILLONS%20IA.png",
+              "alt": "Annonces IA à partir de photos",
+              "caption": "Capture de référence · Annonces IA à partir de photos"
             }
           ]
         }
@@ -2991,7 +3040,8 @@
           "screenshots": [
             {
               "src": "/assets/vinbot/screenshots/02-renovaciones.png",
-              "alt": "Republicación automática"
+              "alt": "Republicación automática",
+              "caption": "Captura de referencia · Republicación automática"
             }
           ]
         },
@@ -3026,8 +3076,9 @@
           },
           "screenshots": [
             {
-              "src": "/assets/vinbot/screenshots/02-renovaciones.png",
-              "alt": "Republicació automàtica"
+              "src": "/assets/AUTORENOVACI%C3%93%20IA.png",
+              "alt": "Republicació automàtica",
+              "caption": "Captura de referència · Republicació automàtica"
             }
           ]
         },
@@ -3062,8 +3113,9 @@
           },
           "screenshots": [
             {
-              "src": "/assets/vinbot/screenshots/02-renovaciones.png",
-              "alt": "Automatic relisting"
+              "src": "/assets/RENEWAL%20IA.png",
+              "alt": "Automatic relisting",
+              "caption": "Reference screenshot · Automatic relisting"
             }
           ]
         },
@@ -3098,8 +3150,9 @@
           },
           "screenshots": [
             {
-              "src": "/assets/vinbot/screenshots/02-renovaciones.png",
-              "alt": "Republication automatique"
+              "src": "/assets/RENOUVELLEMENT%20IA.png",
+              "alt": "Republication automatique",
+              "caption": "Capture de référence · Republication automatique"
             }
           ]
         }
@@ -3455,8 +3508,9 @@
           },
           "screenshots": [
             {
-              "src": "/assets/vinbot/screenshots/06-inventario-demo.png",
-              "alt": "Inventario"
+              "src": "/assets/inventario-vinbot-demo.png",
+              "alt": "Inventario",
+              "caption": "Captura de referencia · Inventario"
             }
           ]
         },
@@ -3491,8 +3545,9 @@
           },
           "screenshots": [
             {
-              "src": "/assets/vinbot/screenshots/06-inventario-demo.png",
-              "alt": "Inventari"
+              "src": "/assets/inventario-vinbot-demo-ca.png",
+              "alt": "Inventari",
+              "caption": "Captura de referència · Inventari"
             }
           ]
         },
@@ -3527,8 +3582,9 @@
           },
           "screenshots": [
             {
-              "src": "/assets/vinbot/screenshots/06-inventario-demo.png",
-              "alt": "Inventory"
+              "src": "/assets/inventario-vinbot-demo-en.png",
+              "alt": "Inventory",
+              "caption": "Reference screenshot · Inventory"
             }
           ]
         },
@@ -3563,8 +3619,9 @@
           },
           "screenshots": [
             {
-              "src": "/assets/vinbot/screenshots/06-inventario-demo.png",
-              "alt": "Inventaire"
+              "src": "/assets/inventario-vinbot-demo-fr.png",
+              "alt": "Inventaire",
+              "caption": "Capture de référence · Inventaire"
             }
           ]
         }
@@ -3714,7 +3771,16 @@
         "end": 131
       },
       "reading_time_minutes": 4,
-      "date": "2026-12-12"
+      "date": "2026-12-12",
+      "visual_example": {
+        "type": "lot",
+        "values": [
+          60,
+          186,
+          126,
+          67.7
+        ]
+      }
     },
     {
       "slug": "fotos-nube",
@@ -4406,7 +4472,15 @@
         "end": 164
       },
       "reading_time_minutes": 4,
-      "date": "2026-12-12"
+      "date": "2026-12-12",
+      "visual_example": {
+        "type": "goal",
+        "values": [
+          486.5,
+          600,
+          81.08
+        ]
+      }
     },
     {
       "slug": "contabilidad",
@@ -4545,7 +4619,16 @@
         "end": 164
       },
       "reading_time_minutes": 4,
-      "date": "2026-12-12"
+      "date": "2026-12-12",
+      "visual_example": {
+        "type": "accounting",
+        "values": [
+          486.5,
+          142.3,
+          344.2,
+          70.75
+        ]
+      }
     },
     {
       "slug": "seguidores",
@@ -5525,7 +5608,8 @@
           "empezar-con-vinbot",
           "preparar-tu-primera-operativa",
           "acceso-movil"
-        ]
+        ],
+        "icon": "rocket"
       },
       {
         "titles": {
@@ -5543,7 +5627,8 @@
           "revisar-inventario-publicaciones",
           "estados-articulos",
           "fotos-nube"
-        ]
+        ],
+        "icon": "package-search"
       },
       {
         "titles": {
@@ -5561,7 +5646,8 @@
           "republicacion-automatica",
           "organizar-renovaciones",
           "republicacion-horas-punta"
-        ]
+        ],
+        "icon": "bot"
       },
       {
         "titles": {
@@ -5576,7 +5662,8 @@
           "seguimiento-chats",
           "mensajes-automaticos-eventos",
           "atencion-posventa"
-        ]
+        ],
+        "icon": "messages-square"
       },
       {
         "titles": {
@@ -5588,7 +5675,8 @@
         "slugs": [
           "calendario-envios",
           "avisos-personalizados"
-        ]
+        ],
+        "icon": "package-check"
       },
       {
         "titles": {
@@ -5604,7 +5692,8 @@
           "asistente-integrado",
           "seguidores",
           "satisfaccion-compradores"
-        ]
+        ],
+        "icon": "chart-no-axes-combined"
       },
       {
         "titles": {
@@ -5617,7 +5706,8 @@
           "multicuenta",
           "mover-anuncios",
           "modo-privado"
-        ]
+        ],
+        "icon": "shield-check"
       },
       {
         "titles": {
@@ -5629,7 +5719,8 @@
         "slugs": [
           "preguntas-frecuentes-vinbot",
           "reportar-incidencia"
-        ]
+        ],
+        "icon": "message-circle"
       }
     ],
     "labels": {
@@ -5684,6 +5775,168 @@
         "read": "Guides de cette catégorie",
         "close": "Fermer la navigation",
         "open": "Ouvrir la navigation"
+      }
+    },
+    "visual": {
+      "es": {
+        "steps": "Pasos",
+        "watch": "Ver demostración",
+        "example": "Ejemplo ilustrativo",
+        "related": "Continúa aprendiendo",
+        "screenshot": "Captura de referencia",
+        "expand": "Ampliar captura",
+        "open": "Abrir Vinbot",
+        "play": "Reproducir",
+        "duration": "Duración del capítulo",
+        "neg": [
+          "Precio anunciado",
+          "Precio mínimo",
+          "Oferta recibida",
+          "Contraoferta",
+          "Oferta aceptada"
+        ],
+        "lot": [
+          "Coste de compra",
+          "Ingresos de venta",
+          "Beneficio",
+          "Margen"
+        ],
+        "accounts": [
+          "Cuentas incluidas",
+          "Cuenta adicional / mes"
+        ],
+        "accounting": [
+          "Ingresos",
+          "Gastos",
+          "Beneficio",
+          "Margen"
+        ],
+        "goal": [
+          "Ingresos",
+          "Objetivo",
+          "Progreso"
+        ],
+        "notice": "Los valores son ejemplos, no resultados garantizados."
+      },
+      "ca": {
+        "steps": "Passos",
+        "watch": "Veure demostració",
+        "example": "Exemple il·lustratiu",
+        "related": "Continua aprenent",
+        "screenshot": "Captura de referència",
+        "expand": "Amplia la captura",
+        "open": "Obre Vinbot",
+        "play": "Reprodueix",
+        "duration": "Durada del capítol",
+        "neg": [
+          "Preu anunciat",
+          "Preu mínim",
+          "Oferta rebuda",
+          "Contraoferta",
+          "Oferta acceptada"
+        ],
+        "lot": [
+          "Cost de compra",
+          "Ingressos de venda",
+          "Benefici",
+          "Marge"
+        ],
+        "accounts": [
+          "Comptes inclosos",
+          "Compte addicional / mes"
+        ],
+        "accounting": [
+          "Ingressos",
+          "Despeses",
+          "Benefici",
+          "Marge"
+        ],
+        "goal": [
+          "Ingressos",
+          "Objectiu",
+          "Progrés"
+        ],
+        "notice": "Els valors són exemples, no resultats garantits."
+      },
+      "en": {
+        "steps": "Steps",
+        "watch": "Watch demonstration",
+        "example": "Illustrative example",
+        "related": "Keep learning",
+        "screenshot": "Reference screenshot",
+        "expand": "Enlarge screenshot",
+        "open": "Open Vinbot",
+        "play": "Play",
+        "duration": "Chapter duration",
+        "neg": [
+          "Asking price",
+          "Minimum price",
+          "Incoming offer",
+          "Counteroffer",
+          "Accepted offer"
+        ],
+        "lot": [
+          "Purchase cost",
+          "Sales revenue",
+          "Profit",
+          "Margin"
+        ],
+        "accounts": [
+          "Accounts included",
+          "Additional account / month"
+        ],
+        "accounting": [
+          "Revenue",
+          "Expenses",
+          "Profit",
+          "Margin"
+        ],
+        "goal": [
+          "Revenue",
+          "Target",
+          "Progress"
+        ],
+        "notice": "Values are examples, not guaranteed results."
+      },
+      "fr": {
+        "steps": "Étapes",
+        "watch": "Voir la démonstration",
+        "example": "Exemple illustratif",
+        "related": "Continuer à apprendre",
+        "screenshot": "Capture de référence",
+        "expand": "Agrandir la capture",
+        "open": "Ouvrir Vinbot",
+        "play": "Lire",
+        "duration": "Durée du chapitre",
+        "neg": [
+          "Prix affiché",
+          "Prix minimum",
+          "Offre reçue",
+          "Contre-offre",
+          "Offre acceptée"
+        ],
+        "lot": [
+          "Coût d’achat",
+          "Recettes",
+          "Bénéfice",
+          "Marge"
+        ],
+        "accounts": [
+          "Comptes inclus",
+          "Compte supplémentaire / mois"
+        ],
+        "accounting": [
+          "Recettes",
+          "Dépenses",
+          "Bénéfice",
+          "Marge"
+        ],
+        "goal": [
+          "Recettes",
+          "Objectif",
+          "Progression"
+        ],
+        "notice": "Les valeurs sont des exemples, pas des résultats garantis."
       }
     }
   }
