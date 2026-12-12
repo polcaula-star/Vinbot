@@ -3364,6 +3364,27 @@ function polishLanding(){
  const t=polishCopy[activeLocale];document.querySelectorAll('[data-polish]').forEach(e=>{e.textContent=t[Number(e.dataset.polish)]||e.textContent;});
  document.querySelectorAll('[data-guide-library]').forEach(a=>a.href='/guide/?lang='+guideLocale);
 }
+const visualCopy={"es":["Explora Vinbot","Ver todas las funcionalidades","Ver cómo funciona","Captura de referencia","Vista en inglés","Tu tienda, en un solo lugar","Preguntar a Vinbot","¿En qué puedo ayudarte?","Volver a las opciones"],"ca":["Explora Vinbot","Veure totes les funcionalitats","Veure com funciona","Captura de referència","Vista en anglès","La teva botiga, en un sol lloc","Pregunta a Vinbot","En què et puc ajudar?","Tornar a les opcions"],"en":["Explore Vinbot","View all features","See how it works","Reference screenshot","English preview","Your shop, in one place","Ask Vinbot","How can I help you?","Back to options"],"fr":["Explorez Vinbot","Voir toutes les fonctionnalités","Voir comment ça marche","Capture de référence","Aperçu en anglais","Votre boutique, au même endroit","Demandez à Vinbot","Comment puis-je vous aider ?","Retour aux options"],"de":["Entdecke Vinbot","Alle Funktionen ansehen","So funktioniert es","Referenzansicht","Vorschau auf Englisch","Dein Shop an einem Ort","Frag Vinbot","Wie kann ich helfen?","Zurück zu den Optionen"],"it":["Esplora Vinbot","Vedi tutte le funzionalità","Scopri come funziona","Schermata di riferimento","Anteprima in inglese","Il tuo negozio in un unico posto","Chiedi a Vinbot","Come posso aiutarti?","Torna alle opzioni"],"pt":["Explora a Vinbot","Ver todas as funcionalidades","Ver como funciona","Captura de referência","Pré-visualização em inglês","A tua loja num só lugar","Pergunta à Vinbot","Como posso ajudar?","Voltar às opções"]};
+const showcaseScreens={"anuncios-ia":{"es":"/assets/Borradores%20con%20IA%20vinbot.png","ca":"/assets/Esborranys%20IA.png","en":"/assets/DRAFTS%20IA.png","fr":"/assets/BROUILLONS%20IA.png"},"bot-negociador":{"es":"/assets/BOT%20NEGOCIADOR%20IA.png","ca":"/assets/NEGOCIACI%C3%93%20IA.png","en":"/assets/NEGITIATION%20IA.png","fr":"/assets/BOT%20NEGOCIATEUR%20IA.png"},"inventario":{"es":"/assets/inventario-vinbot-demo.png","ca":"/assets/inventario-vinbot-demo-ca.png","en":"/assets/inventario-vinbot-demo-en.png","fr":"/assets/inventario-vinbot-demo-fr.png"},"republicacion-automatica":{"es":"/assets/vinbot/screenshots/02-renovaciones.png","ca":"/assets/AUTORENOVACI%C3%93%20IA.png","en":"/assets/RENEWAL%20IA.png","fr":"/assets/RENOUVELLEMENT%20IA.png"}};
+function setupVisualShowcase(){
+ const t=visualCopy[activeLocale];document.querySelectorAll('[data-visual]').forEach(e=>{e.textContent=t[Number(e.dataset.visual)]||e.textContent;});
+ const root=document.querySelector('#feature-showcase'),catalog=document.querySelector('#full-catalog');if(!root||!catalog)return;
+ const items=productContent[activeLocale].groups.flatMap((group,gi)=>group.items.map((item,ii)=>({...item,slug:featureGuideIds[gi][ii]})));
+ const entries=Object.keys(showcaseScreens).map(slug=>items.find(x=>x.slug===slug)).filter(Boolean);if(!entries.length)return;
+ const make=(tag,cls,txt)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(txt!==undefined)e.textContent=txt;return e;};
+ const menu=make('div','vb-showcase-menu');menu.setAttribute('role','group');menu.setAttribute('aria-label',t[0]);
+ const panel=make('div','vb-showcase-panel'),figure=make('figure','vb-showcase-figure'),img=make('img','vb-showcase-image'),cap=make('figcaption','vb-showcase-caption');
+ img.loading='lazy';img.decoding='async';img.width=1100;img.height=680;figure.append(img,cap);
+ const info=make('div','vb-showcase-info'),title=make('h3',''),description=make('p',''),plan=make('span','vb-showcase-plan'),link=make('a','vb-showcase-link');
+ info.append(plan,title,description,link);panel.append(info,figure);const buttons=[];
+ function activate(index){const item=entries[index],images=showcaseScreens[item.slug],l=images[activeLocale]?activeLocale:'en';buttons.forEach((b,i)=>b.setAttribute('aria-pressed',String(i===index)));img.src=images[l];img.alt=item.title;cap.textContent=t[3]+(l!==activeLocale?' · '+t[4]:'');title.textContent=item.title;description.textContent=item.description;plan.textContent=item.plan;link.href=guideUrl(item.slug);link.dataset.featureId=item.slug;link.replaceChildren(document.createTextNode(t[2]+' '),makeIcon('arrow-right'));window.lucide?.createIcons();}
+ entries.forEach((item,i)=>{const b=make('button','vb-showcase-tab');b.type='button';b.setAttribute('aria-pressed','false');const ico=make('span','vb-showcase-tab-icon');ico.append(makeIcon(item.icon));b.append(ico,make('span','',item.title));b.addEventListener('click',()=>activate(i));buttons.push(b);menu.append(b);});
+ root.replaceChildren(menu,panel);root.hidden=false;catalog.open=false;
+ const defaultSlug=campaignFocus==='automation'?'bot-negociador':campaignFocus==='business'?'inventario':'anuncios-ia';
+ activate(Math.max(0,entries.findIndex(x=>x.slug===defaultSlug)));
+ if(location.hash==='#full-catalog')catalog.open=true;
+}
+
 async function loadLanding() {
   const pageCopy = copy[activeLocale];
   applyPriceCatalogue(pageCopy);
@@ -3376,6 +3397,7 @@ async function loadLanding() {
   renderProductFeatures();
   document.querySelectorAll('[data-growth]').forEach(e=>{e.textContent=growthCopy[activeLocale][e.dataset.growth]||e.textContent;});
   setupCampaignLanding();
+  setupVisualShowcase();
   setUpPresentation();
   renderLanguageSwitchers(pageCopy);
   setUpMenu(pageCopy);
