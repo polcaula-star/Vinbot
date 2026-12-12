@@ -2864,6 +2864,7 @@ function makeIcon(name) {
   return icon;
 }
 
+const conversionCopy={"es":{"annual":"Ingresos estimados en 12 meses","month":"Equivalente mensual","preset":"Ejemplos rápidos","calcLink":"Calcula cuánto podrías ganar","trial":"Empieza tus 7 días gratis","note":"Sin tarjeta · 0 € hoy","save":"Ahorras {saving} al año","equiv":"Equivale a {monthly}/mes","billing":"Facturación anual en un único pago","video":"Ver vídeo de presentación"},"ca":{"annual":"Ingressos estimats en 12 mesos","month":"Equivalent mensual","preset":"Exemples ràpids","calcLink":"Calcula quant podries guanyar","trial":"Comença els 7 dies gratuïts","note":"Sense targeta · 0 € avui","save":"Estalvies {saving} l’any","equiv":"Equival a {monthly}/mes","billing":"Facturació anual en un únic pagament","video":"Veure el vídeo de presentació"},"en":{"annual":"Estimated earnings over 12 months","month":"Monthly equivalent","preset":"Quick examples","calcLink":"Calculate your potential earnings","trial":"Start your 7-day free trial","note":"No card · €0 today","save":"Save {saving} a year","equiv":"Equivalent to {monthly}/month","billing":"Billed annually in one payment","video":"Watch the introduction"},"fr":{"annual":"Revenus estimés sur 12 mois","month":"Équivalent mensuel","preset":"Exemples rapides","calcLink":"Estimez vos revenus","trial":"Commencez vos 7 jours gratuits","note":"Sans carte · 0 € aujourd’hui","save":"Économisez {saving} par an","equiv":"Soit {monthly}/mois","billing":"Facturation annuelle en un seul paiement","video":"Voir la vidéo de présentation"},"de":{"annual":"Geschätzte Einnahmen über 12 Monate","month":"Monatlicher Gegenwert","preset":"Schnellbeispiele","calcLink":"Berechne deine möglichen Einnahmen","trial":"7 Tage kostenlos testen","note":"Ohne Karte · Heute 0 €","save":"Spare {saving} pro Jahr","equiv":"Entspricht {monthly}/Monat","billing":"Jährliche Abrechnung in einer Zahlung","video":"Einführungsvideo ansehen"},"it":{"annual":"Guadagni stimati in 12 mesi","month":"Equivalente mensile","preset":"Esempi rapidi","calcLink":"Calcola i tuoi possibili guadagni","trial":"Inizia i 7 giorni gratuiti","note":"Senza carta · 0 € oggi","save":"Risparmi {saving} all’anno","equiv":"Equivale a {monthly}/mese","billing":"Fatturazione annuale in un unico pagamento","video":"Guarda il video di presentazione"},"pt":{"annual":"Rendimentos estimados em 12 meses","month":"Equivalente mensal","preset":"Exemplos rápidos","calcLink":"Calcula quanto poderias ganhar","trial":"Começa os 7 dias grátis","note":"Sem cartão · 0 € hoje","save":"Poupa {saving} por ano","equiv":"Equivale a {monthly}/mês","billing":"Faturação anual num único pagamento","video":"Ver o vídeo de apresentação"}};
 function renderPricing(pageCopy, recommendedPlanId = selectedRecommendedPlan) {
   const grid = document.querySelector('#pricing-grid');
   if (!grid) return;
@@ -2933,7 +2934,9 @@ function renderPricing(pageCopy, recommendedPlanId = selectedRecommendedPlan) {
     const trial = document.createElement('p');
     trial.className = 'pricing-trial-note';
     trial.textContent = presentationCopy[activeLocale].trial;
-    card.append(badges, title, description, price, taxNote, priceNote, choose, trial, features);
+    const annualDetails=document.createElement('div');annualDetails.className='pricing-annual-details';
+    if(isAnnual){const parsePrice=s=>Number(String(s).replace(/[^0-9.,]/g,'').replace(/,(?=\d{2}$)/,'.'));const monthlyAmount=parsePrice(plan.price),annualAmount=parsePrice(plan.annualPrice);if(Number.isFinite(monthlyAmount)&&Number.isFinite(annualAmount)&&annualAmount>0){const t=conversionCopy[activeLocale];const fmt=new Intl.NumberFormat(activeLocale,{style:'currency',currency:'EUR'});const equivalent=document.createElement('p');equivalent.className='pricing-equivalent';equivalent.textContent=t.equiv.replace('{monthly}',fmt.format(annualAmount/12));const saving=document.createElement('p');saving.className='pricing-saving';saving.textContent=t.save.replace('{saving}',fmt.format(Math.max(0,monthlyAmount*12-annualAmount)));annualDetails.append(equivalent,saving);}}
+    card.append(badges,title,description,price,taxNote,annualDetails,priceNote,choose,trial,features);
     return card;
   }));
 
@@ -3294,6 +3297,7 @@ async function loadLanding() {
   const pageCopy = copy[activeLocale];
   applyCopy(pageCopy);
   storefrontText();
+  document.querySelectorAll('[data-conversion]').forEach(e=>{e.textContent=conversionCopy[activeLocale][e.dataset.conversion]||e.textContent;});
   document.querySelectorAll('[data-affiliate-link]').forEach(a=>{a.textContent=({"es":"Afiliados","ca":"Afiliats","en":"Affiliates","fr":"Affiliation","de":"Partnerprogramm","it":"Affiliati","pt":"Afiliados"})[activeLocale]||'Afiliados';a.href='/afiliados/?lang='+activeLocale;});
   renderStorefrontReviews();
   renderProductFeatures();

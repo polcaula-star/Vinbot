@@ -69,8 +69,8 @@
       "users": "Usuarios referidos de pago",
       "plan": "Plan mensual de referencia",
       "rate": "Comisión del tramo",
-      "month": "Estimación mensual",
-      "annual": "Estimación en 12 meses",
+      "month": "Equivalente mensual",
+      "annual": "Ingresos estimados en 12 meses",
       "disclaimer": "Simulación orientativa: supone que todos los usuarios indicados cumplen los requisitos, pagan el mismo plan durante 12 meses y se aplica ese porcentaje a todo el importe mostrado. El importe real depende de la base de comisión, impuestos, bajas, descuentos, fecha de alta y aplicación de tramos. No garantiza ingresos.",
       "audience": "¿Para quién es?",
       "audiences": [
@@ -122,7 +122,9 @@
       "termsText": "Antes de participar, solicita las condiciones completas de atribución, validación de referidos, comisiones y pagos. No se admiten promociones engañosas ni spam.",
       "privacy": "Privacidad",
       "cookies": "Cookies",
-      "legal": "Aviso legal"
+      "legal": "Aviso legal",
+      "preset": "Ejemplos rápidos",
+      "calcLink": "Calcula cuánto podrías ganar"
     },
     "ca": {
       "nav": "Afiliats",
@@ -164,8 +166,8 @@
       "users": "Usuaris referits de pagament",
       "plan": "Pla mensual de referència",
       "rate": "Comissió del tram",
-      "month": "Estimació mensual",
-      "annual": "Estimació en 12 mesos",
+      "month": "Equivalent mensual",
+      "annual": "Ingressos estimats en 12 mesos",
       "disclaimer": "Simulació orientativa: pressuposa que tots els usuaris compleixen els requisits, paguen el mateix pla durant 12 mesos i que el percentatge s’aplica a tot l’import mostrat. L’import real depèn de la base de comissió, impostos, baixes, descomptes, data d’alta i aplicació dels trams. No garanteix ingressos.",
       "audience": "Per a qui és?",
       "audiences": [
@@ -217,7 +219,9 @@
       "termsText": "Abans de participar, sol·licita les condicions completes d’atribució, validació, comissions i pagaments. No s’admet publicitat enganyosa ni correu brossa.",
       "privacy": "Privacitat",
       "cookies": "Galetes",
-      "legal": "Avís legal"
+      "legal": "Avís legal",
+      "preset": "Exemples ràpids",
+      "calcLink": "Calcula quant podries guanyar"
     },
     "en": {
       "nav": "Affiliates",
@@ -259,8 +263,8 @@
       "users": "Paying referred users",
       "plan": "Reference monthly plan",
       "rate": "Tier commission",
-      "month": "Monthly estimate",
-      "annual": "12-month estimate",
+      "month": "Monthly equivalent",
+      "annual": "Estimated earnings over 12 months",
       "disclaimer": "Illustrative estimate assuming all users qualify, pay the same plan for 12 months and the rate applies to the full amount displayed. Actual earnings depend on the commission basis, tax, cancellations, discounts, signup dates and tier rules. No guaranteed income.",
       "audience": "Who is it for?",
       "audiences": [
@@ -312,7 +316,9 @@
       "termsText": "Request the full attribution, referral qualification, commission and payment terms before participating. Misleading promotion and spam are not permitted.",
       "privacy": "Privacy",
       "cookies": "Cookies",
-      "legal": "Legal notice"
+      "legal": "Legal notice",
+      "preset": "Quick examples",
+      "calcLink": "Calculate your potential earnings"
     },
     "fr": {
       "nav": "Affiliation",
@@ -354,8 +360,8 @@
       "users": "Utilisateurs parrainés payants",
       "plan": "Abonnement mensuel de référence",
       "rate": "Taux de commission",
-      "month": "Estimation mensuelle",
-      "annual": "Estimation sur 12 mois",
+      "month": "Équivalent mensuel",
+      "annual": "Revenus estimés sur 12 mois",
       "disclaimer": "Simulation indicative supposant que tous les utilisateurs sont éligibles, paient le même abonnement pendant 12 mois et que le taux s’applique au montant total affiché. Les revenus réels dépendent de la base de calcul, des taxes, résiliations, remises, dates d’inscription et paliers. Aucun revenu garanti.",
       "audience": "Pour qui ?",
       "audiences": [
@@ -407,7 +413,9 @@
       "termsText": "Demandez les conditions complètes d’attribution, de validation, de commission et de paiement avant de participer. Publicité trompeuse et spam interdits.",
       "privacy": "Confidentialité",
       "cookies": "Cookies",
-      "legal": "Mentions légales"
+      "legal": "Mentions légales",
+      "preset": "Exemples rapides",
+      "calcLink": "Estimez vos revenus"
     },
     "de": {
       "nav": "Partnerprogramm",
@@ -449,8 +457,8 @@
       "users": "Zahlende geworbene Nutzer",
       "plan": "Monatlicher Referenztarif",
       "rate": "Provisionssatz",
-      "month": "Monatliche Schätzung",
-      "annual": "Schätzung für 12 Monate",
+      "month": "Monatlicher Gegenwert",
+      "annual": "Geschätzte Einnahmen über 12 Monate",
       "disclaimer": "Beispielrechnung: Alle Nutzer erfüllen die Kriterien, zahlen 12 Monate denselben Tarif und der Satz gilt für den gesamten angezeigten Betrag. Tatsächliche Einnahmen hängen von Berechnungsbasis, Steuern, Kündigungen, Rabatten, Anmeldedatum und Stufenregeln ab. Keine Einkommensgarantie.",
       "audience": "Für wen?",
       "audiences": [
@@ -502,7 +510,9 @@
       "termsText": "Erfrage vor Teilnahme die vollständigen Zuordnungs-, Validierungs-, Provisions- und Zahlungsbedingungen. Keine irreführende Werbung oder Spam.",
       "privacy": "Datenschutz (EN)",
       "cookies": "Cookies (EN)",
-      "legal": "Impressum (EN)"
+      "legal": "Impressum (EN)",
+      "preset": "Schnellbeispiele",
+      "calcLink": "Berechne deine möglichen Einnahmen"
     },
     "it": {
       "nav": "Affiliati",
@@ -544,8 +554,8 @@
       "users": "Utenti invitati paganti",
       "plan": "Piano mensile di riferimento",
       "rate": "Commissione della soglia",
-      "month": "Stima mensile",
-      "annual": "Stima in 12 mesi",
+      "month": "Equivalente mensile",
+      "annual": "Guadagni stimati in 12 mesi",
       "disclaimer": "Simulazione indicativa: tutti gli utenti sono idonei, pagano lo stesso piano per 12 mesi e la percentuale si applica all’intero importo indicato. Le entrate effettive dipendono da base di calcolo, imposte, disdette, sconti, date di registrazione e regole delle soglie. Nessun guadagno garantito.",
       "audience": "Per chi è?",
       "audiences": [
@@ -597,7 +607,9 @@
       "termsText": "Richiedi le condizioni complete di attribuzione, validazione, commissioni e pagamenti prima di partecipare. Vietati spam e pubblicità ingannevole.",
       "privacy": "Privacy (EN)",
       "cookies": "Cookie (EN)",
-      "legal": "Note legali (EN)"
+      "legal": "Note legali (EN)",
+      "preset": "Esempi rapidi",
+      "calcLink": "Calcola i tuoi possibili guadagni"
     },
     "pt": {
       "nav": "Afiliados",
@@ -639,8 +651,8 @@
       "users": "Utilizadores referidos pagantes",
       "plan": "Plano mensal de referência",
       "rate": "Comissão do escalão",
-      "month": "Estimativa mensal",
-      "annual": "Estimativa em 12 meses",
+      "month": "Equivalente mensal",
+      "annual": "Rendimentos estimados em 12 meses",
       "disclaimer": "Simulação indicativa: todos os utilizadores cumprem os critérios, pagam o mesmo plano durante 12 meses e a taxa aplica-se ao valor total apresentado. O rendimento real depende da base de cálculo, impostos, cancelamentos, descontos, datas de registo e regras dos escalões. Não garante rendimentos.",
       "audience": "Para quem é?",
       "audiences": [
@@ -692,7 +704,9 @@
       "termsText": "Solicita as condições completas de atribuição, validação, comissões e pagamentos antes de participar. Não é permitida publicidade enganosa nem spam.",
       "privacy": "Privacidade (EN)",
       "cookies": "Cookies (EN)",
-      "legal": "Aviso legal (EN)"
+      "legal": "Aviso legal (EN)",
+      "preset": "Exemplos rápidos",
+      "calcLink": "Calcula quanto poderias ganhar"
     }
   }
 }
