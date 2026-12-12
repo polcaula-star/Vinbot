@@ -1,7 +1,7 @@
 function validate(read,exists){
  const errors=[],warnings=[],check=(condition,message)=>{if(!condition)errors.push(message);};
  const locales=['es','ca','en','fr','de','it','pt'],main=read('main.js'),html=read('afiliados/index.html'),aff=JSON.parse(read('content/affiliates.json')),guides=JSON.parse(read('content/guide.json')),media=JSON.parse(read('content/presentation.json'));
- for(const path of ['main.js','assets/catalog-prices.js','afiliados/affiliate.js','guide/guide.js'])try{new Function(read(path))}catch(e){errors.push(path+': '+e.message)}
+ for(const path of ['main.js','assets/catalog-prices.js','afiliados/affiliate.js','guide/guide.js','assets/help-data.js','assets/vinbot-helper.js'])try{new Function(read(path))}catch(e){errors.push(path+': '+e.message)}
  const w={};new Function('window',read('assets/catalog-prices.js'))(w);const prices=w.VinbotPrices;
  for(const p of aff.plans)check(Math.round(p.price*100)===prices[p.name.toLowerCase()]?.monthly,'Affiliate fallback price differs: '+p.name);
  for(const [id,p] of Object.entries(prices))check(Number.isSafeInteger(p.monthly)&&Number.isSafeInteger(p.annual)&&p.monthly>0&&p.annual>0&&p.annual<=p.monthly*12,'Invalid price: '+id);

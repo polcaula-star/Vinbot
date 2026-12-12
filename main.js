@@ -3104,7 +3104,7 @@ function renderGuideDirectoryError() {
 function renderFaq(pageCopy) {
   const list = document.querySelector('#faq-list');
   if (!list) return;
-  list.replaceChildren(...pageCopy.faqs.map(([question, answer]) => {
+  list.replaceChildren(...(window.VinbotHelpData?.faqs[activeLocale]||pageCopy.faqs).map(([question, answer]) => {
     const item = document.createElement('details');
     item.className = 'faq-item';
     const summary = document.createElement('summary');
@@ -3380,6 +3380,7 @@ async function loadLanding() {
   renderLanguageSwitchers(pageCopy);
   setUpMenu(pageCopy);
   setupPlanMatch(pageCopy);
+  if(location.hash==='#plan-match'){const matcher=document.getElementById('plan-match');if(matcher)matcher.open=true;}
   setUpBillingToggle(pageCopy);
   renderPricing(pageCopy);
   renderComparison(pageCopy);
