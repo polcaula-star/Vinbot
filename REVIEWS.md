@@ -6,3 +6,6 @@ La vista de diseño ?reviews-preview=1 funciona únicamente en Codespaces o loca
 
 ## Fotos de perfil
 Añadir opcionalmente `photo` con una ruta local `/assets/vinbot/reviews/nombre.webp` y `photoConsent: true` únicamente si el titular de la foto ha autorizado su publicación junto a su reseña real. Si no hay foto se muestran iniciales. Los ejemplos de diseño mantienen su identificación y un avatar genérico; no representan a clientes.
+
+## Presentación en movimiento
+El carrusel muestra dos filas en bucle sin contadores. Los duplicados del bucle quedan ocultos a tecnologías de asistencia. Pausa manual, pausa al pasar el ratón o enfocar, y modo de desplazamiento manual para usuarios con movimiento reducido. Los ejemplos no se publican como opiniones reales.

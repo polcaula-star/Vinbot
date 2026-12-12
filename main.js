@@ -3247,7 +3247,7 @@ function setUpMenu(pageCopy) {
 
 const storefrontLabels={"es":{"headline":"Vende en Vinted. Automatiza el resto.","sub":"Dedica menos tiempo a las tareas repetitivas con las herramientas de IA, ventas e inventario de Vinbot.","features":"Funcionalidades","pricing":"Precios","reviews":"Opiniones sobre Vinbot","reviewDesc":"Experiencias de nuestra comunidad de vendedores.","reviewEmpty":"¿Ya utilizas Vinbot? Cuéntanos tu experiencia.","reviewCTA":"Compartir mi opinión","faq":"Preguntas frecuentes","guides":"Guías y consejos","guideDesc":"Aprende a configurar Vinbot y gestionar tu tienda.","all":"Ver todas las guías","trial":"Prueba gratuita","duration":"7 días","trialDetails":["Sin tarjeta bancaria","Sin cobro automático al finalizar"],"trialAction":"Probar gratis","note":"Sin tarjeta · 7 días gratis","video":"Presentación de Vinbot","more":"Ver funcionalidades","reviewNav":"Opiniones","help":"Contactar","reviewSubject":"Mi experiencia con Vinbot"},"ca":{"headline":"Ven a Vinted. Automatitza la resta.","sub":"Dedica menys temps a les tasques repetitives amb les eines d’IA, vendes i inventari de Vinbot.","features":"Funcionalitats","pricing":"Preus","reviews":"Opinions sobre Vinbot","reviewDesc":"Experiències de la nostra comunitat de venedors.","reviewEmpty":"Ja utilitzes Vinbot? Explica’ns la teva experiència.","reviewCTA":"Compartir la meva opinió","faq":"Preguntes freqüents","guides":"Guies i consells","guideDesc":"Aprèn a configurar Vinbot i gestionar la botiga.","all":"Veure totes les guies","trial":"Prova gratuïta","duration":"7 dies","trialDetails":["Sense targeta bancària","Sense cobrament automàtic al final"],"trialAction":"Provar gratis","note":"Sense targeta · 7 dies gratis","video":"Presentació de Vinbot","more":"Veure funcionalitats","reviewNav":"Opinions","help":"Contactar","reviewSubject":"La meva experiència amb Vinbot"},"en":{"headline":"Sell on Vinted. Automate the rest.","sub":"Spend less time on repetitive tasks with Vinbot’s AI, sales and inventory tools.","features":"Features","pricing":"Pricing","reviews":"What sellers say about Vinbot","reviewDesc":"Experiences from our seller community.","reviewEmpty":"Already using Vinbot? Tell us about your experience.","reviewCTA":"Share my review","faq":"Frequently asked questions","guides":"Guides & tips","guideDesc":"Learn to set up Vinbot and manage your shop.","all":"Browse all guides","trial":"Free trial","duration":"7 days","trialDetails":["No payment card","No automatic charge at the end"],"trialAction":"Start free trial","note":"No card · 7 days free","video":"Vinbot introduction","more":"Explore features","reviewNav":"Reviews","help":"Contact","reviewSubject":"My Vinbot experience"},"fr":{"headline":"Vendez sur Vinted. Automatisez le reste.","sub":"Consacrez moins de temps aux tâches répétitives avec les outils IA, vente et inventaire de Vinbot.","features":"Fonctionnalités","pricing":"Tarifs","reviews":"Les avis sur Vinbot","reviewDesc":"Les expériences de notre communauté de vendeurs.","reviewEmpty":"Vous utilisez déjà Vinbot ? Partagez votre expérience.","reviewCTA":"Partager mon avis","faq":"Questions fréquentes","guides":"Guides et conseils","guideDesc":"Apprenez à configurer Vinbot et à gérer votre boutique.","all":"Voir tous les guides","trial":"Essai gratuit","duration":"7 jours","trialDetails":["Sans carte bancaire","Sans débit automatique à la fin"],"trialAction":"Essayer gratuitement","note":"Sans carte · 7 jours gratuits","video":"Présentation de Vinbot","more":"Voir les fonctionnalités","reviewNav":"Avis","help":"Contact","reviewSubject":"Mon expérience avec Vinbot"}};
 function storefrontText(){const t=storefrontLabels[activeLocale];const trial=document.querySelector('#pricing-trial-line');if(trial)trial.textContent={"es":"Pruébalo 7 días gratis · Sin tarjeta · 0 € hoy","ca":"Prova-ho 7 dies gratis · Sense targeta · 0 € avui","en":"Try 7 days free · No card · €0 today","fr":"Essayez 7 jours gratuitement · Sans carte · 0 € aujourd’hui"}[activeLocale];document.querySelectorAll('[data-storefront]').forEach(e=>{if(t[e.dataset.storefront])e.textContent=t[e.dataset.storefront];});const link=document.querySelector('#review-contact');if(link)link.href='mailto:pol@vinbot.app?subject='+encodeURIComponent(t.reviewSubject);}
-const reviewUi={"es":{"demo":"Vista de diseño: 20 ejemplos ficticios. No son opiniones de clientes.","example":"Ejemplo ficticio","show":"Ver todas las opiniones","less":"Ver menos","count":"opiniones publicadas","empty":"Todavía no hay opiniones publicadas. ¿Utilizas Vinbot? Comparte tu experiencia real."},"ca":{"demo":"Vista de disseny: 20 exemples ficticis. No són opinions de clients.","example":"Exemple fictici","show":"Veure totes les opinions","less":"Veure'n menys","count":"opinions publicades","empty":"Encara no hi ha opinions publicades. Utilitzes Vinbot? Comparteix la teva experiència real."},"en":{"demo":"Design preview: 20 fictional examples. Not customer reviews.","example":"Fictional example","show":"Show all reviews","less":"Show fewer","count":"published reviews","empty":"No reviews have been published yet. Using Vinbot? Share your real experience."},"fr":{"demo":"Aperçu du design : 20 exemples fictifs. Ce ne sont pas des avis clients.","example":"Exemple fictif","show":"Voir tous les avis","less":"Voir moins","count":"avis publiés","empty":"Aucun avis publié pour le moment. Vous utilisez Vinbot ? Partagez votre expérience réelle."}};
+const reviewUi={"es":{"demo":"Vista de diseño: ejemplos ficticios, no opiniones de clientes.","example":"Ejemplo ficticio","show":"Ver todas las opiniones","less":"Ver menos","count":"opiniones publicadas","empty":"Todavía no hay opiniones publicadas. ¿Utilizas Vinbot? Comparte tu experiencia real."},"ca":{"demo":"Vista de disseny: exemples ficticis, no opinions de clients.","example":"Exemple fictici","show":"Veure totes les opinions","less":"Veure'n menys","count":"opinions publicades","empty":"Encara no hi ha opinions publicades. Utilitzes Vinbot? Comparteix la teva experiència real."},"en":{"demo":"Design preview: fictional examples, not customer reviews.","example":"Fictional example","show":"Show all reviews","less":"Show fewer","count":"published reviews","empty":"No reviews have been published yet. Using Vinbot? Share your real experience."},"fr":{"demo":"Aperçu du design : exemples fictifs, pas des avis clients.","example":"Exemple fictif","show":"Voir tous les avis","less":"Voir moins","count":"avis publiés","empty":"Aucun avis publié pour le moment. Vous utilisez Vinbot ? Partagez votre expérience réelle."}};
 async function renderStorefrontReviews(){
   const grid=document.querySelector('#reviews-grid');if(!grid)return;
   const section=grid.closest('section'),t=reviewUi[activeLocale],invite=section.querySelector('.review-invite p');
@@ -3257,12 +3257,11 @@ async function renderStorefrontReviews(){
   try{
     const response=await fetch(demo?'/content/reviews-design-preview.json':'/content/reviews.json',{cache:'no-cache'});if(!response.ok)return;
     const data=await response.json();
-    const entries=demo?(data.examples||[]).map(x=>({name:t.example+' '+String(x.id).padStart(2,'0'),rating:5,text:x.locales[activeLocale]})):(data.reviews||[]).filter(x=>x.published===true&&x.confirmed===true&&typeof x.name==='string'&&x.name.trim()&&Number.isInteger(x.rating)&&x.rating>=1&&x.rating<=5&&typeof(x.locales?.[activeLocale]||x.text)==='string'&&(x.locales?.[activeLocale]||x.text).trim());
+    const entries=demo?(data.examples||[]).map(x=>({name:t.example,rating:5,text:x.locales[activeLocale]})):(data.reviews||[]).filter(x=>x.published===true&&x.confirmed===true&&typeof x.name==='string'&&x.name.trim()&&Number.isInteger(x.rating)&&x.rating>=1&&x.rating<=5&&typeof(x.locales?.[activeLocale]||x.text)==='string'&&(x.locales?.[activeLocale]||x.text).trim());
     if(!entries.length)return;
     if(demo){const notice=document.createElement('p');notice.className='review-demo-notice';notice.setAttribute('role','note');notice.textContent=t.demo;grid.before(notice);}
     else if(invite){invite.textContent=storefrontLabels[activeLocale].reviewEmpty;}
-    let expanded=false;
-    const draw=()=>{grid.replaceChildren();for(const x of (expanded?entries:entries.slice(0,6))){
+    const makeCard=x=>{
       const card=document.createElement('article');card.className='review-card';
       const stars=document.createElement('div');stars.className='review-stars';stars.setAttribute('aria-label',x.rating+'/5'+(demo?' · '+t.example:''));stars.textContent='★'.repeat(x.rating)+'☆'.repeat(5-x.rating);
       const quote=document.createElement('blockquote');quote.textContent=x.locales?.[activeLocale]||x.text;
@@ -3274,10 +3273,38 @@ async function renderStorefrontReviews(){
         const photo=document.createElement('img');photo.src=x.photo;photo.alt='';photo.loading='lazy';photo.width=40;photo.height=40;photo.addEventListener('error',()=>photo.remove(),{once:true});avatar.append(photo);
       }
       const name=document.createElement('p');name.className='review-author';name.textContent=x.name;
-      author.append(avatar,name);card.append(stars,quote,author);grid.append(card);
-    }};
-    draw();grid.hidden=false;window.lucide?.createIcons();
-    if(entries.length>6){const button=document.createElement('button');button.type='button';button.className='button button-secondary review-expand';button.setAttribute('aria-controls','reviews-grid');button.setAttribute('aria-expanded','false');button.textContent=t.show+' ('+entries.length+')';grid.after(button);button.addEventListener('click',()=>{expanded=!expanded;draw();window.lucide?.createIcons();button.setAttribute('aria-expanded',String(expanded));button.textContent=expanded?t.less:t.show+' ('+entries.length+')';});}
+      author.append(avatar,name);card.append(stars,quote,author);return card;
+    };
+    const controls={
+      es:{pause:'Pausar reseñas',resume:'Reanudar reseñas',label:'Opiniones en desplazamiento continuo'},
+      ca:{pause:'Atura les ressenyes',resume:'Reprèn les ressenyes',label:'Opinions en desplaçament continu'},
+      en:{pause:'Pause reviews',resume:'Resume reviews',label:'Continuously scrolling reviews'},
+      fr:{pause:'Mettre les avis en pause',resume:'Reprendre les avis',label:'Avis en défilement continu'}
+    }[activeLocale];
+    grid.replaceChildren();
+    if(entries.length<4){
+      grid.append(...entries.map(makeCard));grid.hidden=false;window.lucide?.createIcons();return;
+    }
+    grid.classList.add('review-marquee');
+    grid.setAttribute('role','region');grid.setAttribute('aria-label',controls.label);
+    // Two rows of independent reviews, moving in opposite directions.
+    const rows=[entries.filter((_,i)=>i%2===0),entries.filter((_,i)=>i%2===1)];
+    for(const [index,items] of rows.entries()){
+      const viewport=document.createElement('div');viewport.className='review-marquee-viewport';viewport.tabIndex=0;
+      const track=document.createElement('div');track.className='review-marquee-track'+(index?' is-reverse':'');
+      track.style.setProperty('--review-duration',Math.max(28,items.length*7)+'s');
+      const group=document.createElement('div');group.className='review-marquee-group';
+      for(const item of items)group.append(makeCard(item));
+      const clone=group.cloneNode(true);clone.setAttribute('aria-hidden','true');clone.classList.add('review-marquee-clone');clone.inert=true;
+      track.append(group,clone);viewport.append(track);grid.append(viewport);
+    }
+    const toggle=document.createElement('button');toggle.type='button';toggle.className='review-motion-toggle';toggle.setAttribute('aria-controls','reviews-grid');
+    const preference=window.matchMedia('(prefers-reduced-motion: reduce)');
+    let paused=preference.matches;
+    const sync=()=>{grid.classList.toggle('is-paused',paused);toggle.setAttribute('aria-pressed',String(paused));toggle.textContent=paused?controls.resume:controls.pause;toggle.hidden=preference.matches;};
+    toggle.addEventListener('click',()=>{paused=!paused;sync();});
+    preference.addEventListener?.('change',event=>{paused=event.matches;sync();});
+    grid.after(toggle);sync();grid.hidden=false;window.lucide?.createIcons();
   }catch(e){console.warn('Vinbot reviews unavailable',e);}
 }
 
