@@ -915,7 +915,7 @@
           }
         },
         "ca": {
-          "title": "",
+          "title": "Com preparar la teva primera operativa",
           "summary": "Comença amb una operativa petita: organitza l’estoc, tria una automatització i revisa el resultat abans d’ampliar.",
           "introduction": "Comença amb una operativa petita: organitza l’estoc, tria una automatització i revisa el resultat abans d’ampliar.",
           "steps": [
@@ -937,7 +937,7 @@
           }
         },
         "en": {
-          "title": "",
+          "title": "How to set up your first workflow",
           "summary": "Start with a small workflow: organise stock, choose one automation and check results before expanding.",
           "introduction": "Start with a small workflow: organise stock, choose one automation and check results before expanding.",
           "steps": [
@@ -959,7 +959,7 @@
           }
         },
         "fr": {
-          "title": "",
+          "title": "Comment préparer votre première activité",
           "summary": "Commencez avec une petite activité : organisez le stock, choisissez une automatisation et vérifiez le résultat avant d’élargir.",
           "introduction": "Commencez avec une petite activité : organisez le stock, choisissez une automatisation et vérifiez le résultat avant d’élargir.",
           "steps": [
@@ -1021,7 +1021,7 @@
           }
         },
         "ca": {
-          "title": "",
+          "title": "Com crear un esborrany amb IA",
           "summary": "Prepara un esborrany de qualitat a partir de fotos, sense publicar informació no comprovada.",
           "introduction": "Prepara un esborrany de qualitat a partir de fotos, sense publicar informació no comprovada.",
           "steps": [
@@ -1043,7 +1043,7 @@
           }
         },
         "en": {
-          "title": "",
+          "title": "How to create an AI draft",
           "summary": "Prepare a quality draft from photographs without publishing unverified information.",
           "introduction": "Prepare a quality draft from photographs without publishing unverified information.",
           "steps": [
@@ -1065,7 +1065,7 @@
           }
         },
         "fr": {
-          "title": "",
+          "title": "Comment créer un brouillon avec l’IA",
           "summary": "Préparez un brouillon de qualité à partir de photos sans publier d’informations non vérifiées.",
           "introduction": "Préparez un brouillon de qualité à partir de photos sans publier d’informations non vérifiées.",
           "steps": [
@@ -1128,7 +1128,7 @@
           }
         },
         "ca": {
-          "title": "",
+          "title": "Com revisar el títol i la descripció abans de publicar",
           "summary": "Revisa el contingut generat perquè representi fidelment la peça i resolgui dubtes.",
           "introduction": "Revisa el contingut generat perquè representi fidelment la peça i resolgui dubtes.",
           "steps": [
@@ -1150,7 +1150,7 @@
           }
         },
         "en": {
-          "title": "",
+          "title": "How to review a title and description before publishing",
           "summary": "Review generated content so it accurately describes the item and answers buyers' questions.",
           "introduction": "Review generated content so it accurately describes the item and answers buyers' questions.",
           "steps": [
@@ -1172,7 +1172,7 @@
           }
         },
         "fr": {
-          "title": "",
+          "title": "Comment vérifier le titre et la description avant publication",
           "summary": "Vérifiez le contenu généré pour qu’il décrive fidèlement le vêtement et réponde aux questions.",
           "introduction": "Vérifiez le contenu généré pour qu’il décrive fidèlement le vêtement et réponde aux questions.",
           "steps": [
@@ -1235,7 +1235,7 @@
           }
         },
         "ca": {
-          "title": "",
+          "title": "Com organitzar les renovacions d’articles",
           "summary": "Planifica renovacions d’anuncis elegibles sense duplicats ni incompliments de Vinted.",
           "introduction": "Planifica renovacions d’anuncis elegibles sense duplicats ni incompliments de Vinted.",
           "steps": [
@@ -1257,7 +1257,7 @@
           }
         },
         "en": {
-          "title": "",
+          "title": "How to organise listing renewals",
           "summary": "Plan eligible listing renewals without duplicates or breaches of Vinted rules.",
           "introduction": "Plan eligible listing renewals without duplicates or breaches of Vinted rules.",
           "steps": [
@@ -1279,7 +1279,7 @@
           }
         },
         "fr": {
-          "title": "",
+          "title": "Comment organiser les renouvellements d’annonces",
           "summary": "Planifiez les renouvellements éligibles sans doublons ni violation des règles Vinted.",
           "introduction": "Planifiez les renouvellements éligibles sans doublons ni violation des règles Vinted.",
           "steps": [
@@ -1342,7 +1342,7 @@
           }
         },
         "ca": {
-          "title": "",
+          "title": "Com configurar respostes als likes",
           "summary": "Distingeix missatges per likes d’ofertes a favorits de la presentació. No pressuposis que tots dos controls són disponibles.",
           "introduction": "Distingeix missatges per likes d’ofertes a favorits de la presentació. No pressuposis que tots dos controls són disponibles.",
           "steps": [
@@ -1364,7 +1364,7 @@
           }
         },
         "en": {
-          "title": "",
+          "title": "How to configure responses to likes",
           "summary": "Distinguish like-triggered messages from offers to favourites shown in the presentation. Do not assume both controls are available.",
           "introduction": "Distinguish like-triggered messages from offers to favourites shown in the presentation. Do not assume both controls are available.",
           "steps": [
@@ -1386,7 +1386,7 @@
           }
         },
         "fr": {
-          "title": "",
+          "title": "Comment configurer les réponses aux likes",
           "summary": "Distinguez les messages liés aux likes des offres aux favoris montrées dans la présentation. Ne supposez pas que les deux existent.",
           "introduction": "Distinguez les messages liés aux likes des offres aux favoris montrées dans la présentation. Ne supposez pas que les deux existent.",
           "steps": [
@@ -1449,7 +1449,7 @@
           }
         },
         "ca": {
-          "title": "",
+          "title": "Com crear una estratègia de negociació",
           "summary": "Converteix costos i objectius de marge en regles de negociació coherents.",
           "introduction": "Converteix costos i objectius de marge en regles de negociació coherents.",
           "steps": [
@@ -1478,7 +1478,7 @@
           ]
         },
         "en": {
-          "title": "",
+          "title": "How to create a negotiation strategy",
           "summary": "Turn costs and margin goals into consistent negotiation rules.",
           "introduction": "Turn costs and margin goals into consistent negotiation rules.",
           "steps": [
@@ -1507,7 +1507,7 @@
           ]
         },
         "fr": {
-          "title": "",
+          "title": "Comment créer une stratégie de négociation",
           "summary": "Transformez coûts et objectifs de marge en règles cohérentes.",
           "introduction": "Transformez coûts et objectifs de marge en règles cohérentes.",
           "steps": [
@@ -1577,7 +1577,7 @@
           }
         },
         "ca": {
-          "title": "",
+          "title": "Com funciona el negociador de Vinbot",
           "summary": "Entén la diferència entre acceptar, contraofertar i deixar pendent segons les regles.",
           "introduction": "Entén la diferència entre acceptar, contraofertar i deixar pendent segons les regles.",
           "steps": [
@@ -1599,7 +1599,7 @@
           }
         },
         "en": {
-          "title": "",
+          "title": "How the Vinbot negotiator works",
           "summary": "Understand accepting, countering and leaving an offer pending according to your rules.",
           "introduction": "Understand accepting, countering and leaving an offer pending according to your rules.",
           "steps": [
@@ -1621,7 +1621,7 @@
           }
         },
         "fr": {
-          "title": "",
+          "title": "Comment fonctionne le négociateur Vinbot",
           "summary": "Comprenez l’acceptation, la contre-offre et la mise en attente selon vos règles.",
           "introduction": "Comprenez l’acceptation, la contre-offre et la mise en attente selon vos règles.",
           "steps": [
@@ -1694,7 +1694,7 @@
           }
         },
         "ca": {
-          "title": "",
+          "title": "Com revisar l’inventari i les publicacions",
           "summary": "Utilitza l’inventari per conciliar el panell i les peces físiques.",
           "introduction": "Utilitza l’inventari per conciliar el panell i les peces físiques.",
           "steps": [
@@ -1716,7 +1716,7 @@
           }
         },
         "en": {
-          "title": "",
+          "title": "How to review inventory and listings",
           "summary": "Use inventory to reconcile the dashboard with physical garments.",
           "introduction": "Use inventory to reconcile the dashboard with physical garments.",
           "steps": [
@@ -1738,7 +1738,7 @@
           }
         },
         "fr": {
-          "title": "",
+          "title": "Comment vérifier l’inventaire et les annonces",
           "summary": "Utilisez l’inventaire pour rapprocher le tableau de bord des vêtements physiques.",
           "introduction": "Utilisez l’inventaire pour rapprocher le tableau de bord des vêtements physiques.",
           "steps": [
@@ -1801,7 +1801,7 @@
           }
         },
         "ca": {
-          "title": "",
+          "title": "Què signifiquen els estats dels articles",
           "summary": "Entén els estats dels articles. La demo mostra esborranys i publicacions progressives; els noms poden variar.",
           "introduction": "Entén els estats dels articles. La demo mostra esborranys i publicacions progressives; els noms poden variar.",
           "steps": [
@@ -1823,7 +1823,7 @@
           }
         },
         "en": {
-          "title": "",
+          "title": "What your item statuses mean",
           "summary": "Understand item statuses and outstanding tasks. The demo shows drafts and gradual publication; actual labels may differ.",
           "introduction": "Understand item statuses and outstanding tasks. The demo shows drafts and gradual publication; actual labels may differ.",
           "steps": [
@@ -1845,7 +1845,7 @@
           }
         },
         "fr": {
-          "title": "",
+          "title": "Que signifient les états des articles",
           "summary": "Comprenez les états d’articles et tâches en attente. La démo montre brouillons et publication progressive ; les libellés peuvent varier.",
           "introduction": "Comprenez les états d’articles et tâches en attente. La démo montre brouillons et publication progressive ; les libellés peuvent varier.",
           "steps": [
@@ -1908,7 +1908,7 @@
           }
         },
         "ca": {
-          "title": "",
+          "title": "Preguntes freqüents sobre Vinbot",
           "summary": "Resol dubtes sobre prova, plans i automatitzacions abans de començar.",
           "introduction": "Resol dubtes sobre prova, plans i automatitzacions abans de començar.",
           "steps": [
@@ -1930,7 +1930,7 @@
           }
         },
         "en": {
-          "title": "",
+          "title": "Frequently asked questions about Vinbot",
           "summary": "Resolve common trial, plan and automation questions before starting.",
           "introduction": "Resolve common trial, plan and automation questions before starting.",
           "steps": [
@@ -1952,7 +1952,7 @@
           }
         },
         "fr": {
-          "title": "",
+          "title": "Questions fréquentes sur Vinbot",
           "summary": "Résolvez les questions sur l’essai, les formules et l’automatisation avant de commencer.",
           "introduction": "Résolvez les questions sur l’essai, les formules et l’automatisation avant de commencer.",
           "steps": [
@@ -2011,7 +2011,7 @@
           ]
         },
         "ca": {
-          "title": "",
+          "title": "Com comunicar una incidència",
           "summary": "Ajuda el suport a reproduir un problema sense compartir informació sensible.",
           "introduction": "Ajuda el suport a reproduir un problema sense compartir informació sensible.",
           "steps": [
@@ -2030,7 +2030,7 @@
           ]
         },
         "en": {
-          "title": "",
+          "title": "How to report an issue",
           "summary": "Help support reproduce an issue without sharing sensitive information.",
           "introduction": "Help support reproduce an issue without sharing sensitive information.",
           "steps": [
@@ -2049,7 +2049,7 @@
           ]
         },
         "fr": {
-          "title": "",
+          "title": "Comment signaler un incident",
           "summary": "Aidez l’assistance à reproduire un problème sans transmettre de données sensibles.",
           "introduction": "Aidez l’assistance à reproduire un problème sans transmettre de données sensibles.",
           "steps": [
