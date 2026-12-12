@@ -2686,50 +2686,7 @@ const productContent = {
   }
 };
 const featureGuideIds=[["bot-negociador","ia-respuestas","ofertas-favoritos","seguimiento-chats","atencion-posventa"],["anuncios-ia","republicacion-automatica","republicacion-horas-punta","publicar-borradores","inventario","lotes-rentabilidad","fotos-nube"],["bandeja-chats","calendario-envios","avisos-personalizados"],["analiticas-objetivos","contabilidad","seguidores","asistente-integrado","multicuenta","mover-anuncios","satisfaccion-compradores"],["modo-privado","acceso-movil"]];
-function renderProductFeatures() {
-  const d = productContent[activeLocale];
-  const root = document.querySelector('#product-groups');
-  const jump = document.querySelector('#product-jump');
-  if (!root) return;
-  if (jump) {
-    jump.setAttribute('aria-label', presentationCopy[activeLocale].nav);
-    jump.replaceChildren(...d.groups.map((group, index) => {
-      const link = document.createElement('a');
-      link.href = '#product-group-' + index;
-      link.textContent = group.title;
-      return link;
-    }));
-  }
-  root.replaceChildren(...d.groups.map((group, groupIndex) => {
-    const section = document.createElement('section');
-    section.className = 'product-group feature-group-new';
-    section.id = 'product-group-' + groupIndex;
-    const head = document.createElement('div');
-    head.className = 'product-group-heading';
-    const title = document.createElement('h2');
-    title.textContent = group.title;
-    const count = document.createElement('span');
-    count.className = 'feature-count';
-    count.textContent = String(group.items.length).padStart(2, '0');
-    head.append(title, count);
-    const grid = document.createElement('div');
-    grid.className = 'product-grid feature-grid-new';
-    group.items.forEach((item, itemIndex) => {
-      const card = document.createElement('a');
-      card.href = guideUrl(featureGuideIds[groupIndex][itemIndex]);
-      card.className = 'product-feature feature-link';
-      const symbol = document.createElement('span');
-      symbol.className = 'product-symbol';
-      symbol.append(makeIcon(item.icon));
-      const cardTitle = document.createElement('h3');
-      cardTitle.textContent = item.title;
-      card.append(symbol, cardTitle);
-      grid.append(card);
-    });
-    section.append(head, grid);
-    return section;
-  }));
-}
+function renderProductFeatures(){const root=document.querySelector('#product-groups');if(!root)return;root.classList.add('storefront-feature-grid');const cards=productContent[activeLocale].groups.flatMap((group,gi)=>group.items.map((item,ii)=>{const a=document.createElement('a');a.className='storefront-feature';a.href=guideUrl(featureGuideIds[gi][ii]);const icon=document.createElement('span');icon.className='storefront-feature-icon';icon.append(makeIcon(item.icon));const title=document.createElement('h3');title.textContent=item.title;const arrow=makeIcon('arrow-right');arrow.classList.add('storefront-feature-arrow');a.append(icon,title,arrow);return a;}));root.replaceChildren(...cards);}
 
 const presentationCopy = {
   "es": {
@@ -3000,6 +2957,7 @@ function renderPricing(pageCopy, recommendedPlanId = selectedRecommendedPlan) {
     card.append(badges, title, description, price, taxNote, priceNote, choose, trial, features);
     return card;
   }));
+  grid.prepend(makeStorefrontTrial());
 }
 
 function renderComparison(pageCopy) {
@@ -3123,50 +3081,7 @@ function guideLibraryLink() {
   return link;
 }
 
-function renderGuides(guide) {
-  const root = document.querySelector('#guide-grid');
-  if (!root) return;
-  if (!Array.isArray(guide?.categories) || !Array.isArray(guide?.articles)) {
-    throw new Error('Guide directory data is missing categories or articles.');
-  }
-
-  const published = guide.articles.filter(isCompleteGuideTranslation);
-  const globallyPublished = guide.articles.filter(article => article.status === 'published').length;
-  if (published.length !== globallyPublished) {
-    console.error(`Vinbot guide directory has ${published.length} complete ${activeLocale} translations for ${globallyPublished} published guides.`);
-  }
-
-  const groups = guide.categories.map(category => {
-    const articles = published.filter(article => article.category === category.id);
-    const categoryTitle = category.locales?.[activeLocale]?.title;
-    if (!articles.length) return null;
-    if (typeof categoryTitle !== 'string' || !categoryTitle.trim()) {
-      console.error(`Vinbot guide category "${category.id}" has no ${activeLocale} title.`);
-      return null;
-    }
-
-    const section = document.createElement('section');
-    section.className = 'guide-directory-category';
-    const heading = document.createElement('h3');
-    heading.textContent = categoryTitle;
-    const list = document.createElement('ul');
-    list.className = 'guide-directory-list';
-    articles.forEach(article => {
-      const item = document.createElement('li');
-      const link = document.createElement('a');
-      link.className = 'guide-directory-link';
-      link.href = guideUrl(article.slug);
-      link.textContent = article.locales[activeLocale].title;
-      item.append(link);
-      list.append(item);
-    });
-    section.append(heading, list);
-    return section;
-  }).filter(Boolean);
-
-  root.replaceChildren(...groups, guideLibraryLink());
-  window.lucide?.createIcons();
-}
+function renderGuides(guide){const root=document.querySelector('#guide-grid');if(!root)return;const featured=['empezar-con-vinbot','bot-negociador','anuncios-ia'];const pictures=['/assets/vinbot/mascota/vinbot-guia-configuracio.webp','/assets/vinbot/mascota/vinbot-negociador.webp','/assets/vinbot/mascota/vinbot-inventari.webp'];const list=featured.map((id,i)=>{const a=guide.articles.find(x=>x.slug===id&&isCompleteGuideTranslation(x));if(!a)return null;const card=document.createElement('a');card.className='storefront-guide';card.href=guideUrl(a.slug);const pic=document.createElement('img');pic.src=pictures[i];pic.alt='';pic.loading='lazy';const title=document.createElement('h3');title.textContent=a.locales[activeLocale].title;const summary=document.createElement('p');summary.textContent=a.locales[activeLocale].summary;card.append(pic,title,summary,makeIcon('arrow-right'));return card;}).filter(Boolean);const all=document.createElement('a');all.className='storefront-guide-all';all.href='/guide/?lang='+activeLocale;all.textContent=storefrontLabels[activeLocale].all+' →';root.replaceChildren(...list,all);window.lucide?.createIcons();}
 
 function renderGuideDirectoryError() {
   const root = document.querySelector('#guide-grid');
@@ -3316,9 +3231,16 @@ function setUpMenu(pageCopy) {
   }));
 }
 
+const storefrontLabels={"es":{"headline":"Vende en Vinted. Automatiza el resto.","sub":"Dedica menos tiempo a las tareas repetitivas con las herramientas de IA, ventas e inventario de Vinbot.","features":"Funcionalidades","pricing":"Precios","reviews":"Opiniones sobre Vinbot","reviewDesc":"Experiencias de nuestra comunidad de vendedores.","reviewEmpty":"¿Ya utilizas Vinbot? Cuéntanos tu experiencia.","reviewCTA":"Compartir mi opinión","faq":"Preguntas frecuentes","guides":"Guías y consejos","guideDesc":"Aprende a configurar Vinbot y gestionar tu tienda.","all":"Ver todas las guías","trial":"Prueba gratuita","duration":"7 días","trialDetails":["Sin tarjeta bancaria","Sin cobro automático al finalizar"],"trialAction":"Probar gratis","note":"Sin tarjeta · 7 días gratis","video":"Presentación de Vinbot","more":"Ver funcionalidades","reviewNav":"Opiniones","help":"Contactar","reviewSubject":"Mi experiencia con Vinbot"},"ca":{"headline":"Ven a Vinted. Automatitza la resta.","sub":"Dedica menys temps a les tasques repetitives amb les eines d’IA, vendes i inventari de Vinbot.","features":"Funcionalitats","pricing":"Preus","reviews":"Opinions sobre Vinbot","reviewDesc":"Experiències de la nostra comunitat de venedors.","reviewEmpty":"Ja utilitzes Vinbot? Explica’ns la teva experiència.","reviewCTA":"Compartir la meva opinió","faq":"Preguntes freqüents","guides":"Guies i consells","guideDesc":"Aprèn a configurar Vinbot i gestionar la botiga.","all":"Veure totes les guies","trial":"Prova gratuïta","duration":"7 dies","trialDetails":["Sense targeta bancària","Sense cobrament automàtic al final"],"trialAction":"Provar gratis","note":"Sense targeta · 7 dies gratis","video":"Presentació de Vinbot","more":"Veure funcionalitats","reviewNav":"Opinions","help":"Contactar","reviewSubject":"La meva experiència amb Vinbot"},"en":{"headline":"Sell on Vinted. Automate the rest.","sub":"Spend less time on repetitive tasks with Vinbot’s AI, sales and inventory tools.","features":"Features","pricing":"Pricing","reviews":"What sellers say about Vinbot","reviewDesc":"Experiences from our seller community.","reviewEmpty":"Already using Vinbot? Tell us about your experience.","reviewCTA":"Share my review","faq":"Frequently asked questions","guides":"Guides & tips","guideDesc":"Learn to set up Vinbot and manage your shop.","all":"Browse all guides","trial":"Free trial","duration":"7 days","trialDetails":["No payment card","No automatic charge at the end"],"trialAction":"Start free trial","note":"No card · 7 days free","video":"Vinbot introduction","more":"Explore features","reviewNav":"Reviews","help":"Contact","reviewSubject":"My Vinbot experience"},"fr":{"headline":"Vendez sur Vinted. Automatisez le reste.","sub":"Consacrez moins de temps aux tâches répétitives avec les outils IA, vente et inventaire de Vinbot.","features":"Fonctionnalités","pricing":"Tarifs","reviews":"Les avis sur Vinbot","reviewDesc":"Les expériences de notre communauté de vendeurs.","reviewEmpty":"Vous utilisez déjà Vinbot ? Partagez votre expérience.","reviewCTA":"Partager mon avis","faq":"Questions fréquentes","guides":"Guides et conseils","guideDesc":"Apprenez à configurer Vinbot et à gérer votre boutique.","all":"Voir tous les guides","trial":"Essai gratuit","duration":"7 jours","trialDetails":["Sans carte bancaire","Sans débit automatique à la fin"],"trialAction":"Essayer gratuitement","note":"Sans carte · 7 jours gratuits","video":"Présentation de Vinbot","more":"Voir les fonctionnalités","reviewNav":"Avis","help":"Contact","reviewSubject":"Mon expérience avec Vinbot"}};
+function storefrontText(){const t=storefrontLabels[activeLocale];document.querySelectorAll('[data-storefront]').forEach(e=>{if(t[e.dataset.storefront])e.textContent=t[e.dataset.storefront];});const link=document.querySelector('#review-contact');if(link)link.href='mailto:pol@vinbot.app?subject='+encodeURIComponent(t.reviewSubject);}
+function makeStorefrontTrial(){const t=storefrontLabels[activeLocale];const card=document.createElement('article');card.className='pricing-card storefront-trial';const title=document.createElement('h3');title.textContent=t.trial;const price=document.createElement('p');price.className='pricing-price';price.textContent='0 €';const duration=document.createElement('span');duration.textContent=' / '+t.duration;price.append(duration);const button=document.createElement('a');button.className='button button-secondary';button.href=dashboardUrl;button.textContent=t.trialAction;const list=document.createElement('ul');list.className='pricing-features';for(const txt of t.trialDetails){const li=document.createElement('li');li.append(makeIcon('check'),document.createTextNode(txt));list.append(li);}card.append(title,price,button,list);return card;}
+async function renderStorefrontReviews(){const grid=document.querySelector('#reviews-grid');if(!grid)return;try{const r=await fetch('/content/reviews.json',{cache:'no-cache'});if(!r.ok)return;const data=await r.json();const entries=(Array.isArray(data.reviews)?data.reviews:[]).filter(x=>x.published===true&&typeof x.name==='string'&&x.name.trim()&&typeof (x.locales?.[activeLocale]||x.text)==='string'&&(x.locales?.[activeLocale]||x.text).trim());if(!entries.length)return;for(const x of entries){const card=document.createElement('article');card.className='review-card';if(Number.isInteger(x.rating)&&x.rating>=1&&x.rating<=5){const stars=document.createElement('div');stars.className='review-stars';stars.setAttribute('aria-label',x.rating+'/5');stars.textContent='★'.repeat(x.rating)+'☆'.repeat(5-x.rating);card.append(stars);}const quote=document.createElement('blockquote');quote.textContent=x.locales?.[activeLocale]||x.text;const name=document.createElement('p');name.className='review-author';name.textContent=x.name;card.append(quote,name);grid.append(card);}grid.hidden=false;}catch(e){console.warn('Vinbot reviews unavailable',e);}}
+
 async function loadLanding() {
   const pageCopy = copy[activeLocale];
   applyCopy(pageCopy);
+  storefrontText();
+  renderStorefrontReviews();
   renderProductFeatures();
   setUpPresentation();
   renderLanguageSwitchers(pageCopy);

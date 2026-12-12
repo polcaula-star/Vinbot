@@ -25,12 +25,12 @@
 
     <link rel="stylesheet" href="/styles.css?v=20261212-compact-catalog" />
     <script src="/assets/icons-local.js"></script>
-    <script src="/main.js?v=20261212-compact-catalog" defer></script>
+    <script src="/main.js?v=20261212-storefront" defer></script>
     <title>Vinbot | Automatiza tus ventas en Vinted</title>
     <link rel="stylesheet" href="/assets/site-refresh.css?v=20261212-compact-catalog" />
     <script defer src="/assets/privacy.js?v=1"></script>
-    <link rel="stylesheet" href="/assets/launch-compact.css?v=1" />
-    <script defer src="/assets/launch-compact.js?v=1"></script>
+
+      <link rel="stylesheet" href="/assets/storefront.css?v=1" />
   </head>
   <body>
     <a class="skip-link" href="#contenido" data-copy="skip">Saltar al contenido</a>
@@ -47,9 +47,10 @@
 
       <nav class="main-nav" id="main-navigation" aria-label="Navegación principal">
         <div class="nav-links">
-          <a href="#como-funciona" data-copy="navHow">Cómo funciona</a>
-          <a href="#funcionalidades" data-copy="navFeatures">Funciones y guías</a>
-          <a href="#planes" data-copy="navPlans">Planes</a>
+
+          <a href="#funcionalidades" data-storefront="features">Funcionalidades</a>
+          <a href="#planes" data-storefront="pricing">Precios</a>
+          <a href="#resenas" data-storefront="reviewNav">Opiniones</a>
           <a href="#guias" data-copy="navGuides">Guías</a>
           <a href="#preguntas" data-copy="navFaq">Preguntas</a>
         </div>
@@ -68,7 +69,7 @@
             </div>
           </div>
           <a class="nav-login" href="https://start.vinbot.app/" data-copy="login">Iniciar sesión</a>
-          <a class="button button-primary button-small" href="#configura" data-copy="configure">Encontrar mi plan <i data-lucide="sparkles" aria-hidden="true"></i></a>
+          <a class="button button-primary button-small" href="https://start.vinbot.app/" data-storefront="trialAction">Probar gratis</a>
         </div>
       </nav>
     </header>
@@ -77,14 +78,14 @@
       <section class="hero surface-ice" id="inicio">
         <div class="container hero-layout">
           <div class="hero-copy">
-            <p class="eyebrow"><span class="eyebrow-dot"></span><span data-copy="heroEyebrow">TU ASISTENTE PARA VINTED</span></p>
-            <h1 data-copy="heroTitle">Tu negocio de Vinted, al siguiente nivel.</h1>
-            <p class="hero-description" data-copy="heroDescription">Automatiza negociaciones, crea anuncios con IA, organiza tus envíos y controla tu actividad desde una única plataforma.</p>
+            
+            <h1 data-storefront="headline">Tu negocio de Vinted, al siguiente nivel.</h1>
+            <p class="hero-description" data-storefront="sub">Automatiza negociaciones, crea anuncios con IA, organiza tus envíos y controla tu actividad desde una única plataforma.</p>
             <div class="hero-actions">
               <a class="button button-primary" href="https://start.vinbot.app/" data-copy="heroPrimary">Probar 7 días gratis <i data-lucide="arrow-right" aria-hidden="true"></i></a>
-              <a class="button button-secondary" href="#presentacion" data-copy="heroSecondary">Descubre cómo funciona</a>
+              <a class="button button-secondary" href="#funcionalidades" data-storefront="more">Descubre cómo funciona</a>
             </div>
-            <p class="hero-note"><i data-lucide="circle-check" aria-hidden="true"></i><span data-copy="heroNote">Sin tarjeta · 0 € hoy · Te avisamos antes de que termine la prueba</span></p>
+            <p class="hero-note"><i data-lucide="circle-check" aria-hidden="true"></i><span data-storefront="note">Sin tarjeta · 7 días gratis</span></p>
           </div>
 
           <section class="hero-presentation" id="presentacion" aria-labelledby="presentation-title">
@@ -109,70 +110,17 @@
 
       <section class="product-section surface-light" id="funcionalidades">
         <div class="container">
-          <nav class="product-jump" id="product-jump" aria-label="Funciones"></nav>
+          <h2 class="storefront-heading" data-storefront="features">Funcionalidades</h2>
           <div id="product-groups"></div>
-        </div>
-      </section>
-
-      <section class="planner-section surface-light" id="configura">
-        <div class="container planner-layout">
-          <div class="section-copy planner-copy">
-            <p class="eyebrow"><span class="eyebrow-dot"></span><span data-copy="plannerEyebrow">ENCUENTRA TU PLAN</span></p>
-            <h2 data-copy="plannerTitle">Cuéntanos cómo vendes.</h2>
-            <p data-copy="plannerDescription">Responde cuatro preguntas y te recomendaremos uno de los planes de Vinbot que cubre tus necesidades.</p>
-            <div class="planner-trust"><i data-lucide="lock-keyhole" aria-hidden="true"></i><span data-copy="plannerTrust">La suscripción y los cambios de plan se gestionan en tu cuenta de Vinbot.</span></div>
-          </div>
-
-          <div class="planner-card">
-            <form id="planner-form" novalidate>
-              <fieldset class="planner-question" data-question="starting">
-                <legend data-copy="plannerStarting">¿Estás empezando a vender en Vinted?</legend>
-                <div class="choice-row">
-                  <button type="button" class="choice" data-value="yes" aria-pressed="false" data-copy="startingYes">Sí, estoy empezando</button>
-                  <button type="button" class="choice" data-value="no" aria-pressed="false" data-copy="startingNo">No, ya vendo</button>
-                </div>
-              </fieldset>
-              <fieldset class="planner-question" data-question="volume">
-                <legend data-copy="plannerVolume">¿Cuántos artículos tienes publicados?</legend>
-                <div class="choice-row">
-                  <button type="button" class="choice" data-value="starter" aria-pressed="false" data-copy="volumeStarter">Hasta 150</button>
-                  <button type="button" class="choice" data-value="growth" aria-pressed="false" data-copy="volumeGrowth">De 151 a 500</button>
-                  <button type="button" class="choice" data-value="scale" aria-pressed="false" data-copy="volumeScale">Más de 500</button>
-                </div>
-              </fieldset>
-              <fieldset class="planner-question" data-question="accounts">
-                <legend data-copy="plannerAccounts">¿Gestionas una sola cuenta o varias cuentas?</legend>
-                <div class="choice-row">
-                  <button type="button" class="choice" data-value="no" aria-pressed="false" data-copy="accountsNo">Una cuenta</button>
-                  <button type="button" class="choice" data-value="yes" aria-pressed="false" data-copy="accountsYes">Varias cuentas</button>
-                </div>
-              </fieldset>
-              <fieldset class="planner-question" data-question="automation">
-                <legend data-copy="plannerAutomation">¿Qué nivel de automatización necesitas?</legend>
-                <div class="choice-row">
-                  <button type="button" class="choice" data-value="basic" aria-pressed="false" data-copy="automationBasic">Herramientas básicas</button>
-                  <button type="button" class="choice" data-value="sales" aria-pressed="false" data-copy="automationSales">Automatizar mis ventas</button>
-                  <button type="button" class="choice" data-value="exclusive" aria-pressed="false" data-copy="automationExclusive">Ofertas a favoritos, IA y analíticas</button>
-                </div>
-              </fieldset>
-              <button class="button button-primary planner-submit" type="submit" data-copy="plannerAction">Ver mi recomendación <i data-lucide="arrow-right" aria-hidden="true"></i></button>
-            </form>
-            <aside class="planner-result" id="planner-result" aria-live="polite" aria-atomic="true">
-              <span class="result-icon"><i data-lucide="sparkles" aria-hidden="true"></i></span>
-              <p class="result-label" data-copy="resultEmptyLabel">TU CONFIGURACIÓN</p>
-              <h3 data-copy="resultEmptyTitle">Personalizamos el siguiente paso contigo.</h3>
-              <p data-copy="resultEmptyText">Elige tus preferencias y te mostraremos por dónde empezar.</p>
-            </aside>
-          </div>
         </div>
       </section>
 
       <section class="pricing-section surface-light" id="planes">
         <div class="container">
           <div class="section-heading">
-            <p class="eyebrow"><span class="eyebrow-dot"></span><span data-copy="pricingEyebrow">PLANES VINBOT</span></p>
-            <h2 data-copy="pricingTitle">El plan adecuado para cada forma de vender.</h2>
-            <p data-copy="pricingDescription">Compara las funciones incluidas y elige el plan que mejor cubre tu operativa.</p>
+            
+            <h2 data-storefront="pricing">El plan adecuado para cada forma de vender.</h2>
+            
           </div>
           <div class="billing-toggle" role="group" aria-label="Periodo de facturación">
             <button class="billing-option is-active" type="button" data-billing-period="monthly" aria-pressed="true" data-copy="monthlyLabel">Mensual</button>
@@ -213,63 +161,32 @@
         </div>
       </section>
 
-      <section class="how-section surface-ice" id="como-funciona">
-        <div class="container">
-          <div class="section-heading section-heading--split">
-            <div>
-              <p class="eyebrow"><span class="eyebrow-dot"></span><span data-copy="howEyebrow">CÓMO FUNCIONA</span></p>
-              <h2 data-copy="howTitle">Configuras una vez. Vinbot mantiene el ritmo.</h2>
-            </div>
-            <p data-copy="howDescription">No sustituye tu criterio: ejecuta el trabajo repetitivo siguiendo las reglas que tú defines.</p>
+      <section id="resenas" class="reviews-section"><div class="container"><header class="storefront-section-header"><h2 class="storefront-heading" data-storefront="reviews">Opiniones sobre Vinbot</h2><p data-storefront="reviewDesc">Experiencias de nuestra comunidad de vendedores.</p></header><div class="reviews-grid" id="reviews-grid" hidden></div><div class="review-invite"><p data-storefront="reviewEmpty">¿Ya utilizas Vinbot? Cuéntanos tu experiencia.</p><a id="review-contact" class="button button-secondary" href="mailto:pol@vinbot.app" data-storefront="reviewCTA">Compartir mi opinión</a></div></div></section>
+
+      <section class="faq-section surface-light" id="preguntas">
+        <div class="container faq-layout">
+          <div class="faq-copy">
+            
+            <h2 data-storefront="faq">Todo claro antes de empezar.</h2>
+            
+            
           </div>
-          <ol class="steps-grid">
-            <li><span>01</span><i data-lucide="sliders-horizontal" aria-hidden="true"></i><h3 data-copy="stepOneTitle">Marca tus reglas</h3><p data-copy="stepOneText">Decide qué activar, cuándo actuar y qué límites debe respetar Vinbot.</p></li>
-            <li><span>02</span><i data-lucide="bot" aria-hidden="true"></i><h3 data-copy="stepTwoTitle">Activa tu asistente</h3><p data-copy="stepTwoText">Deja preparada tu operativa en un solo lugar y revisa cada función.</p></li>
-            <li><span>03</span><i data-lucide="package-check" aria-hidden="true"></i><h3 data-copy="stepThreeTitle">Dedica tiempo a vender</h3><p data-copy="stepThreeText">Vinbot se ocupa de las tareas repetitivas mientras tú preparas pedidos y compras.</p></li>
-          </ol>
+          <div class="faq-list" id="faq-list"></div>
         </div>
       </section>
 
       <section class="guides-section surface-ice" id="guias">
         <div class="container guides-layout guides-directory-layout">
           <div class="guides-intro">
-            <p class="eyebrow"><span class="eyebrow-dot"></span><span data-copy="guidesEyebrow">GUÍAS VINBOT</span></p>
-            <h2 data-copy="guidesTitle">Configura Vinbot paso a paso.</h2>
-            <p data-copy="guidesDescription">Vídeos breves y explicaciones claras para activar cada función y aprovecharla al máximo.</p>
-            <img class="guides-mascot" src="/assets/vinbot/mascota/vinbot-guia-configuracio.webp" alt="" />
+            
+            <h2 data-storefront="guides">Configura Vinbot paso a paso.</h2>
+            <p data-storefront="guideDesc">Vídeos breves y explicaciones claras para activar cada función y aprovecharla al máximo.</p>
+            
           </div>
           <div class="guide-grid guide-directory" id="guide-grid" aria-live="polite"></div>
         </div>
       </section>
 
-      <section class="faq-section surface-light" id="preguntas">
-        <div class="container faq-layout">
-          <div class="faq-copy">
-            <p class="eyebrow"><span class="eyebrow-dot"></span><span data-copy="faqEyebrow">PREGUNTAS FRECUENTES</span></p>
-            <h2 data-copy="faqTitle">Todo claro antes de empezar.</h2>
-            <p data-copy="faqDescription">Si algo no aparece aquí, la guía y el acceso inicial están preparados para acompañarte paso a paso.</p>
-            <img class="faq-mascot" src="/assets/vinbot/mascota/vinbot-missatges.webp" alt="" />
-          </div>
-          <div class="faq-list" id="faq-list"></div>
-        </div>
-      </section>
-
-      <section class="trust-section" id="seguridad"><div class="container"><p class="eyebrow" data-trust="kicker">CONTROL Y TRANSPARENCIA</p><h2 data-trust="title">Tu operativa, bajo tu control.</h2><div class="trust-grid"><article><h3 data-trust="a">Tú defines las reglas</h3><p data-trust="at">Configura tus límites y revisa las acciones automatizadas.</p></article><article><h3 data-trust="b">Privacidad desde el diseño</h3><p data-trust="bt">Esta web no carga analítica ni publicidad de terceros.</p></article><article><h3 data-trust="c">Información clara</h3><p data-trust="ct">Consulta las condiciones, la privacidad y los riesgos de plataformas externas.</p></article></div><a href="/legal/?section=security" data-legal-label="security">Seguridad</a></div></section>
-      <section class="final-section" id="acceso">
-        <div class="container final-layout">
-          <div>
-            <p class="eyebrow eyebrow-light"><span class="eyebrow-dot"></span><span data-copy="finalEyebrow">VINBOT ESTÁ PREPARADO CUANDO TÚ LO ESTÉS</span></p>
-            <h2 data-copy="finalTitle">Deja que Vinbot se encargue del trabajo repetitivo.</h2>
-            <p data-copy="finalDescription">Accede a la aplicación, configura tus reglas y descubre qué partes de tu operativa puedes simplificar desde hoy.</p>
-            <div class="final-actions">
-              <a class="button button-light" href="https://start.vinbot.app/" data-copy="finalAction">Probar 7 días gratis <i data-lucide="arrow-right" aria-hidden="true"></i></a>
-              <a class="final-link" href="#configura" data-copy="finalSecondary">Encontrar mi plan</a>
-            </div>
-            <p class="final-note" data-copy="finalNote">El acceso, los planes y el pago se gestionan directamente desde Vinbot.</p>
-          </div>
-          <img class="final-mascot" src="/assets/vinbot/mascota/vinbot-inventari.webp" alt="" />
-        </div>
-      </section>
     </main>
 
     <footer class="site-footer">
@@ -279,8 +196,8 @@
           <p data-copy="footerTagline">Tu asistente de automatización para Vinted.</p>
           <p class="footer-notice" data-copy="footerNotice">Vinbot es una herramienta independiente y no está afiliada a Vinted.</p>
         </div>
-        <nav aria-label="Producto"><h2 data-copy="footerProduct">Producto</h2><a href="#funcionalidades" data-copy="navFeatures">Funciones y guías</a><a href="#planes" data-copy="navPlans">Planes</a><a href="#como-funciona" data-copy="navHow">Cómo funciona</a><a href="#guias" data-copy="navGuides">Guías</a></nav>
-        <nav aria-label="Acceso"><h2 data-copy="footerAccess">Acceso</h2><a href="https://start.vinbot.app/" data-copy="login">Iniciar sesión</a><a href="#configura" data-copy="configure">Encontrar mi plan</a><a href="#preguntas" data-copy="navFaq">Preguntas</a></nav>
+        <nav aria-label="Producto"><h2 data-copy="footerProduct">Producto</h2><a href="#funcionalidades" data-copy="navFeatures">Funciones y guías</a><a href="#planes" data-copy="navPlans">Planes</a><a href="#guias" data-copy="navGuides">Guías</a></nav>
+        <nav aria-label="Acceso"><h2 data-copy="footerAccess">Acceso</h2><a href="https://start.vinbot.app/" data-copy="login">Iniciar sesión</a><a href="#planes" data-storefront="pricing">Precios</a><a href="#preguntas" data-copy="navFaq">Preguntas</a></nav>
         <nav aria-label="Legal"><h2 data-copy="footerLegal">Legal</h2><a href="/legal/?section=privacy" data-copy="footerPrivacy">Privacidad</a><a href="/legal/?section=terms" data-copy="footerTerms">Términos</a><a href="/legal/?section=contact" data-copy="footerContact">Contacto</a><a href="/legal/?section=legal" data-legal-label="legal">Aviso legal</a><a href="/legal/?section=cookies" data-legal-label="cookies">Cookies</a><a href="/legal/?section=security" data-legal-label="security">Seguridad</a><button type="button" class="privacy-link" data-cookie-settings>Configurar cookies</button></nav>
       </div>
     </footer>

@@ -1,0 +1,36 @@
+/* Vinbot storefront: concise SaaS layout and original blue identity */
+:root{--store-blue:#1765dc;--store-ink:#102947;--store-muted:#53647a;--store-line:#e0e7f0}
+body{background:#fff!important;color:var(--store-ink)}
+.site-header{box-shadow:0 4px 20px #163a7208!important;background:#fff!important;border-color:var(--store-line)!important}
+.hero{background:radial-gradient(ellipse at 50% 0%,#e9f2ff 0%,#fff 70%)!important;padding:clamp(54px,7vw,100px) 0 46px!important}
+.hero-layout{display:flex!important;flex-direction:column;align-items:center;gap:28px!important}
+.hero-copy{max-width:780px!important;text-align:center;margin:auto!important}
+.hero-copy h1{font-size:clamp(36px,5.5vw,68px)!important;letter-spacing:-.055em;line-height:1.04}
+.hero-copy .hero-description{max-width:660px;margin:18px auto!important;font-size:clamp(15px,1.6vw,19px)}
+.hero-actions{justify-content:center!important;margin:24px auto 10px!important}
+.hero-note{justify-content:center!important;color:var(--store-muted)!important}
+.hero-presentation{width:min(100%,850px)!important;max-width:850px!important;padding:0!important;border:0!important;background:none!important;box-shadow:none!important;border-radius:20px!important}
+.hero-presentation-head,.hero-presentation>h2,.hero-presentation>.presentation-description,.hero-demo-footer,.hero-video-placeholder{display:none!important}
+.hero-demo-frame{box-shadow:0 18px 50px #10294720;border:1px solid #d5e0ef!important;border-radius:16px!important;background:#101a2b}
+.hero-demo-frame video[hidden],.hero-demo-preview[hidden]{display:none!important}
+.storefront-heading,.pricing-section .section-heading h2,.faq-copy h2,.guides-intro h2{font-size:clamp(28px,4vw,42px)!important;letter-spacing:-.04em;line-height:1.12;text-align:center;margin:0 0 24px!important;color:var(--store-ink)}
+.product-section,.pricing-section,.reviews-section,.faq-section,.guides-section{padding:clamp(44px,6vw,76px) 0!important;background:#fff!important}
+.product-section .container,.reviews-section .container{max-width:1160px}
+.storefront-feature-grid{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.storefront-feature{min-width:0;display:grid;grid-template-columns:36px minmax(0,1fr) 16px;align-items:center;gap:10px;padding:14px 12px;min-height:75px;border:1px solid var(--store-line);border-radius:12px;background:#fff;text-decoration:none!important;color:var(--store-ink)!important;transition:background .15s,border .15s}
+.storefront-feature:hover,.storefront-feature:focus-visible{background:#f4f8ff;border-color:var(--store-blue);outline-offset:3px}
+.storefront-feature h3{margin:0;font-size:14px;line-height:1.35;font-weight:650;letter-spacing:-.01em;overflow-wrap:anywhere}
+.storefront-feature-icon{display:grid;place-items:center;width:36px;height:36px;border-radius:10px;background:#eaf2ff;color:var(--store-blue)}
+.storefront-feature-icon svg{width:20px;height:20px}.storefront-feature-arrow{width:15px;height:15px;color:var(--store-blue)}
+.pricing-section{background:#f7faff!important}.pricing-section .section-heading{text-align:center}.pricing-grid{grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:12px!important;align-items:stretch}
+.pricing-card{min-width:0!important;padding:20px 16px!important;border-radius:15px!important;box-shadow:none!important}.pricing-card .pricing-price{font-size:clamp(26px,3vw,39px)!important;letter-spacing:-.04em}.pricing-card[data-plan-id="pro"]{border:2px solid var(--store-blue)!important}.pricing-card .button{width:100%;margin-top:8px}.pricing-card .pricing-features{font-size:13px}.pricing-card .pricing-features li{align-items:flex-start}.storefront-trial .pricing-price{margin:25px 0}.storefront-trial .pricing-features{margin-top:20px}
+.storefront-section-header{text-align:center}.storefront-section-header p{margin:0 0 25px;color:var(--store-muted)}
+.reviews-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}.reviews-grid[hidden]{display:none!important}.review-card{padding:20px;border:1px solid var(--store-line);border-radius:14px;background:#fff}.review-card blockquote{margin:12px 0;font-size:14px;line-height:1.65}.review-stars{color:#b67705;letter-spacing:2px}.review-author{font-size:13px;font-weight:700;color:var(--store-ink)}
+.review-invite{max-width:640px;margin:18px auto 0;padding:24px;text-align:center;background:#f6f9ff;border:1px solid var(--store-line);border-radius:15px}.review-invite p{margin:0 0 14px}
+.faq-section{background:#f7faff!important}.faq-layout{display:block!important;max-width:850px!important;margin:auto}.faq-copy{max-width:none!important}.faq-list{margin:auto!important}
+.guides-layout{display:block!important}.guides-intro{text-align:center!important;display:block!important}.guides-intro>p{margin:0 auto 24px!important;max-width:none!important}
+#guias .guide-grid{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:15px!important}
+.storefront-guide{display:block;position:relative;padding:16px;border:1px solid var(--store-line);border-radius:15px;text-decoration:none!important;color:var(--store-ink)!important;min-width:0}.storefront-guide:hover{border-color:var(--store-blue)}.storefront-guide img{display:block;width:100%;height:130px;object-fit:contain;background:#f3f7ff;border-radius:10px}.storefront-guide h3{margin:14px 0 8px;font-size:17px}.storefront-guide p{font-size:13px;line-height:1.5;color:var(--store-muted);margin:0 0 12px}.storefront-guide svg{width:17px;color:var(--store-blue)}.storefront-guide-all{grid-column:1/-1;text-align:center;color:var(--store-blue);font-weight:700;padding:10px}
+.site-footer{border-top:1px solid var(--store-line)!important}
+@media(max-width:1050px){.storefront-feature-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.pricing-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
+@media(max-width:640px){.storefront-feature-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.storefront-feature{grid-template-columns:1fr;justify-items:center;gap:6px;padding:12px 8px;min-height:86px;text-align:center}.storefront-feature h3{font-size:12px}.storefront-feature-arrow{display:none}.hero-actions{flex-wrap:wrap}.hero-actions .button{width:auto!important;flex:1 1 155px}.pricing-grid,#guias .guide-grid,.reviews-grid{grid-template-columns:1fr!important}.pricing-card{padding:22px!important}.hero{padding-top:36px!important}}
