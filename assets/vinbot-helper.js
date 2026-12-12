@@ -46,7 +46,7 @@ function findAnswer(question,c){
   for(const chunk of chunks){const phrase=normalize(chunk),tokens=words(chunk);if(phrase.includes(' ')&&padded.includes(' '+phrase+' '))score=Math.max(score,10+tokens.length);
    const count=tokens.filter(k=>q.includes(k)).length;
    if(count>=2)score=Math.max(score,5+count);
-   if(count===1&&tokens.some(k=>q.includes(k)&&k.length>=4&&!['anuncios','anuncis','listings','annonces','anzeigen','annunci','anuncio','crear','create','photos','fotos','automaticas','automatiques','mensajes','missatges','messages','compradors','compradores','buyers','offres','ofertes','ofertas','contas','cuentas','comptes','account','accounts'].includes(k)))score=Math.max(score,3);
+   if(count===1&&tokens.some(k=>q.includes(k)&&(k.length>=4||['lot','nps'].includes(k))&&!['anuncios','anuncis','listings','annonces','anzeigen','annunci','anuncio','crear','create','photos','fotos','automaticas','automatiques','mensajes','missatges','messages','compradors','compradores','buyers','offres','ofertes','ofertas','contas','cuentas','comptes','account','accounts'].includes(k)))score=Math.max(score,3);
   }
   return {slug,score};
  }).filter(x=>x.score).sort((a,b)=>b.score-a.score);

@@ -365,13 +365,13 @@ window.VinbotHelpData={
       "keywords": [
         "gratis prueba trial tarjeta gratuito",
         "precio precios plan planes coste cuesta pagar tarifa suscripcion",
-        "empezar instalar conectar configurar registro registrar cuenta autenticador",
+        "empezar instalar conectar configurar registro registrar  autenticador",
         "afiliado afiliados referidos comision comisiones codigo colaboracion",
         "soporte ayuda contacto error problema incidencia humano",
         "cancelar baja cancelar suscripcion reembolso",
         "republicar republicacion renovar renovaciones",
         "varias multicuentas multicuenta cuentas varias",
-        "seguridad bloqueo shadowban seguro baneado vinted afiliada"
+        "seguridad bloqueo shadowban seguro baneado vinted afiliada bloquear bloqueado bloqueada ban restringir restricciones"
       ],
       "safety": "Vinbot es independiente de Vinted. No podemos garantizar que una cuenta nunca reciba restricciones. Revisa las condiciones de Vinted y utiliza únicamente las funciones permitidas.",
       "features": {
@@ -431,13 +431,13 @@ window.VinbotHelpData={
       "keywords": [
         "gratis gratuïta prova provar targeta",
         "preu preus pla plans cost costa pagar tarifa subscripcio",
-        "començar instal·lar connectar configurar registre registrar compte autenticador",
+        "començar instal·lar connectar configurar registre registrar  autenticador",
         "afiliat afiliats referits comissio comissions codi col·laboracio",
         "suport ajuda contacte error problema incidencia huma",
         "cancel·lar cancelo baixa reemborsament",
         "republicar republicacio renovar renovacions",
         "diversos multicomptes multicompte comptes varies",
-        "seguretat bloqueig shadowban segur banejat vinted afiliat"
+        "seguretat bloqueig shadowban segur banejat vinted afiliat bloquejar bloquejat bloquejada ban restringir restriccions"
       ],
       "safety": "Vinbot és independent de Vinted. No podem garantir que un compte no rebi mai restriccions. Revisa les condicions de Vinted i utilitza només les funcions permeses.",
       "features": {
@@ -503,7 +503,7 @@ window.VinbotHelpData={
         "cancel cancellation refund",
         "relist relisting renew renewal",
         "multiple multi account accounts",
-        "security block ban shadowban safe affiliated vinted"
+        "security block ban shadowban safe affiliated vinted blocked banned banning restriction restrictions"
       ],
       "safety": "Vinbot is independent of Vinted. We cannot guarantee an account will never face restrictions. Review Vinted’s terms and use only permitted features.",
       "features": {
@@ -569,7 +569,7 @@ window.VinbotHelpData={
         "resilier resiliation annuler remboursement",
         "republication republier renouvellement",
         "plusieurs multicomptes comptes",
-        "securite blocage bannissement shadowban sur vinted affiliation"
+        "securite blocage bannissement shadowban sur vinted affiliation bloquer bloque bloquee banni restrictions"
       ],
       "safety": "Vinbot est indépendant de Vinted. Nous ne pouvons garantir qu’un compte ne subira jamais de restrictions. Consultez les conditions de Vinted et utilisez uniquement les fonctions autorisées.",
       "features": {
@@ -635,7 +635,7 @@ window.VinbotHelpData={
         "kundigen kundigung stornieren erstattung",
         "neueinstellung erneut einstellen erneuern",
         "mehrere konten mehrkonten",
-        "sicherheit sperre bann shadowban vinted"
+        "sicherheit sperre bann shadowban vinted sperren gesperrt einschranken einschrankungen"
       ],
       "safety": "Vinbot ist unabhängig von Vinted. Wir können nicht garantieren, dass ein Konto niemals eingeschränkt wird. Beachte die Bedingungen von Vinted und nutze nur zulässige Funktionen.",
       "features": {
@@ -701,7 +701,7 @@ window.VinbotHelpData={
         "disdire annullare cancellare rimborso",
         "ripubblicazione ripubblicare rinnovo",
         "multipli account multiaccount",
-        "sicurezza blocco ban shadowban vinted"
+        "sicurezza blocco ban shadowban vinted bloccare bloccato bannato restrizioni"
       ],
       "safety": "Vinbot è indipendente da Vinted. Non possiamo garantire che un account non subisca mai restrizioni. Consulta le condizioni di Vinted e usa solo le funzioni consentite.",
       "features": {
@@ -767,7 +767,7 @@ window.VinbotHelpData={
         "cancelar cancelamento reembolso",
         "republicar republicacao renovar",
         "varias contas multiconta",
-        "seguranca bloqueio ban shadowban vinted"
+        "seguranca bloqueio ban shadowban vinted bloquear bloqueado banido restricoes"
       ],
       "safety": "A Vinbot é independente da Vinted. Não podemos garantir que uma conta nunca terá restrições. Consulta as condições da Vinted e utiliza apenas as funções permitidas.",
       "features": {
