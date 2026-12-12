@@ -19,3 +19,6 @@
 /it/ /index.html 200
 /pt /index.html 200
 /pt/ /index.html 200
+
+/affiliates /afiliados/ 302
+/affiliates/ /afiliados/ 302

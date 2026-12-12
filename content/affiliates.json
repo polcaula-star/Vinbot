@@ -1,0 +1,698 @@
+{
+  "dashboardUrl": null,
+  "joinUrl": null,
+  "accountUrl": "https://start.vinbot.app/",
+  "contact": "pol@vinbot.app",
+  "tiers": [
+    {
+      "minimum": 3,
+      "rate": 20
+    },
+    {
+      "minimum": 25,
+      "rate": 25
+    }
+  ],
+  "months": 12,
+  "plans": [
+    {
+      "name": "Basic",
+      "price": 29.99
+    },
+    {
+      "name": "Pro",
+      "price": 49.99
+    },
+    {
+      "name": "Enterprise",
+      "price": 69.99
+    }
+  ],
+  "locales": {
+    "es": {
+      "nav": "Afiliados",
+      "back": "Inicio",
+      "login": "Acceder a mi cuenta",
+      "language": "Idioma",
+      "eyebrow": "PROGRAMA DE AFILIADOS",
+      "title": "Recomienda Vinbot. Gana con cada suscripción.",
+      "sub": "Comparte tu código con otros vendedores de Vinted y recibe comisiones por sus suscripciones durante un año. No necesitas tener una gran comunidad.",
+      "join": "Quiero ser afiliado",
+      "panel": "Acceder al panel de afiliados",
+      "tiers": "Cuanto más compartes, más puedes ganar",
+      "tier1": "Desde 3 usuarios referidos",
+      "tier2": "Desde 25 usuarios referidos",
+      "commission": "de comisión",
+      "year": "12 meses",
+      "yearText": "de comisiones por cada usuario referido, desde su alta.",
+      "how": "Así funciona",
+      "steps": [
+        [
+          "Consigue tu código",
+          "Únete al programa y utiliza tu código personal de afiliado."
+        ],
+        [
+          "Comparte Vinbot",
+          "Recomiéndalo en redes, vídeos, grupos o directamente a otros vendedores. Identifica tus promociones como publicidad cuando corresponda."
+        ],
+        [
+          "Consulta tus resultados",
+          "Desde tu panel podrás consultar los usuarios asociados a tu código y tus comisiones."
+        ],
+        [
+          "Gana comisiones",
+          "Al alcanzar los tramos del programa, puedes recibir el 20% o el 25% de las suscripciones correspondientes."
+        ]
+      ],
+      "calc": "Calcula tu potencial",
+      "calcSub": "Simula los ingresos de un mes con usuarios referidos que mantienen una suscripción de pago.",
+      "users": "Usuarios referidos de pago",
+      "plan": "Plan mensual de referencia",
+      "rate": "Comisión del tramo",
+      "month": "Estimación mensual",
+      "annual": "Estimación en 12 meses",
+      "disclaimer": "Simulación orientativa: supone que todos los usuarios indicados cumplen los requisitos, pagan el mismo plan durante 12 meses y se aplica ese porcentaje a todo el importe mostrado. El importe real depende de la base de comisión, impuestos, bajas, descuentos, fecha de alta y aplicación de tramos. No garantiza ingresos.",
+      "audience": "¿Para quién es?",
+      "audiences": [
+        [
+          "Creadores de contenido",
+          "Comparte tutoriales, experiencias o vídeos sobre venta de segunda mano."
+        ],
+        [
+          "Vendedores de Vinted",
+          "Recomienda las herramientas que utilizas a otros vendedores."
+        ],
+        [
+          "Comunidades y colaboradores",
+          "Difunde tu código a través de los canales que mejor te funcionen."
+        ]
+      ],
+      "faq": "Preguntas frecuentes",
+      "questions": [
+        [
+          "¿Necesito seguidores?",
+          "No. Puedes recomendar Vinbot a tus contactos o crear contenido aunque no tengas una comunidad previa."
+        ],
+        [
+          "¿Cuándo empiezo a cobrar comisiones?",
+          "El programa establece el 20% a partir de 3 usuarios referidos y el 25% a partir de 25. Consulta las condiciones de validación de usuarios con el equipo."
+        ],
+        [
+          "¿Cuánto tiempo duran las comisiones?",
+          "Durante un año desde el alta de cada usuario referido, sobre las suscripciones que correspondan."
+        ],
+        [
+          "¿Cómo veo mis resultados?",
+          "El programa cuenta con un panel de afiliados. Accede a tu cuenta de Vinbot o contacta con el equipo si aún no tienes acceso."
+        ],
+        [
+          "¿Cuándo y cómo se realizan los pagos?",
+          "El equipo de Vinbot te confirmará el calendario, el método de pago, los requisitos fiscales y las condiciones completas antes de incorporarte."
+        ],
+        [
+          "¿Tengo que contratar una suscripción?",
+          "El programa no incluye una cuenta gratuita para el afiliado. Consulta con el equipo los requisitos de participación."
+        ]
+      ],
+      "cta": "Empieza a recomendar Vinbot",
+      "ctaText": "Solicita acceso al programa y consigue tu código personal.",
+      "contact": "Contactar con el equipo",
+      "subject": "Solicitud de afiliación a Vinbot",
+      "terms": "Condiciones del programa",
+      "termsText": "Antes de participar, solicita las condiciones completas de atribución, validación de referidos, comisiones y pagos. No se admiten promociones engañosas ni spam.",
+      "privacy": "Privacidad",
+      "cookies": "Cookies",
+      "legal": "Aviso legal"
+    },
+    "ca": {
+      "nav": "Afiliats",
+      "back": "Inici",
+      "login": "Accedeix al meu compte",
+      "language": "Idioma",
+      "eyebrow": "PROGRAMA D’AFILIATS",
+      "title": "Recomana Vinbot. Guanya amb cada subscripció.",
+      "sub": "Comparteix el teu codi amb altres venedors de Vinted i rep comissions per les seves subscripcions durant un any. No necessites una gran comunitat.",
+      "join": "Vull ser afiliat",
+      "panel": "Accedeix al panell d’afiliats",
+      "tiers": "Com més comparteixes, més pots guanyar",
+      "tier1": "A partir de 3 usuaris referits",
+      "tier2": "A partir de 25 usuaris referits",
+      "commission": "de comissió",
+      "year": "12 mesos",
+      "yearText": "de comissions per cada usuari referit, des de l’alta.",
+      "how": "Com funciona",
+      "steps": [
+        [
+          "Aconsegueix el teu codi",
+          "Uneix-te al programa i utilitza el teu codi personal."
+        ],
+        [
+          "Comparteix Vinbot",
+          "Recomana’l a xarxes, vídeos, grups o altres venedors. Identifica les promocions com a publicitat quan correspongui."
+        ],
+        [
+          "Consulta els resultats",
+          "Al panell pots consultar els usuaris associats al codi i les comissions."
+        ],
+        [
+          "Guanya comissions",
+          "En assolir els trams, pots rebre el 20% o el 25% de les subscripcions corresponents."
+        ]
+      ],
+      "calc": "Calcula el teu potencial",
+      "calcSub": "Simula els ingressos mensuals amb usuaris referits que mantenen una subscripció de pagament.",
+      "users": "Usuaris referits de pagament",
+      "plan": "Pla mensual de referència",
+      "rate": "Comissió del tram",
+      "month": "Estimació mensual",
+      "annual": "Estimació en 12 mesos",
+      "disclaimer": "Simulació orientativa: pressuposa que tots els usuaris compleixen els requisits, paguen el mateix pla durant 12 mesos i que el percentatge s’aplica a tot l’import mostrat. L’import real depèn de la base de comissió, impostos, baixes, descomptes, data d’alta i aplicació dels trams. No garanteix ingressos.",
+      "audience": "Per a qui és?",
+      "audiences": [
+        [
+          "Creadors de contingut",
+          "Comparteix tutorials, experiències o vídeos de venda de segona mà."
+        ],
+        [
+          "Venedors de Vinted",
+          "Recomana les eines que utilitzes a altres venedors."
+        ],
+        [
+          "Comunitats i col·laboradors",
+          "Difon el codi pels canals que et funcionin millor."
+        ]
+      ],
+      "faq": "Preguntes freqüents",
+      "questions": [
+        [
+          "Necessito seguidors?",
+          "No. Pots recomanar Vinbot als contactes o crear contingut sense una comunitat prèvia."
+        ],
+        [
+          "Quan començo a cobrar?",
+          "El 20% a partir de 3 usuaris referits i el 25% a partir de 25. Consulta amb l’equip les condicions de validació."
+        ],
+        [
+          "Quant duren les comissions?",
+          "Un any des de l’alta de cada usuari referit, sobre les subscripcions corresponents."
+        ],
+        [
+          "Com veig els resultats?",
+          "El programa té un panell d’afiliats. Accedeix al compte o contacta amb l’equip si no tens accés."
+        ],
+        [
+          "Quan i com es paga?",
+          "L’equip confirmarà calendari, mètode de pagament, requisits fiscals i condicions completes abans d’incorporar-t’hi."
+        ],
+        [
+          "He de contractar una subscripció?",
+          "El programa no inclou un compte gratuït per a l’afiliat. Consulta els requisits de participació."
+        ]
+      ],
+      "cta": "Comença a recomanar Vinbot",
+      "ctaText": "Sol·licita accés al programa i aconsegueix el teu codi.",
+      "contact": "Contacta amb l’equip",
+      "subject": "Sol·licitud d’afiliació a Vinbot",
+      "terms": "Condicions del programa",
+      "termsText": "Abans de participar, sol·licita les condicions completes d’atribució, validació, comissions i pagaments. No s’admet publicitat enganyosa ni correu brossa.",
+      "privacy": "Privacitat",
+      "cookies": "Galetes",
+      "legal": "Avís legal"
+    },
+    "en": {
+      "nav": "Affiliates",
+      "back": "Home",
+      "login": "Sign in to my account",
+      "language": "Language",
+      "eyebrow": "AFFILIATE PROGRAM",
+      "title": "Recommend Vinbot. Earn from subscriptions.",
+      "sub": "Share your code with other Vinted sellers and earn commissions on their subscriptions for one year. You don’t need a large audience.",
+      "join": "Become an affiliate",
+      "panel": "Open affiliate dashboard",
+      "tiers": "Share more, earn more",
+      "tier1": "From 3 referred users",
+      "tier2": "From 25 referred users",
+      "commission": "commission",
+      "year": "12 months",
+      "yearText": "of commissions per referred user from signup.",
+      "how": "How it works",
+      "steps": [
+        [
+          "Get your code",
+          "Join the program and use your personal affiliate code."
+        ],
+        [
+          "Share Vinbot",
+          "Recommend it through social media, videos, groups or directly to sellers. Disclose advertising when required."
+        ],
+        [
+          "Track your results",
+          "View users attributed to your code and commissions in your dashboard."
+        ],
+        [
+          "Earn commissions",
+          "Once you reach the program thresholds, you can earn 20% or 25% on applicable subscriptions."
+        ]
+      ],
+      "calc": "Estimate your potential",
+      "calcSub": "Simulate monthly earnings from referred users with active paid subscriptions.",
+      "users": "Paying referred users",
+      "plan": "Reference monthly plan",
+      "rate": "Tier commission",
+      "month": "Monthly estimate",
+      "annual": "12-month estimate",
+      "disclaimer": "Illustrative estimate assuming all users qualify, pay the same plan for 12 months and the rate applies to the full amount displayed. Actual earnings depend on the commission basis, tax, cancellations, discounts, signup dates and tier rules. No guaranteed income.",
+      "audience": "Who is it for?",
+      "audiences": [
+        [
+          "Content creators",
+          "Share tutorials, experiences or resale videos."
+        ],
+        [
+          "Vinted sellers",
+          "Recommend the tools you use to other sellers."
+        ],
+        [
+          "Communities and partners",
+          "Share your code through the channels that work for you."
+        ]
+      ],
+      "faq": "Frequently asked questions",
+      "questions": [
+        [
+          "Do I need followers?",
+          "No. Recommend Vinbot to contacts or create content without an existing audience."
+        ],
+        [
+          "When do I start earning?",
+          "20% from 3 referred users and 25% from 25. Confirm referral qualification rules with the team."
+        ],
+        [
+          "How long do commissions last?",
+          "One year from each referred user's signup, on applicable subscriptions."
+        ],
+        [
+          "How do I track results?",
+          "The program has an affiliate dashboard. Sign in to Vinbot or contact the team if you do not have access."
+        ],
+        [
+          "When and how are payments made?",
+          "The team will confirm the schedule, payment method, tax requirements and full terms before you join."
+        ],
+        [
+          "Do I need a subscription?",
+          "The program does not include a free affiliate account. Ask the team about participation requirements."
+        ]
+      ],
+      "cta": "Start recommending Vinbot",
+      "ctaText": "Request access and get your personal code.",
+      "contact": "Contact the team",
+      "subject": "Vinbot affiliate application",
+      "terms": "Program terms",
+      "termsText": "Request the full attribution, referral qualification, commission and payment terms before participating. Misleading promotion and spam are not permitted.",
+      "privacy": "Privacy",
+      "cookies": "Cookies",
+      "legal": "Legal notice"
+    },
+    "fr": {
+      "nav": "Affiliation",
+      "back": "Accueil",
+      "login": "Accéder à mon compte",
+      "language": "Langue",
+      "eyebrow": "PROGRAMME D’AFFILIATION",
+      "title": "Recommandez Vinbot. Gagnez sur les abonnements.",
+      "sub": "Partagez votre code avec d’autres vendeurs Vinted et percevez des commissions sur leurs abonnements pendant un an. Une grande communauté n’est pas nécessaire.",
+      "join": "Devenir affilié",
+      "panel": "Accéder au tableau de bord affilié",
+      "tiers": "Partagez plus, gagnez plus",
+      "tier1": "Dès 3 utilisateurs parrainés",
+      "tier2": "Dès 25 utilisateurs parrainés",
+      "commission": "de commission",
+      "year": "12 mois",
+      "yearText": "de commissions par utilisateur parrainé à compter de son inscription.",
+      "how": "Comment ça marche",
+      "steps": [
+        [
+          "Obtenez votre code",
+          "Rejoignez le programme et utilisez votre code personnel."
+        ],
+        [
+          "Partagez Vinbot",
+          "Recommandez-le sur les réseaux, en vidéo, dans des groupes ou à d’autres vendeurs. Signalez les publicités lorsque nécessaire."
+        ],
+        [
+          "Suivez vos résultats",
+          "Consultez les utilisateurs associés à votre code et vos commissions dans le tableau de bord."
+        ],
+        [
+          "Gagnez des commissions",
+          "Une fois les seuils atteints, percevez 20 % ou 25 % des abonnements concernés."
+        ]
+      ],
+      "calc": "Estimez votre potentiel",
+      "calcSub": "Simulez les revenus mensuels des utilisateurs parrainés ayant un abonnement payant actif.",
+      "users": "Utilisateurs parrainés payants",
+      "plan": "Abonnement mensuel de référence",
+      "rate": "Taux de commission",
+      "month": "Estimation mensuelle",
+      "annual": "Estimation sur 12 mois",
+      "disclaimer": "Simulation indicative supposant que tous les utilisateurs sont éligibles, paient le même abonnement pendant 12 mois et que le taux s’applique au montant total affiché. Les revenus réels dépendent de la base de calcul, des taxes, résiliations, remises, dates d’inscription et paliers. Aucun revenu garanti.",
+      "audience": "Pour qui ?",
+      "audiences": [
+        [
+          "Créateurs de contenu",
+          "Partagez tutoriels, expériences ou vidéos de revente."
+        ],
+        [
+          "Vendeurs Vinted",
+          "Recommandez vos outils à d’autres vendeurs."
+        ],
+        [
+          "Communautés et partenaires",
+          "Diffusez votre code sur vos canaux préférés."
+        ]
+      ],
+      "faq": "Questions fréquentes",
+      "questions": [
+        [
+          "Faut-il avoir des abonnés ?",
+          "Non. Vous pouvez recommander Vinbot à vos contacts ou créer du contenu sans communauté préalable."
+        ],
+        [
+          "Quand commencent les commissions ?",
+          "20 % dès 3 utilisateurs parrainés et 25 % dès 25. Confirmez les critères de validation auprès de l’équipe."
+        ],
+        [
+          "Combien de temps durent-elles ?",
+          "Un an à compter de l’inscription de chaque utilisateur parrainé, sur les abonnements concernés."
+        ],
+        [
+          "Comment suivre mes résultats ?",
+          "Le programme propose un tableau de bord affilié. Connectez-vous ou contactez l’équipe si vous n’y avez pas accès."
+        ],
+        [
+          "Quand et comment suis-je payé ?",
+          "L’équipe confirmera calendrier, mode de paiement, obligations fiscales et conditions complètes avant votre adhésion."
+        ],
+        [
+          "Un abonnement est-il nécessaire ?",
+          "Le programme n’inclut pas de compte gratuit pour l’affilié. Consultez les critères de participation."
+        ]
+      ],
+      "cta": "Commencez à recommander Vinbot",
+      "ctaText": "Demandez l’accès au programme et obtenez votre code.",
+      "contact": "Contacter l’équipe",
+      "subject": "Demande d’affiliation Vinbot",
+      "terms": "Conditions du programme",
+      "termsText": "Demandez les conditions complètes d’attribution, de validation, de commission et de paiement avant de participer. Publicité trompeuse et spam interdits.",
+      "privacy": "Confidentialité",
+      "cookies": "Cookies",
+      "legal": "Mentions légales"
+    },
+    "de": {
+      "nav": "Partnerprogramm",
+      "back": "Startseite",
+      "login": "In mein Konto einloggen",
+      "language": "Sprache",
+      "eyebrow": "PARTNERPROGRAMM",
+      "title": "Empfiehl Vinbot. Verdiene an Abonnements.",
+      "sub": "Teile deinen Code mit anderen Vinted-Verkäufern und erhalte ein Jahr lang Provisionen auf ihre Abonnements. Eine große Community ist nicht nötig.",
+      "join": "Partner werden",
+      "panel": "Partner-Dashboard öffnen",
+      "tiers": "Mehr teilen, mehr verdienen",
+      "tier1": "Ab 3 geworbenen Nutzern",
+      "tier2": "Ab 25 geworbenen Nutzern",
+      "commission": "Provision",
+      "year": "12 Monate",
+      "yearText": "Provision pro geworbenem Nutzer ab Registrierung.",
+      "how": "So funktioniert es",
+      "steps": [
+        [
+          "Hol dir deinen Code",
+          "Tritt dem Programm bei und nutze deinen persönlichen Code."
+        ],
+        [
+          "Teile Vinbot",
+          "Empfiehl Vinbot in sozialen Medien, Videos, Gruppen oder direkt. Kennzeichne Werbung, wenn erforderlich."
+        ],
+        [
+          "Verfolge deine Ergebnisse",
+          "Sieh die deinem Code zugeordneten Nutzer und Provisionen im Dashboard."
+        ],
+        [
+          "Verdiene Provision",
+          "Erreiche die Stufen für 20 % oder 25 % der entsprechenden Abonnements."
+        ]
+      ],
+      "calc": "Berechne dein Potenzial",
+      "calcSub": "Simuliere monatliche Einnahmen durch geworbene Nutzer mit aktivem Bezahlabo.",
+      "users": "Zahlende geworbene Nutzer",
+      "plan": "Monatlicher Referenztarif",
+      "rate": "Provisionssatz",
+      "month": "Monatliche Schätzung",
+      "annual": "Schätzung für 12 Monate",
+      "disclaimer": "Beispielrechnung: Alle Nutzer erfüllen die Kriterien, zahlen 12 Monate denselben Tarif und der Satz gilt für den gesamten angezeigten Betrag. Tatsächliche Einnahmen hängen von Berechnungsbasis, Steuern, Kündigungen, Rabatten, Anmeldedatum und Stufenregeln ab. Keine Einkommensgarantie.",
+      "audience": "Für wen?",
+      "audiences": [
+        [
+          "Content Creator",
+          "Teile Tutorials, Erfahrungen oder Wiederverkaufsvideos."
+        ],
+        [
+          "Vinted-Verkäufer",
+          "Empfiehl deine Werkzeuge anderen Verkäufern."
+        ],
+        [
+          "Communitys und Partner",
+          "Teile deinen Code über deine bevorzugten Kanäle."
+        ]
+      ],
+      "faq": "Häufig gestellte Fragen",
+      "questions": [
+        [
+          "Brauche ich Follower?",
+          "Nein. Du kannst Vinbot auch ohne bestehende Community empfehlen."
+        ],
+        [
+          "Wann verdiene ich Provision?",
+          "20 % ab 3 geworbenen Nutzern, 25 % ab 25. Kläre die Qualifikationsregeln mit dem Team."
+        ],
+        [
+          "Wie lange erhalte ich Provision?",
+          "Ein Jahr ab Registrierung jedes geworbenen Nutzers auf die entsprechenden Abonnements."
+        ],
+        [
+          "Wie sehe ich meine Ergebnisse?",
+          "Das Programm verfügt über ein Partner-Dashboard. Melde dich an oder kontaktiere das Team."
+        ],
+        [
+          "Wann und wie wird ausgezahlt?",
+          "Das Team bestätigt vor dem Beitritt Zahlungsplan, Zahlungsmethode, steuerliche Anforderungen und Bedingungen."
+        ],
+        [
+          "Brauche ich ein Abo?",
+          "Ein kostenloses Partnerkonto ist nicht enthalten. Frage nach den Teilnahmebedingungen."
+        ]
+      ],
+      "cta": "Empfiehl jetzt Vinbot",
+      "ctaText": "Beantrage Zugang und erhalte deinen persönlichen Code.",
+      "contact": "Team kontaktieren",
+      "subject": "Vinbot Partnerprogramm",
+      "terms": "Programmbedingungen",
+      "termsText": "Erfrage vor Teilnahme die vollständigen Zuordnungs-, Validierungs-, Provisions- und Zahlungsbedingungen. Keine irreführende Werbung oder Spam.",
+      "privacy": "Datenschutz (EN)",
+      "cookies": "Cookies (EN)",
+      "legal": "Impressum (EN)"
+    },
+    "it": {
+      "nav": "Affiliati",
+      "back": "Home",
+      "login": "Accedi al mio account",
+      "language": "Lingua",
+      "eyebrow": "PROGRAMMA DI AFFILIAZIONE",
+      "title": "Consiglia Vinbot. Guadagna dagli abbonamenti.",
+      "sub": "Condividi il tuo codice con altri venditori Vinted e ricevi commissioni sugli abbonamenti per un anno. Non serve una grande community.",
+      "join": "Diventa affiliato",
+      "panel": "Apri il pannello affiliati",
+      "tiers": "Più condividi, più puoi guadagnare",
+      "tier1": "Da 3 utenti invitati",
+      "tier2": "Da 25 utenti invitati",
+      "commission": "di commissione",
+      "year": "12 mesi",
+      "yearText": "di commissioni per ogni utente invitato dalla registrazione.",
+      "how": "Come funziona",
+      "steps": [
+        [
+          "Ottieni il codice",
+          "Unisciti al programma e usa il tuo codice personale."
+        ],
+        [
+          "Condividi Vinbot",
+          "Consiglialo sui social, nei video, nei gruppi o direttamente ai venditori. Segnala la pubblicità quando richiesto."
+        ],
+        [
+          "Controlla i risultati",
+          "Consulta gli utenti associati al codice e le commissioni nel pannello."
+        ],
+        [
+          "Guadagna commissioni",
+          "Raggiunte le soglie, puoi ricevere il 20% o il 25% sugli abbonamenti applicabili."
+        ]
+      ],
+      "calc": "Calcola il tuo potenziale",
+      "calcSub": "Simula le entrate mensili con utenti invitati che hanno un abbonamento a pagamento attivo.",
+      "users": "Utenti invitati paganti",
+      "plan": "Piano mensile di riferimento",
+      "rate": "Commissione della soglia",
+      "month": "Stima mensile",
+      "annual": "Stima in 12 mesi",
+      "disclaimer": "Simulazione indicativa: tutti gli utenti sono idonei, pagano lo stesso piano per 12 mesi e la percentuale si applica all’intero importo indicato. Le entrate effettive dipendono da base di calcolo, imposte, disdette, sconti, date di registrazione e regole delle soglie. Nessun guadagno garantito.",
+      "audience": "Per chi è?",
+      "audiences": [
+        [
+          "Creator",
+          "Condividi tutorial, esperienze e video sulla rivendita."
+        ],
+        [
+          "Venditori Vinted",
+          "Consiglia gli strumenti che usi ad altri venditori."
+        ],
+        [
+          "Community e partner",
+          "Diffondi il codice sui tuoi canali preferiti."
+        ]
+      ],
+      "faq": "Domande frequenti",
+      "questions": [
+        [
+          "Mi servono follower?",
+          "No. Puoi consigliare Vinbot ai tuoi contatti o creare contenuti senza una community."
+        ],
+        [
+          "Quando inizio a guadagnare?",
+          "20% da 3 utenti invitati, 25% da 25. Conferma i criteri di validazione con il team."
+        ],
+        [
+          "Quanto durano le commissioni?",
+          "Un anno dalla registrazione di ogni utente invitato, sugli abbonamenti applicabili."
+        ],
+        [
+          "Come vedo i risultati?",
+          "Il programma dispone di un pannello affiliati. Accedi al tuo account o contatta il team."
+        ],
+        [
+          "Quando e come ricevo i pagamenti?",
+          "Il team confermerà calendario, metodo, requisiti fiscali e condizioni complete prima dell’adesione."
+        ],
+        [
+          "Serve un abbonamento?",
+          "Il programma non include un account gratuito per l’affiliato. Chiedi i requisiti di partecipazione."
+        ]
+      ],
+      "cta": "Inizia a consigliare Vinbot",
+      "ctaText": "Richiedi l’accesso e ottieni il tuo codice personale.",
+      "contact": "Contatta il team",
+      "subject": "Richiesta affiliazione Vinbot",
+      "terms": "Condizioni del programma",
+      "termsText": "Richiedi le condizioni complete di attribuzione, validazione, commissioni e pagamenti prima di partecipare. Vietati spam e pubblicità ingannevole.",
+      "privacy": "Privacy (EN)",
+      "cookies": "Cookie (EN)",
+      "legal": "Note legali (EN)"
+    },
+    "pt": {
+      "nav": "Afiliados",
+      "back": "Início",
+      "login": "Entrar na minha conta",
+      "language": "Idioma",
+      "eyebrow": "PROGRAMA DE AFILIADOS",
+      "title": "Recomenda a Vinbot. Ganha com subscrições.",
+      "sub": "Partilha o teu código com outros vendedores da Vinted e recebe comissões sobre as subscrições durante um ano. Não precisas de uma grande comunidade.",
+      "join": "Quero ser afiliado",
+      "panel": "Abrir painel de afiliados",
+      "tiers": "Quanto mais partilhas, mais podes ganhar",
+      "tier1": "A partir de 3 utilizadores referidos",
+      "tier2": "A partir de 25 utilizadores referidos",
+      "commission": "de comissão",
+      "year": "12 meses",
+      "yearText": "de comissões por utilizador referido desde o registo.",
+      "how": "Como funciona",
+      "steps": [
+        [
+          "Obtém o teu código",
+          "Adere ao programa e utiliza o teu código pessoal."
+        ],
+        [
+          "Partilha a Vinbot",
+          "Recomenda nas redes sociais, vídeos, grupos ou diretamente a vendedores. Identifica a publicidade quando necessário."
+        ],
+        [
+          "Consulta os resultados",
+          "Vê os utilizadores associados ao código e as comissões no painel."
+        ],
+        [
+          "Ganha comissões",
+          "Ao atingir os escalões, podes receber 20% ou 25% das subscrições aplicáveis."
+        ]
+      ],
+      "calc": "Calcula o teu potencial",
+      "calcSub": "Simula os rendimentos mensais com utilizadores referidos que mantêm uma subscrição paga.",
+      "users": "Utilizadores referidos pagantes",
+      "plan": "Plano mensal de referência",
+      "rate": "Comissão do escalão",
+      "month": "Estimativa mensal",
+      "annual": "Estimativa em 12 meses",
+      "disclaimer": "Simulação indicativa: todos os utilizadores cumprem os critérios, pagam o mesmo plano durante 12 meses e a taxa aplica-se ao valor total apresentado. O rendimento real depende da base de cálculo, impostos, cancelamentos, descontos, datas de registo e regras dos escalões. Não garante rendimentos.",
+      "audience": "Para quem é?",
+      "audiences": [
+        [
+          "Criadores de conteúdo",
+          "Partilha tutoriais, experiências ou vídeos de revenda."
+        ],
+        [
+          "Vendedores da Vinted",
+          "Recomenda as ferramentas que utilizas a outros vendedores."
+        ],
+        [
+          "Comunidades e parceiros",
+          "Divulga o código nos canais que funcionam melhor para ti."
+        ]
+      ],
+      "faq": "Perguntas frequentes",
+      "questions": [
+        [
+          "Preciso de seguidores?",
+          "Não. Podes recomendar a Vinbot aos teus contactos ou criar conteúdo sem comunidade prévia."
+        ],
+        [
+          "Quando começo a ganhar?",
+          "20% a partir de 3 utilizadores referidos, 25% a partir de 25. Confirma os critérios de validação com a equipa."
+        ],
+        [
+          "Quanto duram as comissões?",
+          "Um ano desde o registo de cada utilizador referido, nas subscrições aplicáveis."
+        ],
+        [
+          "Como vejo os resultados?",
+          "O programa dispõe de um painel de afiliados. Entra na conta ou contacta a equipa."
+        ],
+        [
+          "Quando e como são feitos os pagamentos?",
+          "A equipa confirmará calendário, método, requisitos fiscais e condições completas antes da adesão."
+        ],
+        [
+          "Preciso de subscrição?",
+          "O programa não inclui uma conta gratuita para o afiliado. Consulta os requisitos de participação."
+        ]
+      ],
+      "cta": "Começa a recomendar a Vinbot",
+      "ctaText": "Solicita acesso e obtém o teu código pessoal.",
+      "contact": "Contactar a equipa",
+      "subject": "Pedido de afiliação Vinbot",
+      "terms": "Condições do programa",
+      "termsText": "Solicita as condições completas de atribuição, validação, comissões e pagamentos antes de participar. Não é permitida publicidade enganosa nem spam.",
+      "privacy": "Privacidade (EN)",
+      "cookies": "Cookies (EN)",
+      "legal": "Aviso legal (EN)"
+    }
+  }
+}

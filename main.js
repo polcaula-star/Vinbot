@@ -3294,6 +3294,7 @@ async function loadLanding() {
   const pageCopy = copy[activeLocale];
   applyCopy(pageCopy);
   storefrontText();
+  document.querySelectorAll('[data-affiliate-link]').forEach(a=>{a.textContent=({"es":"Afiliados","ca":"Afiliats","en":"Affiliates","fr":"Affiliation","de":"Partnerprogramm","it":"Affiliati","pt":"Afiliados"})[activeLocale]||'Afiliados';a.href='/afiliados/?lang='+activeLocale;});
   renderStorefrontReviews();
   renderProductFeatures();
   setUpPresentation();
