@@ -2769,7 +2769,8 @@ async function setUpPresentation() {
     image.src = '/assets/inventario-vinbot-demo-' + activeLocale + '.png';
   }
   placeholder.hidden = !isPreview;
-  const showPreview = () => { video.hidden = true; preview.hidden = false; placeholder.hidden = !isPreview; };
+  const languageNote = document.createElement('p'); languageNote.className = 'storefront-video-note'; languageNote.hidden = true; section.append(languageNote);
+  const showPreview = () => { video.hidden = true; preview.hidden = false; placeholder.hidden = !isPreview; languageNote.hidden = true; };
   video.addEventListener('error', showPreview);
   try {
     const response = await fetch('/content/presentation.json', {cache:'no-cache'});
@@ -2800,6 +2801,7 @@ async function setUpPresentation() {
       video.append(track);
     }
     preview.hidden = true; video.hidden = false;
+    if (videoLocale !== activeLocale) { languageNote.textContent = ({es:'Idioma del vídeo: ',ca:'Idioma del vídeo: ',en:'Video language: ',fr:'Langue de la vidéo : '})[activeLocale] + localeNames[videoLocale]; languageNote.hidden = false; }
   } catch (error) { showPreview(); console.warn('Vinbot presentation unavailable.', error); }
 }
 
