@@ -35,3 +35,18 @@ body:has(.hero-layout) .button, .aff-btn{transition:transform .18s ease,box-shad
 
 .vb-help-send:disabled{opacity:.55;cursor:wait}.vb-help-launch:active{transform:scale(.97)}
 @media(prefers-reduced-motion:reduce){.vb-help-launch:active{transform:none}}
+
+/* Full-body Vinbot, with speech bubble beside the original greeting mascot. */
+.vb-help-dock{display:flex;align-items:flex-start;justify-content:flex-end;gap:8px;max-width:100%;position:relative}
+.vb-help-launch{width:126px;height:148px;padding:0;border:0;border-radius:20px;box-shadow:none;background:transparent;overflow:visible;flex:none;align-self:flex-end}
+.vb-help-launch img{width:100%;height:100%;object-fit:contain;object-position:center bottom;border-radius:0;filter:drop-shadow(0 6px 6px #163a7226);transform-origin:center 85%}
+.vb-help-launch:hover{box-shadow:none;transform:translateY(-3px)}
+.vb-help-greeting{position:relative;max-width:190px;margin-top:8px;align-self:flex-start;border-radius:15px 15px 3px 15px;box-shadow:0 7px 22px #163a721a;padding:8px 5px 8px 12px}
+.vb-help-greeting:after{content:"";position:absolute;right:-7px;top:24px;width:12px;height:12px;background:#fff;border-top:1px solid #d9e7fa;border-right:1px solid #d9e7fa;transform:rotate(45deg);pointer-events:none}
+.vb-help-greet-text{text-align:left;line-height:1.35!important}
+.vb-helper-open .vb-help-dock{display:none}.vb-helper-open .vb-help-panel{max-height:min(670px,calc(100dvh - 55px));width:390px}
+.vb-help-log{max-height:430px;min-height:110px}.vb-help-msg p{white-space:pre-wrap;overflow-wrap:anywhere}
+@media(prefers-reduced-motion:no-preference){.vb-help-launch img{animation:vb-mascot 5s ease-in-out 2}}
+@media(max-width:760px){.vb-help-launch{width:86px;height:106px}.vb-help-launch img{width:100%;height:100%}.vb-help-greeting{max-width:155px;margin-top:3px;padding:5px 4px 5px 9px}.vb-help-greet-text{font-size:12px!important}.vb-help-dismiss{min-width:24px}.vb-helper-open .vb-help-panel{max-height:calc(100dvh - 105px);width:min(390px,calc(100vw - 24px))}.vb-help-log{max-height:43dvh;min-height:65px}}
+@media(max-height:520px){.vb-help-launch{width:70px;height:84px}.vb-helper-open .vb-help-panel{max-height:calc(100dvh - 85px)}.vb-help-log{min-height:35px;max-height:30dvh}}
+@media(prefers-reduced-motion:reduce){.vb-help-launch img{animation:none!important}.vb-help-launch:hover{transform:none}}

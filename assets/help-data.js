@@ -216,119 +216,917 @@ window.VinbotHelpData={
       {
         "id": "basic",
         "name": "Básico",
-        "description": "Lo esencial para automatizar tu tienda."
+        "description": "Lo esencial para automatizar tu tienda.",
+        "features": [
+          {
+            "label": "Anuncios activos: 150"
+          },
+          {
+            "label": "Anuncios con IA al mes: 30"
+          },
+          {
+            "label": "Bot negociador"
+          },
+          {
+            "label": "Republicación automática"
+          },
+          {
+            "label": "Bandeja de chats y ofertas"
+          },
+          {
+            "label": "Calendario de envíos"
+          },
+          {
+            "label": "Avisos personalizados"
+          },
+          {
+            "label": "Respuestas del asistente al día: 3"
+          },
+          {
+            "label": "Soporte: Correo"
+          }
+        ]
       },
       {
         "id": "pro",
         "name": "Pro",
-        "description": "IA, ofertas automáticas y analíticas para gestionar tus ventas."
+        "description": "IA, ofertas automáticas y analíticas para gestionar tus ventas.",
+        "features": [
+          {
+            "label": "Anuncios activos: Ilimitados"
+          },
+          {
+            "label": "Anuncios con IA al mes: Ilimitados"
+          },
+          {
+            "label": "Bot negociador"
+          },
+          {
+            "label": "IA que responde a compradores"
+          },
+          {
+            "label": "Ofertas a favoritos"
+          },
+          {
+            "label": "Seguimiento de chats fríos"
+          },
+          {
+            "label": "Republicación automática"
+          },
+          {
+            "label": "Republicación en horas punta"
+          },
+          {
+            "label": "Publicación de borradores"
+          },
+          {
+            "label": "Lotes y rentabilidad"
+          },
+          {
+            "label": "Fotos en la nube"
+          },
+          {
+            "label": "Bandeja de chats y ofertas"
+          },
+          {
+            "label": "Calendario de envíos"
+          },
+          {
+            "label": "Avisos personalizados"
+          },
+          {
+            "label": "Analíticas y objetivos"
+          },
+          {
+            "label": "Contabilidad"
+          },
+          {
+            "label": "Seguidores"
+          },
+          {
+            "label": "Respuestas del asistente al día: 10"
+          },
+          {
+            "label": "Soporte: Correo prioritario"
+          }
+        ]
       },
       {
         "id": "enterprise",
         "name": "Enterprise",
-        "description": "Todo lo de Pro y gestión centralizada de varias cuentas."
+        "description": "Todo lo de Pro y gestión centralizada de varias cuentas.",
+        "features": [
+          {
+            "label": "Todo lo de Pro"
+          },
+          {
+            "label": "Cuentas incluidas: 3"
+          },
+          {
+            "label": "3 cuentas de Vinted incluidas. Cada cuenta extra: 19,99 €/mes."
+          },
+          {
+            "label": "Gestión multicuenta"
+          },
+          {
+            "label": "Mover anuncios entre cuentas"
+          },
+          {
+            "label": "Satisfacción de compradores (beta)"
+          },
+          {
+            "label": "Respuestas del asistente al día: 30"
+          },
+          {
+            "label": "Soporte: Prioritario con llamada"
+          }
+        ]
       }
     ],
     "ca": [
       {
         "id": "basic",
         "name": "Bàsic",
-        "description": "L’essencial per automatitzar la teva botiga."
+        "description": "L’essencial per automatitzar la teva botiga.",
+        "features": [
+          {
+            "label": "Anuncis actius: 150"
+          },
+          {
+            "label": "Anuncis amb IA al mes: 30"
+          },
+          {
+            "label": "Bot negociador"
+          },
+          {
+            "label": "Republicació automàtica"
+          },
+          {
+            "label": "Safata de xats i ofertes"
+          },
+          {
+            "label": "Calendari d’enviaments"
+          },
+          {
+            "label": "Avisos personalitzats"
+          },
+          {
+            "label": "Respostes de l’assistent al dia: 3"
+          },
+          {
+            "label": "Suport: Correu"
+          }
+        ]
       },
       {
         "id": "pro",
         "name": "Pro",
-        "description": "IA, ofertes automàtiques i analítiques per gestionar les vendes."
+        "description": "IA, ofertes automàtiques i analítiques per gestionar les vendes.",
+        "features": [
+          {
+            "label": "Anuncis actius: Il·limitats"
+          },
+          {
+            "label": "Anuncis amb IA al mes: Il·limitats"
+          },
+          {
+            "label": "Bot negociador"
+          },
+          {
+            "label": "IA que respon compradors"
+          },
+          {
+            "label": "Ofertes a favorits"
+          },
+          {
+            "label": "Seguiment de xats freds"
+          },
+          {
+            "label": "Republicació automàtica"
+          },
+          {
+            "label": "Republicació en hores punta"
+          },
+          {
+            "label": "Publicació d’esborranys"
+          },
+          {
+            "label": "Lots i rendibilitat"
+          },
+          {
+            "label": "Fotos al núvol"
+          },
+          {
+            "label": "Safata de xats i ofertes"
+          },
+          {
+            "label": "Calendari d’enviaments"
+          },
+          {
+            "label": "Avisos personalitzats"
+          },
+          {
+            "label": "Analítiques i objectius"
+          },
+          {
+            "label": "Comptabilitat"
+          },
+          {
+            "label": "Seguidors"
+          },
+          {
+            "label": "Respostes de l’assistent al dia: 10"
+          },
+          {
+            "label": "Suport: Correu prioritari"
+          }
+        ]
       },
       {
         "id": "enterprise",
         "name": "Enterprise",
-        "description": "Tot el de Pro i gestió centralitzada de diversos comptes."
+        "description": "Tot el de Pro i gestió centralitzada de diversos comptes.",
+        "features": [
+          {
+            "label": "Tot el de Pro"
+          },
+          {
+            "label": "Comptes inclosos: 3"
+          },
+          {
+            "label": "3 comptes de Vinted inclosos. Cada compte extra: 19,99 €/mes."
+          },
+          {
+            "label": "Gestió multicomptes"
+          },
+          {
+            "label": "Mou anuncis entre comptes"
+          },
+          {
+            "label": "Satisfacció de compradors (beta)"
+          },
+          {
+            "label": "Respostes de l’assistent al dia: 30"
+          },
+          {
+            "label": "Suport: Prioritari amb trucada"
+          }
+        ]
       }
     ],
     "en": [
       {
         "id": "basic",
         "name": "Basic",
-        "description": "The essentials to automate your shop."
+        "description": "The essentials to automate your shop.",
+        "features": [
+          {
+            "label": "Active listings: 150"
+          },
+          {
+            "label": "AI listings per month: 30"
+          },
+          {
+            "label": "Negotiation bot"
+          },
+          {
+            "label": "Automatic relisting"
+          },
+          {
+            "label": "Chats and offers inbox"
+          },
+          {
+            "label": "Shipping calendar"
+          },
+          {
+            "label": "Custom alerts"
+          },
+          {
+            "label": "Assistant replies per day: 3"
+          },
+          {
+            "label": "Support: Email"
+          }
+        ]
       },
       {
         "id": "pro",
         "name": "Pro",
-        "description": "AI, automatic offers and analytics to manage your sales."
+        "description": "AI, automatic offers and analytics to manage your sales.",
+        "features": [
+          {
+            "label": "Active listings: Unlimited"
+          },
+          {
+            "label": "AI listings per month: Unlimited"
+          },
+          {
+            "label": "Negotiation bot"
+          },
+          {
+            "label": "AI buyer replies"
+          },
+          {
+            "label": "Offers to favourites"
+          },
+          {
+            "label": "Cold chat follow-up"
+          },
+          {
+            "label": "Automatic relisting"
+          },
+          {
+            "label": "Peak-hour relisting"
+          },
+          {
+            "label": "Publish drafts"
+          },
+          {
+            "label": "Purchase lots and profitability"
+          },
+          {
+            "label": "Cloud photo library"
+          },
+          {
+            "label": "Chats and offers inbox"
+          },
+          {
+            "label": "Shipping calendar"
+          },
+          {
+            "label": "Custom alerts"
+          },
+          {
+            "label": "Analytics and goals"
+          },
+          {
+            "label": "Accounting"
+          },
+          {
+            "label": "Followers"
+          },
+          {
+            "label": "Assistant replies per day: 10"
+          },
+          {
+            "label": "Support: Priority email"
+          }
+        ]
       },
       {
         "id": "enterprise",
         "name": "Enterprise",
-        "description": "Everything in Pro, plus centralised multi-account management."
+        "description": "Everything in Pro, plus centralised multi-account management.",
+        "features": [
+          {
+            "label": "Everything in Pro"
+          },
+          {
+            "label": "Included accounts: 3"
+          },
+          {
+            "label": "3 Vinted accounts included. Each extra account: €19.99/month."
+          },
+          {
+            "label": "Multi-account management"
+          },
+          {
+            "label": "Move listings between accounts"
+          },
+          {
+            "label": "Buyer satisfaction (beta)"
+          },
+          {
+            "label": "Assistant replies per day: 30"
+          },
+          {
+            "label": "Support: Priority with call"
+          }
+        ]
       }
     ],
     "fr": [
       {
         "id": "basic",
         "name": "Basique",
-        "description": "L’essentiel pour automatiser votre boutique."
+        "description": "L’essentiel pour automatiser votre boutique.",
+        "features": [
+          {
+            "label": "Annonces actives: 150"
+          },
+          {
+            "label": "Annonces IA par mois: 30"
+          },
+          {
+            "label": "Bot négociateur"
+          },
+          {
+            "label": "Republication automatique"
+          },
+          {
+            "label": "Boîte de chats et offres"
+          },
+          {
+            "label": "Calendrier des envois"
+          },
+          {
+            "label": "Alertes personnalisées"
+          },
+          {
+            "label": "Réponses de l’assistant par jour: 3"
+          },
+          {
+            "label": "Assistance: E-mail"
+          }
+        ]
       },
       {
         "id": "pro",
         "name": "Pro",
-        "description": "IA, offres automatiques et analyses pour piloter vos ventes."
+        "description": "IA, offres automatiques et analyses pour piloter vos ventes.",
+        "features": [
+          {
+            "label": "Annonces actives: Illimité"
+          },
+          {
+            "label": "Annonces IA par mois: Illimité"
+          },
+          {
+            "label": "Bot négociateur"
+          },
+          {
+            "label": "IA de réponse aux acheteurs"
+          },
+          {
+            "label": "Offres aux favoris"
+          },
+          {
+            "label": "Relance des conversations"
+          },
+          {
+            "label": "Republication automatique"
+          },
+          {
+            "label": "Republication aux heures de pointe"
+          },
+          {
+            "label": "Publication des brouillons"
+          },
+          {
+            "label": "Lots et rentabilité"
+          },
+          {
+            "label": "Photos dans le cloud"
+          },
+          {
+            "label": "Boîte de chats et offres"
+          },
+          {
+            "label": "Calendrier des envois"
+          },
+          {
+            "label": "Alertes personnalisées"
+          },
+          {
+            "label": "Analyses et objectifs"
+          },
+          {
+            "label": "Comptabilité"
+          },
+          {
+            "label": "Abonnés"
+          },
+          {
+            "label": "Réponses de l’assistant par jour: 10"
+          },
+          {
+            "label": "Assistance: E-mail prioritaire"
+          }
+        ]
       },
       {
         "id": "enterprise",
         "name": "Enterprise",
-        "description": "Tout Pro, avec la gestion centralisée de plusieurs comptes."
+        "description": "Tout Pro, avec la gestion centralisée de plusieurs comptes.",
+        "features": [
+          {
+            "label": "Tout Pro"
+          },
+          {
+            "label": "Comptes inclus: 3"
+          },
+          {
+            "label": "3 comptes Vinted inclus. Chaque compte supplémentaire : 19,99 €/mois."
+          },
+          {
+            "label": "Gestion multicomptes"
+          },
+          {
+            "label": "Transfert d’annonces"
+          },
+          {
+            "label": "Satisfaction des acheteurs (bêta)"
+          },
+          {
+            "label": "Réponses de l’assistant par jour: 30"
+          },
+          {
+            "label": "Assistance: Prioritaire avec appel"
+          }
+        ]
       }
     ],
     "de": [
       {
         "id": "basic",
         "name": "Basic",
-        "description": "Das Wesentliche zur Automatisierung deines Shops."
+        "description": "Das Wesentliche zur Automatisierung deines Shops.",
+        "features": [
+          {
+            "label": "Aktive Anzeigen: 150"
+          },
+          {
+            "label": "KI-Anzeigen pro Monat: 30"
+          },
+          {
+            "label": "Verhandlungsbot"
+          },
+          {
+            "label": "Automatische Neueinstellung"
+          },
+          {
+            "label": "Chats und Angebote"
+          },
+          {
+            "label": "Versandkalender"
+          },
+          {
+            "label": "Individuelle Benachrichtigungen"
+          },
+          {
+            "label": "Assistenten-Antworten pro Tag: 3"
+          },
+          {
+            "label": "Support: E-Mail"
+          }
+        ]
       },
       {
         "id": "pro",
         "name": "Pro",
-        "description": "KI, automatische Angebote und Analysen für deinen Verkauf."
+        "description": "KI, automatische Angebote und Analysen für deinen Verkauf.",
+        "features": [
+          {
+            "label": "Aktive Anzeigen: unbegrenzt"
+          },
+          {
+            "label": "KI-Anzeigen pro Monat: unbegrenzt"
+          },
+          {
+            "label": "Verhandlungsbot"
+          },
+          {
+            "label": "KI-Antworten für Käufer"
+          },
+          {
+            "label": "Angebote an Favoriten"
+          },
+          {
+            "label": "Nachfassen bei Chats"
+          },
+          {
+            "label": "Automatische Neueinstellung"
+          },
+          {
+            "label": "Neueinstellung zu Stoßzeiten"
+          },
+          {
+            "label": "Entwürfe veröffentlichen"
+          },
+          {
+            "label": "Einkaufspakete und Rentabilität"
+          },
+          {
+            "label": "Cloud-Fotobibliothek"
+          },
+          {
+            "label": "Chats und Angebote"
+          },
+          {
+            "label": "Versandkalender"
+          },
+          {
+            "label": "Individuelle Benachrichtigungen"
+          },
+          {
+            "label": "Analysen und Ziele"
+          },
+          {
+            "label": "Buchhaltung"
+          },
+          {
+            "label": "Follower"
+          },
+          {
+            "label": "Assistenten-Antworten pro Tag: 10"
+          },
+          {
+            "label": "Support: bevorzugte E-Mail"
+          }
+        ]
       },
       {
         "id": "enterprise",
         "name": "Enterprise",
-        "description": "Alle Pro-Funktionen und zentrale Mehrkontenverwaltung."
+        "description": "Alle Pro-Funktionen und zentrale Mehrkontenverwaltung.",
+        "features": [
+          {
+            "label": "Alles aus Pro"
+          },
+          {
+            "label": "Enthaltene Konten: 3"
+          },
+          {
+            "label": "3 Vinted-Konten enthalten. Jedes weitere Konto: 19,99 €/Monat."
+          },
+          {
+            "label": "Mehrkontenverwaltung"
+          },
+          {
+            "label": "Anzeigen zwischen Konten verschieben"
+          },
+          {
+            "label": "Käuferzufriedenheit (Beta)"
+          },
+          {
+            "label": "Assistenten-Antworten pro Tag: 30"
+          },
+          {
+            "label": "Support: bevorzugt mit Anruf"
+          }
+        ]
       }
     ],
     "it": [
       {
         "id": "basic",
         "name": "Basic",
-        "description": "L’essenziale per automatizzare il tuo negozio."
+        "description": "L’essenziale per automatizzare il tuo negozio.",
+        "features": [
+          {
+            "label": "Annunci attivi: 150"
+          },
+          {
+            "label": "Annunci IA al mese: 30"
+          },
+          {
+            "label": "Bot di negoziazione"
+          },
+          {
+            "label": "Ripubblicazione automatica"
+          },
+          {
+            "label": "Chat e offerte"
+          },
+          {
+            "label": "Calendario spedizioni"
+          },
+          {
+            "label": "Avvisi personalizzati"
+          },
+          {
+            "label": "Risposte assistente al giorno: 3"
+          },
+          {
+            "label": "Supporto: email"
+          }
+        ]
       },
       {
         "id": "pro",
         "name": "Pro",
-        "description": "IA, offerte automatiche e analisi per le tue vendite."
+        "description": "IA, offerte automatiche e analisi per le tue vendite.",
+        "features": [
+          {
+            "label": "Annunci attivi: illimitati"
+          },
+          {
+            "label": "Annunci IA al mese: illimitati"
+          },
+          {
+            "label": "Bot di negoziazione"
+          },
+          {
+            "label": "Risposte IA agli acquirenti"
+          },
+          {
+            "label": "Offerte ai preferiti"
+          },
+          {
+            "label": "Follow-up delle chat"
+          },
+          {
+            "label": "Ripubblicazione automatica"
+          },
+          {
+            "label": "Ripubblicazione nelle ore di punta"
+          },
+          {
+            "label": "Pubblicazione bozze"
+          },
+          {
+            "label": "Lotti e redditività"
+          },
+          {
+            "label": "Foto nel cloud"
+          },
+          {
+            "label": "Chat e offerte"
+          },
+          {
+            "label": "Calendario spedizioni"
+          },
+          {
+            "label": "Avvisi personalizzati"
+          },
+          {
+            "label": "Analisi e obiettivi"
+          },
+          {
+            "label": "Contabilità"
+          },
+          {
+            "label": "Follower"
+          },
+          {
+            "label": "Risposte assistente al giorno: 10"
+          },
+          {
+            "label": "Supporto: email prioritaria"
+          }
+        ]
       },
       {
         "id": "enterprise",
         "name": "Enterprise",
-        "description": "Tutto Pro e gestione centralizzata di più account."
+        "description": "Tutto Pro e gestione centralizzata di più account.",
+        "features": [
+          {
+            "label": "Tutto Pro"
+          },
+          {
+            "label": "Account inclusi: 3"
+          },
+          {
+            "label": "3 account Vinted inclusi. Ogni account aggiuntivo: 19,99 €/mese."
+          },
+          {
+            "label": "Gestione multi-account"
+          },
+          {
+            "label": "Trasferimento annunci tra account"
+          },
+          {
+            "label": "Soddisfazione acquirenti (beta)"
+          },
+          {
+            "label": "Risposte assistente al giorno: 30"
+          },
+          {
+            "label": "Supporto: prioritario con chiamata"
+          }
+        ]
       }
     ],
     "pt": [
       {
         "id": "basic",
         "name": "Basic",
-        "description": "O essencial para automatizar a tua loja."
+        "description": "O essencial para automatizar a tua loja.",
+        "features": [
+          {
+            "label": "Anúncios ativos: 150"
+          },
+          {
+            "label": "Anúncios IA por mês: 30"
+          },
+          {
+            "label": "Bot negociador"
+          },
+          {
+            "label": "Republicação automática"
+          },
+          {
+            "label": "Conversas e ofertas"
+          },
+          {
+            "label": "Calendário de envios"
+          },
+          {
+            "label": "Alertas personalizados"
+          },
+          {
+            "label": "Respostas do assistente por dia: 3"
+          },
+          {
+            "label": "Apoio: email"
+          }
+        ]
       },
       {
         "id": "pro",
         "name": "Pro",
-        "description": "IA, ofertas automáticas e análises para gerir vendas."
+        "description": "IA, ofertas automáticas e análises para gerir vendas.",
+        "features": [
+          {
+            "label": "Anúncios ativos: ilimitados"
+          },
+          {
+            "label": "Anúncios IA por mês: ilimitados"
+          },
+          {
+            "label": "Bot negociador"
+          },
+          {
+            "label": "Respostas IA a compradores"
+          },
+          {
+            "label": "Ofertas a favoritos"
+          },
+          {
+            "label": "Seguimento de conversas"
+          },
+          {
+            "label": "Republicação automática"
+          },
+          {
+            "label": "Republicação em horas de ponta"
+          },
+          {
+            "label": "Publicar rascunhos"
+          },
+          {
+            "label": "Lotes e rentabilidade"
+          },
+          {
+            "label": "Fotos na nuvem"
+          },
+          {
+            "label": "Conversas e ofertas"
+          },
+          {
+            "label": "Calendário de envios"
+          },
+          {
+            "label": "Alertas personalizados"
+          },
+          {
+            "label": "Análises e objetivos"
+          },
+          {
+            "label": "Contabilidade"
+          },
+          {
+            "label": "Seguidores"
+          },
+          {
+            "label": "Respostas do assistente por dia: 10"
+          },
+          {
+            "label": "Apoio: email prioritário"
+          }
+        ]
       },
       {
         "id": "enterprise",
         "name": "Enterprise",
-        "description": "Tudo do Pro e gestão centralizada de várias contas."
+        "description": "Tudo do Pro e gestão centralizada de várias contas.",
+        "features": [
+          {
+            "label": "Tudo do Pro"
+          },
+          {
+            "label": "Contas incluídas: 3"
+          },
+          {
+            "label": "3 contas Vinted incluídas. Cada conta adicional: 19,99 €/mês."
+          },
+          {
+            "label": "Gestão multicontas"
+          },
+          {
+            "label": "Transferir anúncios entre contas"
+          },
+          {
+            "label": "Satisfação dos compradores (beta)"
+          },
+          {
+            "label": "Respostas do assistente por dia: 30"
+          },
+          {
+            "label": "Apoio: prioritário com chamada"
+          }
+        ]
       }
     ]
   },
@@ -397,6 +1195,31 @@ window.VinbotHelpData={
         "satisfaccion-compradores": "satisfaccion compradores nps",
         "modo-privado": "modo privado privacidad",
         "acceso-movil": "movil telefono"
+      },
+      "extended": {
+        "greeting": "Hola, ¿puedo ayudarte?",
+        "recommend": "¿Te recomiendo un plan?",
+        "discover": "¿Buscas alguna función?",
+        "steps": "Guía paso a paso",
+        "example": "Ejemplo de la documentación",
+        "included": "Incluido en",
+        "draft": "La documentación legal está en revisión. Confirma las condiciones con el equipo antes de contratar.",
+        "source": "Ver fuente",
+        "reviews": "Opiniones de usuarios",
+        "priceWords": "anual anualmente año mensual mes precio cuesta coste",
+        "exampleWords": "ejemplo ejemplos",
+        "stepWords": "pasos configurar activar instrucciones",
+        "privacyWords": "privacidad datos rgpd",
+        "cookieWords": "cookies almacenamiento consentimiento",
+        "termsWords": "condiciones contrato desistimiento devolucion reembolso legal",
+        "securityWords": "seguridad",
+        "reviewWords": "opiniones resenas testimonios",
+        "featureWords": "incluye incluido funciones caracteristicas limite",
+        "paymentWords": "pagos pago cobrar liquidacion",
+        "codeWords": "codigo codigos conseguir compartir",
+        "durationWords": "duracion dura meses tiempo",
+        "blockWords": "bloquear bloqueo bloqueado baneado shadowban",
+        "followWords": "y tambien entonces"
       }
     },
     "ca": {
@@ -463,6 +1286,31 @@ window.VinbotHelpData={
         "satisfaccion-compradores": "satisfaccio compradors nps",
         "modo-privado": "mode privat privacitat",
         "acceso-movil": "mobil telefon"
+      },
+      "extended": {
+        "greeting": "Hola! Et puc ajudar?",
+        "recommend": "Et recomano un pla?",
+        "discover": "Busques alguna funció?",
+        "steps": "Guia pas a pas",
+        "example": "Exemple de la documentació",
+        "included": "Inclòs a",
+        "draft": "La documentació legal està en revisió. Confirma les condicions amb l’equip abans de contractar.",
+        "source": "Veure font",
+        "reviews": "Opinions dels usuaris",
+        "priceWords": "anual anualment any mensual mes preu costa cost",
+        "exampleWords": "exemple exemples",
+        "stepWords": "passos configurar activar instruccions utilitzar",
+        "privacyWords": "privacitat dades rgpd",
+        "cookieWords": "galetes cookies emmagatzematge consentiment",
+        "termsWords": "condicions contracte desistiment devolucio reemborsament legal",
+        "securityWords": "seguretat",
+        "reviewWords": "opinions ressenyes testimonis",
+        "featureWords": "inclou inclos funcions funcionalitats caracteristiques limit",
+        "paymentWords": "pagaments pagament cobrar liquidacio",
+        "codeWords": "codi codis aconseguir compartir",
+        "durationWords": "durada dura mesos temps",
+        "blockWords": "bloquejar bloqueig bloquejat banejat shadowban",
+        "followWords": "i tambe llavors"
       }
     },
     "en": {
@@ -529,6 +1377,31 @@ window.VinbotHelpData={
         "satisfaccion-compradores": "buyer satisfaction nps",
         "modo-privado": "private mode privacy",
         "acceso-movil": "mobile phone"
+      },
+      "extended": {
+        "greeting": "Hi! Can I help?",
+        "recommend": "Need a plan recommendation?",
+        "discover": "Looking for a feature?",
+        "steps": "Step-by-step guide",
+        "example": "Example from the documentation",
+        "included": "Included in",
+        "draft": "The legal documentation is under review. Confirm the conditions with the team before subscribing.",
+        "source": "View source",
+        "reviews": "User reviews",
+        "priceWords": "annual annually yearly year monthly month price cost",
+        "exampleWords": "example examples",
+        "stepWords": "steps configure activate setup instructions",
+        "privacyWords": "privacy data gdpr",
+        "cookieWords": "cookies storage consent",
+        "termsWords": "terms contract withdrawal refund legal",
+        "securityWords": "security",
+        "reviewWords": "reviews testimonials",
+        "featureWords": "includes included features limit",
+        "paymentWords": "payments payment payout",
+        "codeWords": "code codes share",
+        "durationWords": "duration months long",
+        "blockWords": "block blocked banned ban shadowban",
+        "followWords": "and also then"
       }
     },
     "fr": {
@@ -595,6 +1468,31 @@ window.VinbotHelpData={
         "satisfaccion-compradores": "satisfaction acheteurs nps",
         "modo-privado": "mode prive confidentialite",
         "acceso-movil": "mobile telephone"
+      },
+      "extended": {
+        "greeting": "Bonjour ! Puis-je vous aider ?",
+        "recommend": "Besoin d’une formule ?",
+        "discover": "Vous cherchez une fonction ?",
+        "steps": "Guide étape par étape",
+        "example": "Exemple de la documentation",
+        "included": "Inclus dans",
+        "draft": "La documentation juridique est en cours de révision. Confirmez les conditions avec l’équipe avant de souscrire.",
+        "source": "Voir la source",
+        "reviews": "Avis des utilisateurs",
+        "priceWords": "annuel annuelle annuellement annee mensuel mois prix cout",
+        "exampleWords": "exemple exemples",
+        "stepWords": "etapes configurer activer instructions",
+        "privacyWords": "confidentialite donnees rgpd",
+        "cookieWords": "cookies stockage consentement",
+        "termsWords": "conditions contrat retractation remboursement juridique",
+        "securityWords": "securite",
+        "reviewWords": "avis temoignages",
+        "featureWords": "inclus comprend fonctions limite",
+        "paymentWords": "paiement paiements versement",
+        "codeWords": "code codes partager",
+        "durationWords": "duree mois longtemps",
+        "blockWords": "blocage bloquer banni shadowban",
+        "followWords": "et aussi alors"
       }
     },
     "de": {
@@ -661,6 +1559,31 @@ window.VinbotHelpData={
         "satisfaccion-compradores": "kundenzufriedenheit nps",
         "modo-privado": "privatmodus datenschutz",
         "acceso-movil": "mobil smartphone"
+      },
+      "extended": {
+        "greeting": "Hallo! Kann ich helfen?",
+        "recommend": "Brauchst du einen Tarif?",
+        "discover": "Suchst du eine Funktion?",
+        "steps": "Schritt-für-Schritt-Anleitung",
+        "example": "Beispiel aus der Dokumentation",
+        "included": "Enthalten in",
+        "draft": "Die rechtlichen Informationen werden noch geprüft. Bestätige die Bedingungen vor dem Abschluss mit dem Team.",
+        "source": "Quelle ansehen",
+        "reviews": "Nutzerbewertungen",
+        "priceWords": "jahr jahrlich monat monatlich preis kosten",
+        "exampleWords": "beispiel beispiele",
+        "stepWords": "schritte konfigurieren aktivieren einrichten anleitung",
+        "privacyWords": "datenschutz daten dsgvo",
+        "cookieWords": "cookies speicher einwilligung",
+        "termsWords": "bedingungen vertrag widerruf erstattung recht",
+        "securityWords": "sicherheit",
+        "reviewWords": "bewertungen erfahrungen",
+        "featureWords": "enthalten funktionen limit",
+        "paymentWords": "zahlung zahlungen auszahlung",
+        "codeWords": "code codes teilen",
+        "durationWords": "dauer monate",
+        "blockWords": "sperre sperren gesperrt bann shadowban",
+        "followWords": "und auch dann"
       }
     },
     "it": {
@@ -727,6 +1650,31 @@ window.VinbotHelpData={
         "satisfaccion-compradores": "soddisfazione acquirenti nps",
         "modo-privado": "modalita privata privacy",
         "acceso-movil": "mobile telefono"
+      },
+      "extended": {
+        "greeting": "Ciao! Posso aiutarti?",
+        "recommend": "Ti consiglio un piano?",
+        "discover": "Cerchi una funzione?",
+        "steps": "Guida passo dopo passo",
+        "example": "Esempio dalla documentazione",
+        "included": "Incluso in",
+        "draft": "La documentazione legale è in revisione. Conferma le condizioni con il team prima di abbonarti.",
+        "source": "Vedi fonte",
+        "reviews": "Recensioni degli utenti",
+        "priceWords": "annuale annualmente anno mensile mese prezzo costo",
+        "exampleWords": "esempio esempi",
+        "stepWords": "passaggi configurare attivare istruzioni",
+        "privacyWords": "privacy dati gdpr",
+        "cookieWords": "cookie memoria consenso",
+        "termsWords": "condizioni contratto recesso rimborso legale",
+        "securityWords": "sicurezza",
+        "reviewWords": "recensioni testimonianze",
+        "featureWords": "include incluso funzioni limite",
+        "paymentWords": "pagamenti pagamento incasso",
+        "codeWords": "codice codici condividere",
+        "durationWords": "durata mesi",
+        "blockWords": "blocco bloccare bloccato bannato shadowban",
+        "followWords": "e anche allora"
       }
     },
     "pt": {
@@ -793,7 +1741,1252 @@ window.VinbotHelpData={
         "satisfaccion-compradores": "satisfacao compradores nps",
         "modo-privado": "modo privado privacidade",
         "acceso-movil": "movel telemovel"
+      },
+      "extended": {
+        "greeting": "Olá! Posso ajudar?",
+        "recommend": "Recomendo-te um plano?",
+        "discover": "Procuras uma função?",
+        "steps": "Guia passo a passo",
+        "example": "Exemplo da documentação",
+        "included": "Incluído em",
+        "draft": "A documentação jurídica está em revisão. Confirma as condições com a equipa antes de subscrever.",
+        "source": "Ver fonte",
+        "reviews": "Opiniões dos utilizadores",
+        "priceWords": "anual anualmente ano mensal mes preco custo",
+        "exampleWords": "exemplo exemplos",
+        "stepWords": "passos configurar ativar instrucoes",
+        "privacyWords": "privacidade dados rgpd",
+        "cookieWords": "cookies armazenamento consentimento",
+        "termsWords": "condicoes contrato desistimento reembolso legal",
+        "securityWords": "seguranca",
+        "reviewWords": "opinioes avaliacoes testemunhos",
+        "featureWords": "inclui incluido funcionalidades limite",
+        "paymentWords": "pagamentos pagamento receber",
+        "codeWords": "codigo codigos partilhar",
+        "durationWords": "duracao meses",
+        "blockWords": "bloqueio bloquear bloqueado banido shadowban",
+        "followWords": "e tambem entao"
       }
+    }
+  },
+  "catalogue": {
+    "es": {
+      "product": [
+        {
+          "title": "Bot negociador",
+          "description": "Acepta ofertas que cumplen tus reglas y contraoferta sin bajar de tu mínimo.",
+          "icon": "handshake",
+          "plan": "Todos los planes",
+          "slug": "bot-negociador"
+        },
+        {
+          "title": "IA que responde a compradores",
+          "description": "Resuelve dudas usando datos y fotos del anuncio; si no está segura, te deja el chat.",
+          "icon": "sparkles",
+          "plan": "Pro y Enterprise",
+          "slug": "ia-respuestas"
+        },
+        {
+          "title": "Ofertas a favoritos",
+          "description": "Envía mensajes u ofertas a interesados, incluida una propuesta por varios artículos.",
+          "icon": "heart",
+          "plan": "Pro y Enterprise",
+          "slug": "ofertas-favoritos"
+        },
+        {
+          "title": "Seguimiento de chats fríos",
+          "description": "Envía un recordatorio respetuoso a conversaciones pendientes.",
+          "icon": "message-circle",
+          "plan": "Pro y Enterprise",
+          "slug": "seguimiento-chats"
+        },
+        {
+          "title": "Atención posventa",
+          "description": "Agradece la compra y configura mensajes de envío y entrega.",
+          "icon": "star",
+          "plan": "",
+          "slug": "atencion-posventa"
+        },
+        {
+          "title": "Anuncios con IA desde fotos",
+          "description": "Genera títulos, descripciones SEO, marca, talla, estado, colores y medidas verificables.",
+          "icon": "wand-sparkles",
+          "plan": "Todos los planes",
+          "slug": "anuncios-ia"
+        },
+        {
+          "title": "Republicación automática",
+          "description": "Renueva artículos según tu frecuencia, selección y límites.",
+          "icon": "refresh-cw",
+          "plan": "Todos los planes",
+          "slug": "republicacion-automatica"
+        },
+        {
+          "title": "Republicación en horas punta",
+          "description": "Programa renovaciones en momentos de mayor actividad.",
+          "icon": "clock",
+          "plan": "Pro y Enterprise",
+          "slug": "republicacion-horas-punta"
+        },
+        {
+          "title": "Publicación de borradores",
+          "description": "Publica progresivamente tus borradores pendientes con un botón.",
+          "icon": "rocket",
+          "plan": "Pro y Enterprise",
+          "slug": "publicar-borradores"
+        },
+        {
+          "title": "Inventario",
+          "description": "Organiza y consulta tus artículos y su actividad.",
+          "icon": "package-search",
+          "plan": "",
+          "slug": "inventario"
+        },
+        {
+          "title": "Lotes y rentabilidad",
+          "description": "Agrupa artículos y comprueba el rendimiento de cada lote de compra.",
+          "icon": "layers",
+          "plan": "Pro y Enterprise",
+          "slug": "lotes-rentabilidad"
+        },
+        {
+          "title": "Fotos en la nube",
+          "description": "Recupera imágenes para crear o rehacer anuncios.",
+          "icon": "images",
+          "plan": "Pro y Enterprise",
+          "slug": "fotos-nube"
+        },
+        {
+          "title": "Bandeja de chats y ofertas",
+          "description": "Filtra conversaciones y comprueba qué resolvió el bot y qué requiere tu atención.",
+          "icon": "inbox",
+          "plan": "Todos los planes",
+          "slug": "bandeja-chats"
+        },
+        {
+          "title": "Calendario de envíos",
+          "description": "Consulta las fechas límite y los pedidos para enviar hoy.",
+          "icon": "calendar",
+          "plan": "Todos los planes",
+          "slug": "calendario-envios"
+        },
+        {
+          "title": "Avisos personalizados",
+          "description": "Elige avisos de ventas, ofertas, favoritos y próximos vencimientos.",
+          "icon": "bell",
+          "plan": "Todos los planes",
+          "slug": "avisos-personalizados"
+        },
+        {
+          "title": "Analíticas y objetivos",
+          "description": "Consulta la evolución de tu actividad y tus objetivos.",
+          "icon": "chart-no-axes-combined",
+          "plan": "Pro y Enterprise",
+          "slug": "analiticas-objetivos"
+        },
+        {
+          "title": "Contabilidad",
+          "description": "Controla ingresos, gastos y rentabilidad.",
+          "icon": "calculator",
+          "plan": "Pro y Enterprise",
+          "slug": "contabilidad"
+        },
+        {
+          "title": "Seguidores",
+          "description": "Consulta las herramientas de gestión de seguidores.",
+          "icon": "users",
+          "plan": "Pro y Enterprise",
+          "slug": "seguidores"
+        },
+        {
+          "title": "Asistente integrado",
+          "description": "3, 10 o 30 respuestas diarias según el plan; distinto de la IA que atiende compradores.",
+          "icon": "bot",
+          "plan": "Todos los planes",
+          "slug": "asistente-integrado"
+        },
+        {
+          "title": "Gestión multicuenta",
+          "description": "Tres cuentas incluidas y una bandeja unificada en Enterprise.",
+          "icon": "layers-3",
+          "plan": "Enterprise",
+          "slug": "multicuenta"
+        },
+        {
+          "title": "Mover anuncios entre cuentas",
+          "description": "Traslada artículos entre cuentas autorizadas sin volver a prepararlos manualmente.",
+          "icon": "arrow-left-right",
+          "plan": "Enterprise",
+          "slug": "mover-anuncios"
+        },
+        {
+          "title": "Satisfacción de compradores (beta)",
+          "description": "Consulta el NPS estimado.",
+          "icon": "star",
+          "plan": "Enterprise",
+          "slug": "satisfaccion-compradores"
+        },
+        {
+          "title": "Modo privado",
+          "description": "Oculta nombres de compradores y datos de cuentas al compartir pantalla.",
+          "icon": "eye-off",
+          "plan": "",
+          "slug": "modo-privado"
+        },
+        {
+          "title": "Desde el móvil",
+          "description": "Instala Vinbot como aplicación web y consulta tu actividad.",
+          "icon": "smartphone",
+          "plan": "",
+          "slug": "acceso-movil"
+        }
+      ],
+      "comingSoon": "Próximamente",
+      "hero": "Dedica menos tiempo a las tareas repetitivas con las herramientas de IA, ventas e inventario de Vinbot."
+    },
+    "ca": {
+      "product": [
+        {
+          "title": "Bot negociador",
+          "description": "Accepta ofertes segons les teves regles i fa contraofertes sense baixar del mínim.",
+          "icon": "handshake",
+          "plan": "Tots els plans",
+          "slug": "bot-negociador"
+        },
+        {
+          "title": "IA que respon compradors",
+          "description": "Resol dubtes amb dades i fotos de l’anunci; si no està segura, et deixa el xat.",
+          "icon": "sparkles",
+          "plan": "Pro i Enterprise",
+          "slug": "ia-respuestas"
+        },
+        {
+          "title": "Ofertes a favorits",
+          "description": "Envia missatges o ofertes a interessats, inclosa una proposta per diversos articles.",
+          "icon": "heart",
+          "plan": "Pro i Enterprise",
+          "slug": "ofertas-favoritos"
+        },
+        {
+          "title": "Seguiment de xats freds",
+          "description": "Envia un recordatori respectuós a converses pendents.",
+          "icon": "message-circle",
+          "plan": "Pro i Enterprise",
+          "slug": "seguimiento-chats"
+        },
+        {
+          "title": "Atenció postvenda",
+          "description": "Agraeix la compra i configura missatges d’enviament i lliurament.",
+          "icon": "star",
+          "plan": "",
+          "slug": "atencion-posventa"
+        },
+        {
+          "title": "Anuncis amb IA des de fotos",
+          "description": "Genera títols, descripcions SEO, marca, talla, estat, colors i mesures verificables.",
+          "icon": "wand-sparkles",
+          "plan": "Tots els plans",
+          "slug": "anuncios-ia"
+        },
+        {
+          "title": "Republicació automàtica",
+          "description": "Renova articles segons la freqüència, selecció i límits.",
+          "icon": "refresh-cw",
+          "plan": "Tots els plans",
+          "slug": "republicacion-automatica"
+        },
+        {
+          "title": "Republicació en hores punta",
+          "description": "Programa renovacions en moments de més activitat.",
+          "icon": "clock",
+          "plan": "Pro i Enterprise",
+          "slug": "republicacion-horas-punta"
+        },
+        {
+          "title": "Publicació d’esborranys",
+          "description": "Publica progressivament els esborranys pendents amb un botó.",
+          "icon": "rocket",
+          "plan": "Pro i Enterprise",
+          "slug": "publicar-borradores"
+        },
+        {
+          "title": "Inventari",
+          "description": "Organitza i consulta els articles i l’activitat.",
+          "icon": "package-search",
+          "plan": "",
+          "slug": "inventario"
+        },
+        {
+          "title": "Lots i rendibilitat",
+          "description": "Agrupa articles i comprova el rendiment de cada lot de compra.",
+          "icon": "layers",
+          "plan": "Pro i Enterprise",
+          "slug": "lotes-rentabilidad"
+        },
+        {
+          "title": "Fotos al núvol",
+          "description": "Recupera imatges per crear o refer anuncis.",
+          "icon": "images",
+          "plan": "Pro i Enterprise",
+          "slug": "fotos-nube"
+        },
+        {
+          "title": "Safata de xats i ofertes",
+          "description": "Filtra converses i comprova què ha resolt el bot i què requereix atenció.",
+          "icon": "inbox",
+          "plan": "Tots els plans",
+          "slug": "bandeja-chats"
+        },
+        {
+          "title": "Calendari d’enviaments",
+          "description": "Consulta dates límit i comandes per enviar avui.",
+          "icon": "calendar",
+          "plan": "Tots els plans",
+          "slug": "calendario-envios"
+        },
+        {
+          "title": "Avisos personalitzats",
+          "description": "Tria avisos de vendes, ofertes, favorits i venciments.",
+          "icon": "bell",
+          "plan": "Tots els plans",
+          "slug": "avisos-personalizados"
+        },
+        {
+          "title": "Analítiques i objectius",
+          "description": "Consulta l’evolució de l’activitat i els objectius.",
+          "icon": "chart-no-axes-combined",
+          "plan": "Pro i Enterprise",
+          "slug": "analiticas-objetivos"
+        },
+        {
+          "title": "Comptabilitat",
+          "description": "Controla ingressos, despeses i rendibilitat.",
+          "icon": "calculator",
+          "plan": "Pro i Enterprise",
+          "slug": "contabilidad"
+        },
+        {
+          "title": "Seguidors",
+          "description": "Consulta les eines de gestió de seguidors.",
+          "icon": "users",
+          "plan": "Pro i Enterprise",
+          "slug": "seguidores"
+        },
+        {
+          "title": "Assistent integrat",
+          "description": "3, 10 o 30 respostes diàries segons el pla; diferent de la IA que atén compradors.",
+          "icon": "bot",
+          "plan": "Tots els plans",
+          "slug": "asistente-integrado"
+        },
+        {
+          "title": "Gestió multicomptes",
+          "description": "Tres comptes inclosos i una safata unificada a Enterprise.",
+          "icon": "layers-3",
+          "plan": "Enterprise",
+          "slug": "multicuenta"
+        },
+        {
+          "title": "Mou anuncis entre comptes",
+          "description": "Trasllada articles entre comptes autoritzats sense tornar-los a preparar manualment.",
+          "icon": "arrow-left-right",
+          "plan": "Enterprise",
+          "slug": "mover-anuncios"
+        },
+        {
+          "title": "Satisfacció de compradors (beta)",
+          "description": "Consulta l’NPS estimat.",
+          "icon": "star",
+          "plan": "Enterprise",
+          "slug": "satisfaccion-compradores"
+        },
+        {
+          "title": "Mode privat",
+          "description": "Oculta noms de compradors i dades de comptes quan comparteixes pantalla.",
+          "icon": "eye-off",
+          "plan": "",
+          "slug": "modo-privado"
+        },
+        {
+          "title": "Des del mòbil",
+          "description": "Instal·la Vinbot com a aplicació web i consulta l’activitat.",
+          "icon": "smartphone",
+          "plan": "",
+          "slug": "acceso-movil"
+        }
+      ],
+      "comingSoon": "Pròximament",
+      "hero": "Dedica menys temps a les tasques repetitives amb les eines d’IA, vendes i inventari de Vinbot."
+    },
+    "en": {
+      "product": [
+        {
+          "title": "Negotiation bot",
+          "description": "Accepts offers meeting your rules and counters others without going below your minimum.",
+          "icon": "handshake",
+          "plan": "All plans",
+          "slug": "bot-negociador"
+        },
+        {
+          "title": "AI buyer replies",
+          "description": "Answers using listing data and photos; leaves the chat to you if uncertain.",
+          "icon": "sparkles",
+          "plan": "Pro and Enterprise",
+          "slug": "ia-respuestas"
+        },
+        {
+          "title": "Offers to favourites",
+          "description": "Send messages or offers to interested buyers, including bundle offers.",
+          "icon": "heart",
+          "plan": "Pro and Enterprise",
+          "slug": "ofertas-favoritos"
+        },
+        {
+          "title": "Cold chat follow-up",
+          "description": "Send a respectful reminder to stalled conversations.",
+          "icon": "message-circle",
+          "plan": "Pro and Enterprise",
+          "slug": "seguimiento-chats"
+        },
+        {
+          "title": "After-sales messages",
+          "description": "Thank buyers and configure shipping and delivery updates.",
+          "icon": "star",
+          "plan": "",
+          "slug": "atencion-posventa"
+        },
+        {
+          "title": "AI listings from photos",
+          "description": "Generate titles, SEO descriptions, brand, size, condition, colours and verifiable measurements.",
+          "icon": "wand-sparkles",
+          "plan": "All plans",
+          "slug": "anuncios-ia"
+        },
+        {
+          "title": "Automatic relisting",
+          "description": "Renew items according to your frequency, selection and limits.",
+          "icon": "refresh-cw",
+          "plan": "All plans",
+          "slug": "republicacion-automatica"
+        },
+        {
+          "title": "Peak-hour relisting",
+          "description": "Schedule renewals for periods of higher activity.",
+          "icon": "clock",
+          "plan": "Pro and Enterprise",
+          "slug": "republicacion-horas-punta"
+        },
+        {
+          "title": "Publish drafts",
+          "description": "Publish pending drafts progressively with one button.",
+          "icon": "rocket",
+          "plan": "Pro and Enterprise",
+          "slug": "publicar-borradores"
+        },
+        {
+          "title": "Inventory",
+          "description": "Organise and view your items and activity.",
+          "icon": "package-search",
+          "plan": "",
+          "slug": "inventario"
+        },
+        {
+          "title": "Purchase lots and profitability",
+          "description": "Group items and check the return on each purchase lot.",
+          "icon": "layers",
+          "plan": "Pro and Enterprise",
+          "slug": "lotes-rentabilidad"
+        },
+        {
+          "title": "Cloud photo library",
+          "description": "Retrieve images for creating or rebuilding listings.",
+          "icon": "images",
+          "plan": "Pro and Enterprise",
+          "slug": "fotos-nube"
+        },
+        {
+          "title": "Chats and offers inbox",
+          "description": "Filter conversations and see what the bot resolved and what needs attention.",
+          "icon": "inbox",
+          "plan": "All plans",
+          "slug": "bandeja-chats"
+        },
+        {
+          "title": "Shipping calendar",
+          "description": "See deadlines and the orders to send today.",
+          "icon": "calendar",
+          "plan": "All plans",
+          "slug": "calendario-envios"
+        },
+        {
+          "title": "Custom alerts",
+          "description": "Choose alerts for sales, offers, favourites and upcoming deadlines.",
+          "icon": "bell",
+          "plan": "All plans",
+          "slug": "avisos-personalizados"
+        },
+        {
+          "title": "Analytics and goals",
+          "description": "Track sales activity and progress towards goals.",
+          "icon": "chart-no-axes-combined",
+          "plan": "Pro and Enterprise",
+          "slug": "analiticas-objetivos"
+        },
+        {
+          "title": "Accounting",
+          "description": "Track income, expenses and profitability.",
+          "icon": "calculator",
+          "plan": "Pro and Enterprise",
+          "slug": "contabilidad"
+        },
+        {
+          "title": "Followers",
+          "description": "Access follower management tools.",
+          "icon": "users",
+          "plan": "Pro and Enterprise",
+          "slug": "seguidores"
+        },
+        {
+          "title": "Built-in assistant",
+          "description": "3, 10 or 30 replies per day by plan; separate from buyer-reply AI.",
+          "icon": "bot",
+          "plan": "All plans",
+          "slug": "asistente-integrado"
+        },
+        {
+          "title": "Multi-account management",
+          "description": "Three accounts included and a unified inbox with Enterprise.",
+          "icon": "layers-3",
+          "plan": "Enterprise",
+          "slug": "multicuenta"
+        },
+        {
+          "title": "Move listings between accounts",
+          "description": "Transfer items between authorised accounts without preparing each listing again.",
+          "icon": "arrow-left-right",
+          "plan": "Enterprise",
+          "slug": "mover-anuncios"
+        },
+        {
+          "title": "Buyer satisfaction (beta)",
+          "description": "View estimated NPS.",
+          "icon": "star",
+          "plan": "Enterprise",
+          "slug": "satisfaccion-compradores"
+        },
+        {
+          "title": "Private mode",
+          "description": "Hide buyer names and account details when sharing your screen.",
+          "icon": "eye-off",
+          "plan": "",
+          "slug": "modo-privado"
+        },
+        {
+          "title": "Mobile access",
+          "description": "Install Vinbot as a web app and check your activity.",
+          "icon": "smartphone",
+          "plan": "",
+          "slug": "acceso-movil"
+        }
+      ],
+      "comingSoon": "Coming soon",
+      "hero": "Spend less time on repetitive tasks with Vinbot’s AI, sales and inventory tools."
+    },
+    "fr": {
+      "product": [
+        {
+          "title": "Bot négociateur",
+          "description": "Accepte les offres conformes à vos règles et contre-propose sans descendre sous votre minimum.",
+          "icon": "handshake",
+          "plan": "Toutes les formules",
+          "slug": "bot-negociador"
+        },
+        {
+          "title": "IA de réponse aux acheteurs",
+          "description": "Répond avec les données et photos de l’annonce ; vous laisse le chat en cas de doute.",
+          "icon": "sparkles",
+          "plan": "Pro et Enterprise",
+          "slug": "ia-respuestas"
+        },
+        {
+          "title": "Offres aux favoris",
+          "description": "Envoie des messages ou offres aux acheteurs intéressés, y compris des offres groupées.",
+          "icon": "heart",
+          "plan": "Pro et Enterprise",
+          "slug": "ofertas-favoritos"
+        },
+        {
+          "title": "Relance des conversations",
+          "description": "Envoie un rappel respectueux aux conversations en attente.",
+          "icon": "message-circle",
+          "plan": "Pro et Enterprise",
+          "slug": "seguimiento-chats"
+        },
+        {
+          "title": "Messages après-vente",
+          "description": "Remerciez l’acheteur et configurez les messages d’envoi et de livraison.",
+          "icon": "star",
+          "plan": "",
+          "slug": "atencion-posventa"
+        },
+        {
+          "title": "Annonces IA à partir de photos",
+          "description": "Génère titre, description SEO, marque, taille, état, couleurs et mesures vérifiables.",
+          "icon": "wand-sparkles",
+          "plan": "Toutes les formules",
+          "slug": "anuncios-ia"
+        },
+        {
+          "title": "Republication automatique",
+          "description": "Renouvelle les articles selon vos réglages, sélection et limites.",
+          "icon": "refresh-cw",
+          "plan": "Toutes les formules",
+          "slug": "republicacion-automatica"
+        },
+        {
+          "title": "Republication aux heures de pointe",
+          "description": "Planifie les renouvellements pendant les périodes de forte activité.",
+          "icon": "clock",
+          "plan": "Pro et Enterprise",
+          "slug": "republicacion-horas-punta"
+        },
+        {
+          "title": "Publication des brouillons",
+          "description": "Publie progressivement les brouillons en attente en un clic.",
+          "icon": "rocket",
+          "plan": "Pro et Enterprise",
+          "slug": "publicar-borradores"
+        },
+        {
+          "title": "Inventaire",
+          "description": "Consultez et organisez vos articles et leur activité.",
+          "icon": "package-search",
+          "plan": "",
+          "slug": "inventario"
+        },
+        {
+          "title": "Lots et rentabilité",
+          "description": "Regroupez les articles et mesurez la rentabilité de chaque lot d’achat.",
+          "icon": "layers",
+          "plan": "Pro et Enterprise",
+          "slug": "lotes-rentabilidad"
+        },
+        {
+          "title": "Photos dans le cloud",
+          "description": "Retrouvez vos photos pour créer ou refaire des annonces.",
+          "icon": "images",
+          "plan": "Pro et Enterprise",
+          "slug": "fotos-nube"
+        },
+        {
+          "title": "Boîte de chats et offres",
+          "description": "Filtrez les échanges et identifiez les conversations qui nécessitent votre attention.",
+          "icon": "inbox",
+          "plan": "Toutes les formules",
+          "slug": "bandeja-chats"
+        },
+        {
+          "title": "Calendrier des envois",
+          "description": "Consultez les dates limites et les commandes à envoyer aujourd’hui.",
+          "icon": "calendar",
+          "plan": "Toutes les formules",
+          "slug": "calendario-envios"
+        },
+        {
+          "title": "Alertes personnalisées",
+          "description": "Choisissez les alertes pour ventes, offres, favoris et échéances.",
+          "icon": "bell",
+          "plan": "Toutes les formules",
+          "slug": "avisos-personalizados"
+        },
+        {
+          "title": "Analyses et objectifs",
+          "description": "Suivez votre activité et votre progression vers vos objectifs.",
+          "icon": "chart-no-axes-combined",
+          "plan": "Pro et Enterprise",
+          "slug": "analiticas-objetivos"
+        },
+        {
+          "title": "Comptabilité",
+          "description": "Suivez revenus, dépenses et rentabilité.",
+          "icon": "calculator",
+          "plan": "Pro et Enterprise",
+          "slug": "contabilidad"
+        },
+        {
+          "title": "Abonnés",
+          "description": "Accédez aux outils de gestion des abonnés.",
+          "icon": "users",
+          "plan": "Pro et Enterprise",
+          "slug": "seguidores"
+        },
+        {
+          "title": "Assistant intégré",
+          "description": "3, 10 ou 30 réponses par jour selon la formule, distinct de l’IA qui répond aux acheteurs.",
+          "icon": "bot",
+          "plan": "Toutes les formules",
+          "slug": "asistente-integrado"
+        },
+        {
+          "title": "Gestion multicomptes",
+          "description": "Trois comptes inclus et boîte de réception unifiée avec Enterprise.",
+          "icon": "layers-3",
+          "plan": "Enterprise",
+          "slug": "multicuenta"
+        },
+        {
+          "title": "Transfert d’annonces",
+          "description": "Déplacez les articles entre comptes autorisés sans les préparer à nouveau.",
+          "icon": "arrow-left-right",
+          "plan": "Enterprise",
+          "slug": "mover-anuncios"
+        },
+        {
+          "title": "Satisfaction des acheteurs (bêta)",
+          "description": "Consultez le NPS estimé.",
+          "icon": "star",
+          "plan": "Enterprise",
+          "slug": "satisfaccion-compradores"
+        },
+        {
+          "title": "Mode privé",
+          "description": "Masquez les noms des acheteurs et les données de compte lors du partage d’écran.",
+          "icon": "eye-off",
+          "plan": "",
+          "slug": "modo-privado"
+        },
+        {
+          "title": "Accès mobile",
+          "description": "Installez Vinbot comme application web et suivez votre activité.",
+          "icon": "smartphone",
+          "plan": "",
+          "slug": "acceso-movil"
+        }
+      ],
+      "comingSoon": "Prochainement",
+      "hero": "Consacrez moins de temps aux tâches répétitives avec les outils IA, vente et inventaire de Vinbot."
+    },
+    "de": {
+      "product": [
+        {
+          "title": "Verhandlungsbot",
+          "description": "Accepts offers meeting your rules and counters others without going below your minimum.",
+          "icon": "handshake",
+          "plan": "All plans",
+          "slug": "bot-negociador"
+        },
+        {
+          "title": "KI-Antworten für Käufer",
+          "description": "Answers using listing data and photos; leaves the chat to you if uncertain.",
+          "icon": "sparkles",
+          "plan": "Pro and Enterprise",
+          "slug": "ia-respuestas"
+        },
+        {
+          "title": "Angebote an Favoriten",
+          "description": "Send messages or offers to interested buyers, including bundle offers.",
+          "icon": "heart",
+          "plan": "Pro and Enterprise",
+          "slug": "ofertas-favoritos"
+        },
+        {
+          "title": "Nachfassen bei Chats",
+          "description": "Send a respectful reminder to stalled conversations.",
+          "icon": "message-circle",
+          "plan": "Pro and Enterprise",
+          "slug": "seguimiento-chats"
+        },
+        {
+          "title": "Nachrichten nach dem Verkauf",
+          "description": "Thank buyers and configure shipping and delivery updates.",
+          "icon": "star",
+          "plan": "",
+          "slug": "atencion-posventa"
+        },
+        {
+          "title": "KI-Anzeigen aus Fotos",
+          "description": "Generate titles, SEO descriptions, brand, size, condition, colours and verifiable measurements.",
+          "icon": "wand-sparkles",
+          "plan": "All plans",
+          "slug": "anuncios-ia"
+        },
+        {
+          "title": "Automatische Neueinstellung",
+          "description": "Renew items according to your frequency, selection and limits.",
+          "icon": "refresh-cw",
+          "plan": "All plans",
+          "slug": "republicacion-automatica"
+        },
+        {
+          "title": "Neueinstellung zu Stoßzeiten",
+          "description": "Schedule renewals for periods of higher activity.",
+          "icon": "clock",
+          "plan": "Pro and Enterprise",
+          "slug": "republicacion-horas-punta"
+        },
+        {
+          "title": "Entwürfe veröffentlichen",
+          "description": "Publish pending drafts progressively with one button.",
+          "icon": "rocket",
+          "plan": "Pro and Enterprise",
+          "slug": "publicar-borradores"
+        },
+        {
+          "title": "Inventar",
+          "description": "Organise and view your items and activity.",
+          "icon": "package-search",
+          "plan": "",
+          "slug": "inventario"
+        },
+        {
+          "title": "Einkaufspakete und Rentabilität",
+          "description": "Group items and check the return on each purchase lot.",
+          "icon": "layers",
+          "plan": "Pro and Enterprise",
+          "slug": "lotes-rentabilidad"
+        },
+        {
+          "title": "Cloud-Fotobibliothek",
+          "description": "Retrieve images for creating or rebuilding listings.",
+          "icon": "images",
+          "plan": "Pro and Enterprise",
+          "slug": "fotos-nube"
+        },
+        {
+          "title": "Chats und Angebote",
+          "description": "Filter conversations and see what the bot resolved and what needs attention.",
+          "icon": "inbox",
+          "plan": "All plans",
+          "slug": "bandeja-chats"
+        },
+        {
+          "title": "Versandkalender",
+          "description": "See deadlines and the orders to send today.",
+          "icon": "calendar",
+          "plan": "All plans",
+          "slug": "calendario-envios"
+        },
+        {
+          "title": "Individuelle Benachrichtigungen",
+          "description": "Choose alerts for sales, offers, favourites and upcoming deadlines.",
+          "icon": "bell",
+          "plan": "All plans",
+          "slug": "avisos-personalizados"
+        },
+        {
+          "title": "Analysen und Ziele",
+          "description": "Track sales activity and progress towards goals.",
+          "icon": "chart-no-axes-combined",
+          "plan": "Pro and Enterprise",
+          "slug": "analiticas-objetivos"
+        },
+        {
+          "title": "Buchhaltung",
+          "description": "Track income, expenses and profitability.",
+          "icon": "calculator",
+          "plan": "Pro and Enterprise",
+          "slug": "contabilidad"
+        },
+        {
+          "title": "Follower",
+          "description": "Access follower management tools.",
+          "icon": "users",
+          "plan": "Pro and Enterprise",
+          "slug": "seguidores"
+        },
+        {
+          "title": "Integrierter Assistent",
+          "description": "3, 10 or 30 replies per day by plan; separate from buyer-reply AI.",
+          "icon": "bot",
+          "plan": "All plans",
+          "slug": "asistente-integrado"
+        },
+        {
+          "title": "Mehrkontenverwaltung",
+          "description": "Three accounts included and a unified inbox with Enterprise.",
+          "icon": "layers-3",
+          "plan": "Enterprise",
+          "slug": "multicuenta"
+        },
+        {
+          "title": "Anzeigen zwischen Konten verschieben",
+          "description": "Transfer items between authorised accounts without preparing each listing again.",
+          "icon": "arrow-left-right",
+          "plan": "Enterprise",
+          "slug": "mover-anuncios"
+        },
+        {
+          "title": "Käuferzufriedenheit (Beta)",
+          "description": "View estimated NPS.",
+          "icon": "star",
+          "plan": "Enterprise",
+          "slug": "satisfaccion-compradores"
+        },
+        {
+          "title": "Privatmodus",
+          "description": "Hide buyer names and account details when sharing your screen.",
+          "icon": "eye-off",
+          "plan": "",
+          "slug": "modo-privado"
+        },
+        {
+          "title": "Mobiler Zugriff",
+          "description": "Install Vinbot as a web app and check your activity.",
+          "icon": "smartphone",
+          "plan": "",
+          "slug": "acceso-movil"
+        }
+      ],
+      "comingSoon": "Demnächst",
+      "hero": "Spare Zeit bei wiederkehrenden Aufgaben mit den KI-, Verkaufs- und Inventar-Tools von Vinbot."
+    },
+    "it": {
+      "product": [
+        {
+          "title": "Bot di negoziazione",
+          "description": "Accepts offers meeting your rules and counters others without going below your minimum.",
+          "icon": "handshake",
+          "plan": "All plans",
+          "slug": "bot-negociador"
+        },
+        {
+          "title": "Risposte IA agli acquirenti",
+          "description": "Answers using listing data and photos; leaves the chat to you if uncertain.",
+          "icon": "sparkles",
+          "plan": "Pro and Enterprise",
+          "slug": "ia-respuestas"
+        },
+        {
+          "title": "Offerte ai preferiti",
+          "description": "Send messages or offers to interested buyers, including bundle offers.",
+          "icon": "heart",
+          "plan": "Pro and Enterprise",
+          "slug": "ofertas-favoritos"
+        },
+        {
+          "title": "Follow-up delle chat",
+          "description": "Send a respectful reminder to stalled conversations.",
+          "icon": "message-circle",
+          "plan": "Pro and Enterprise",
+          "slug": "seguimiento-chats"
+        },
+        {
+          "title": "Messaggi post-vendita",
+          "description": "Thank buyers and configure shipping and delivery updates.",
+          "icon": "star",
+          "plan": "",
+          "slug": "atencion-posventa"
+        },
+        {
+          "title": "Annunci IA da foto",
+          "description": "Generate titles, SEO descriptions, brand, size, condition, colours and verifiable measurements.",
+          "icon": "wand-sparkles",
+          "plan": "All plans",
+          "slug": "anuncios-ia"
+        },
+        {
+          "title": "Ripubblicazione automatica",
+          "description": "Renew items according to your frequency, selection and limits.",
+          "icon": "refresh-cw",
+          "plan": "All plans",
+          "slug": "republicacion-automatica"
+        },
+        {
+          "title": "Ripubblicazione nelle ore di punta",
+          "description": "Schedule renewals for periods of higher activity.",
+          "icon": "clock",
+          "plan": "Pro and Enterprise",
+          "slug": "republicacion-horas-punta"
+        },
+        {
+          "title": "Pubblicazione bozze",
+          "description": "Publish pending drafts progressively with one button.",
+          "icon": "rocket",
+          "plan": "Pro and Enterprise",
+          "slug": "publicar-borradores"
+        },
+        {
+          "title": "Inventario",
+          "description": "Organise and view your items and activity.",
+          "icon": "package-search",
+          "plan": "",
+          "slug": "inventario"
+        },
+        {
+          "title": "Lotti e redditività",
+          "description": "Group items and check the return on each purchase lot.",
+          "icon": "layers",
+          "plan": "Pro and Enterprise",
+          "slug": "lotes-rentabilidad"
+        },
+        {
+          "title": "Foto nel cloud",
+          "description": "Retrieve images for creating or rebuilding listings.",
+          "icon": "images",
+          "plan": "Pro and Enterprise",
+          "slug": "fotos-nube"
+        },
+        {
+          "title": "Chat e offerte",
+          "description": "Filter conversations and see what the bot resolved and what needs attention.",
+          "icon": "inbox",
+          "plan": "All plans",
+          "slug": "bandeja-chats"
+        },
+        {
+          "title": "Calendario spedizioni",
+          "description": "See deadlines and the orders to send today.",
+          "icon": "calendar",
+          "plan": "All plans",
+          "slug": "calendario-envios"
+        },
+        {
+          "title": "Avvisi personalizzati",
+          "description": "Choose alerts for sales, offers, favourites and upcoming deadlines.",
+          "icon": "bell",
+          "plan": "All plans",
+          "slug": "avisos-personalizados"
+        },
+        {
+          "title": "Analisi e obiettivi",
+          "description": "Track sales activity and progress towards goals.",
+          "icon": "chart-no-axes-combined",
+          "plan": "Pro and Enterprise",
+          "slug": "analiticas-objetivos"
+        },
+        {
+          "title": "Contabilità",
+          "description": "Track income, expenses and profitability.",
+          "icon": "calculator",
+          "plan": "Pro and Enterprise",
+          "slug": "contabilidad"
+        },
+        {
+          "title": "Follower",
+          "description": "Access follower management tools.",
+          "icon": "users",
+          "plan": "Pro and Enterprise",
+          "slug": "seguidores"
+        },
+        {
+          "title": "Assistente integrato",
+          "description": "3, 10 or 30 replies per day by plan; separate from buyer-reply AI.",
+          "icon": "bot",
+          "plan": "All plans",
+          "slug": "asistente-integrado"
+        },
+        {
+          "title": "Gestione multi-account",
+          "description": "Three accounts included and a unified inbox with Enterprise.",
+          "icon": "layers-3",
+          "plan": "Enterprise",
+          "slug": "multicuenta"
+        },
+        {
+          "title": "Trasferimento annunci tra account",
+          "description": "Transfer items between authorised accounts without preparing each listing again.",
+          "icon": "arrow-left-right",
+          "plan": "Enterprise",
+          "slug": "mover-anuncios"
+        },
+        {
+          "title": "Soddisfazione acquirenti (beta)",
+          "description": "View estimated NPS.",
+          "icon": "star",
+          "plan": "Enterprise",
+          "slug": "satisfaccion-compradores"
+        },
+        {
+          "title": "Modalità privata",
+          "description": "Hide buyer names and account details when sharing your screen.",
+          "icon": "eye-off",
+          "plan": "",
+          "slug": "modo-privado"
+        },
+        {
+          "title": "Accesso da mobile",
+          "description": "Install Vinbot as a web app and check your activity.",
+          "icon": "smartphone",
+          "plan": "",
+          "slug": "acceso-movil"
+        }
+      ],
+      "comingSoon": "In arrivo",
+      "hero": "Dedica meno tempo alle attività ripetitive con gli strumenti di IA, vendita e inventario di Vinbot."
+    },
+    "pt": {
+      "product": [
+        {
+          "title": "Bot negociador",
+          "description": "Accepts offers meeting your rules and counters others without going below your minimum.",
+          "icon": "handshake",
+          "plan": "All plans",
+          "slug": "bot-negociador"
+        },
+        {
+          "title": "Respostas IA a compradores",
+          "description": "Answers using listing data and photos; leaves the chat to you if uncertain.",
+          "icon": "sparkles",
+          "plan": "Pro and Enterprise",
+          "slug": "ia-respuestas"
+        },
+        {
+          "title": "Ofertas a favoritos",
+          "description": "Send messages or offers to interested buyers, including bundle offers.",
+          "icon": "heart",
+          "plan": "Pro and Enterprise",
+          "slug": "ofertas-favoritos"
+        },
+        {
+          "title": "Seguimento de conversas",
+          "description": "Send a respectful reminder to stalled conversations.",
+          "icon": "message-circle",
+          "plan": "Pro and Enterprise",
+          "slug": "seguimiento-chats"
+        },
+        {
+          "title": "Mensagens pós-venda",
+          "description": "Thank buyers and configure shipping and delivery updates.",
+          "icon": "star",
+          "plan": "",
+          "slug": "atencion-posventa"
+        },
+        {
+          "title": "Anúncios IA a partir de fotos",
+          "description": "Generate titles, SEO descriptions, brand, size, condition, colours and verifiable measurements.",
+          "icon": "wand-sparkles",
+          "plan": "All plans",
+          "slug": "anuncios-ia"
+        },
+        {
+          "title": "Republicação automática",
+          "description": "Renew items according to your frequency, selection and limits.",
+          "icon": "refresh-cw",
+          "plan": "All plans",
+          "slug": "republicacion-automatica"
+        },
+        {
+          "title": "Republicação em horas de ponta",
+          "description": "Schedule renewals for periods of higher activity.",
+          "icon": "clock",
+          "plan": "Pro and Enterprise",
+          "slug": "republicacion-horas-punta"
+        },
+        {
+          "title": "Publicar rascunhos",
+          "description": "Publish pending drafts progressively with one button.",
+          "icon": "rocket",
+          "plan": "Pro and Enterprise",
+          "slug": "publicar-borradores"
+        },
+        {
+          "title": "Inventário",
+          "description": "Organise and view your items and activity.",
+          "icon": "package-search",
+          "plan": "",
+          "slug": "inventario"
+        },
+        {
+          "title": "Lotes e rentabilidade",
+          "description": "Group items and check the return on each purchase lot.",
+          "icon": "layers",
+          "plan": "Pro and Enterprise",
+          "slug": "lotes-rentabilidad"
+        },
+        {
+          "title": "Fotos na nuvem",
+          "description": "Retrieve images for creating or rebuilding listings.",
+          "icon": "images",
+          "plan": "Pro and Enterprise",
+          "slug": "fotos-nube"
+        },
+        {
+          "title": "Conversas e ofertas",
+          "description": "Filter conversations and see what the bot resolved and what needs attention.",
+          "icon": "inbox",
+          "plan": "All plans",
+          "slug": "bandeja-chats"
+        },
+        {
+          "title": "Calendário de envios",
+          "description": "See deadlines and the orders to send today.",
+          "icon": "calendar",
+          "plan": "All plans",
+          "slug": "calendario-envios"
+        },
+        {
+          "title": "Alertas personalizados",
+          "description": "Choose alerts for sales, offers, favourites and upcoming deadlines.",
+          "icon": "bell",
+          "plan": "All plans",
+          "slug": "avisos-personalizados"
+        },
+        {
+          "title": "Análises e objetivos",
+          "description": "Track sales activity and progress towards goals.",
+          "icon": "chart-no-axes-combined",
+          "plan": "Pro and Enterprise",
+          "slug": "analiticas-objetivos"
+        },
+        {
+          "title": "Contabilidade",
+          "description": "Track income, expenses and profitability.",
+          "icon": "calculator",
+          "plan": "Pro and Enterprise",
+          "slug": "contabilidad"
+        },
+        {
+          "title": "Seguidores",
+          "description": "Access follower management tools.",
+          "icon": "users",
+          "plan": "Pro and Enterprise",
+          "slug": "seguidores"
+        },
+        {
+          "title": "Assistente integrado",
+          "description": "3, 10 or 30 replies per day by plan; separate from buyer-reply AI.",
+          "icon": "bot",
+          "plan": "All plans",
+          "slug": "asistente-integrado"
+        },
+        {
+          "title": "Gestão multicontas",
+          "description": "Three accounts included and a unified inbox with Enterprise.",
+          "icon": "layers-3",
+          "plan": "Enterprise",
+          "slug": "multicuenta"
+        },
+        {
+          "title": "Transferir anúncios entre contas",
+          "description": "Transfer items between authorised accounts without preparing each listing again.",
+          "icon": "arrow-left-right",
+          "plan": "Enterprise",
+          "slug": "mover-anuncios"
+        },
+        {
+          "title": "Satisfação dos compradores (beta)",
+          "description": "View estimated NPS.",
+          "icon": "star",
+          "plan": "Enterprise",
+          "slug": "satisfaccion-compradores"
+        },
+        {
+          "title": "Modo privado",
+          "description": "Hide buyer names and account details when sharing your screen.",
+          "icon": "eye-off",
+          "plan": "",
+          "slug": "modo-privado"
+        },
+        {
+          "title": "Acesso móvel",
+          "description": "Install Vinbot as a web app and check your activity.",
+          "icon": "smartphone",
+          "plan": "",
+          "slug": "acceso-movil"
+        }
+      ],
+      "comingSoon": "Em breve",
+      "hero": "Dedica menos tempo a tarefas repetitivas com as ferramentas de IA, vendas e inventário da Vinbot."
     }
   }
 };
