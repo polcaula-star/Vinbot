@@ -3244,7 +3244,7 @@ function setUpMenu(pageCopy) {
     }
   });
   window.addEventListener('resize', () => {
-    if (window.innerWidth > 1100 && nav.classList.contains('is-open')) setOpen(false);
+    if (window.innerWidth > 1200 && nav.classList.contains('is-open')) setOpen(false);
   });
 }
 

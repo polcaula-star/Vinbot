@@ -234,7 +234,7 @@ body:has(.hero-layout) .pricing-comparison > summary,
 body:has(.hero-layout) .plan-match > summary { min-height:52px; }
 body:has(.hero-layout) .review-invite { border-color:#cddced; background:#f7faff; }
 body:has(.hero-layout) .review-invite p { color:#344c6c; }
-@media (max-width:1100px) {
+@media (max-width:1200px) {
   body:has(.hero-layout) .menu-toggle { display:grid; place-items:center; }
   body:has(.hero-layout) .main-nav {
     position:absolute; top:calc(100% + 8px); right:0; left:0;
