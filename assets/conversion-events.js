@@ -1,5 +1,5 @@
 /* Local integration contract only. No collector, network calls, identifiers, cookies, or storage. */
-(()=>{'use strict';const allowedSources=new Set(['hero','header','pricing','reviews','mobile','time_estimator','affiliate']);
+(()=>{'use strict';const allowedSources=new Set(['hero','header','pricing','reviews','mobile','time_estimator','affiliate','plan_match','onboarding']);
 const emit=(name,detail={})=>document.dispatchEvent(new CustomEvent('vinbot:conversion-intent',{detail:{event:name,...detail}}));
 document.addEventListener('click',event=>{const a=event.target.closest?.('a');if(!a)return;const locale=document.documentElement.lang;
 if(a.matches('[data-join]')){emit('affiliate_application_click',{locale});return;}

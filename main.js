@@ -2892,10 +2892,10 @@ function renderPricing(pageCopy, recommendedPlanId = selectedRecommendedPlan) {
     card.dataset.planId = plan.id;
     const badges = document.createElement('div');
     badges.className = 'pricing-badges';
-    if (plan.id === 'pro') {
+    if (plan.id === 'pro' && !recommendedPlanId) {
       const badge = document.createElement('p');
       badge.className = 'pricing-badge pricing-badge--popular';
-      badge.textContent = pageCopy.morePopular;
+      badge.textContent = ({es:'Automatización avanzada',ca:'Automatització avançada',en:'Advanced automation',fr:'Automatisation avancée',de:'Erweiterte Automatisierung',it:'Automazione avanzata',pt:'Automação avançada'})[activeLocale];
       badges.append(badge);
     }
     if (plan.id === recommendedPlanId) {
@@ -3041,6 +3041,7 @@ function setUpBillingToggle(pageCopy) {
         option.setAttribute('aria-pressed', String(active));
       });
       renderPricing(pageCopy, selectedRecommendedPlan);
+      if(selectedRecommendedPlan)drawPlanMatch(pageCopy,selectedRecommendedPlan);
       const recommendationPlan = pageCopy.plans.find(plan => plan.id === selectedRecommendedPlan);
       const recommendationPrice = document.querySelector('.result-price');
       if (recommendationPlan && recommendationPrice) {
@@ -3330,6 +3331,23 @@ function setupCampaignLanding(){
  document.body.dataset.campaignFocus=campaignFocus;
 }
 
+const planMatchCopy={"es":["Encuentra tu plan","Elige según tu tienda, sin necesidad de registrarte.","Cuentas de Vinted autorizadas","Una","Dos o más","Anuncios activos","Hasta 150","Más de 150","¿Qué necesitas?","Funciones esenciales y hasta 30 anuncios con IA al mes","IA avanzada, más anuncios con IA o analíticas","Ver mi plan","Plan recomendado","Ver detalles del plan","La recomendación se basa en los límites del catálogo, no cambia tu suscripción.","Sigue a tu ritmo","Crea tu cuenta","Regístrate e inicia los 7 días gratis.","Configura Vinbot","Sigue la guía de primeros pasos.","Prueba una función","Comprueba el resultado en tu propia tienda.","Empezar gratis","Ver guía de inicio","Sin tarjeta · 0 € hoy","¿Quieres empezar con ayuda?","Consulta la documentación antes de activar tus herramientas."],"ca":["Troba el teu pla","Tria segons la teva botiga, sense haver-te de registrar.","Comptes de Vinted autoritzats","Un","Dos o més","Anuncis actius","Fins a 150","Més de 150","Què necessites?","Funcions essencials i fins a 30 anuncis amb IA al mes","IA avançada, més anuncis amb IA o analítiques","Veure el meu pla","Pla recomanat","Veure detalls del pla","La recomanació es basa en els límits del catàleg i no modifica la subscripció.","Comença al teu ritme","Crea el teu compte","Registra't i inicia els 7 dies gratuïts.","Configura Vinbot","Segueix la guia de primers passos.","Prova una funció","Comprova el resultat a la teva botiga.","Comença gratis","Veure guia d’inici","Sense targeta · 0 € avui","Vols començar amb ajuda?","Consulta la documentació abans d’activar les eines."],"en":["Find your plan","Choose for your shop without signing up.","Authorised Vinted accounts","One","Two or more","Active listings","Up to 150","More than 150","What do you need?","Essentials and up to 30 AI listings per month","Advanced AI, more AI listings or analytics","Find my plan","Suggested plan","View plan details","The suggestion is based on catalogue limits and does not change your subscription.","Start at your own pace","Create your account","Sign up and start the 7-day free trial.","Set up Vinbot","Follow the getting started guide.","Try one feature","Check the results in your own shop.","Start free","View getting started guide","No card · €0 today","Need help getting started?","Read the documentation before enabling tools."],"fr":["Trouvez votre formule","Choisissez selon votre boutique, sans inscription.","Comptes Vinted autorisés","Un","Deux ou plus","Annonces actives","Jusqu’à 150","Plus de 150","De quoi avez-vous besoin ?","Fonctions essentielles et jusqu’à 30 annonces IA par mois","IA avancée, davantage d’annonces IA ou statistiques","Trouver ma formule","Formule conseillée","Voir les détails","La recommandation repose sur les limites du catalogue et ne modifie pas votre abonnement.","Commencez à votre rythme","Créez votre compte","Inscrivez-vous et démarrez l’essai de 7 jours.","Configurez Vinbot","Suivez le guide de démarrage.","Essayez une fonction","Vérifiez les résultats dans votre boutique.","Commencer gratuitement","Voir le guide de démarrage","Sans carte · 0 € aujourd’hui","Besoin d’aide pour démarrer ?","Consultez la documentation avant d’activer les outils."],"de":["Finde deinen Tarif","Wähle passend zu deinem Shop, ohne Registrierung.","Autorisierte Vinted-Konten","Eines","Zwei oder mehr","Aktive Anzeigen","Bis 150","Mehr als 150","Was brauchst du?","Grundfunktionen und bis zu 30 KI-Anzeigen pro Monat","Erweiterte KI, mehr KI-Anzeigen oder Analysen","Meinen Tarif finden","Empfohlener Tarif","Tarifdetails ansehen","Die Empfehlung basiert auf den Tarifgrenzen und ändert kein Abonnement.","Starte in deinem Tempo","Konto erstellen","Registriere dich für 7 kostenlose Tage.","Vinbot einrichten","Folge der Einführung (Englisch).","Eine Funktion testen","Prüfe die Ergebnisse in deinem Shop.","Kostenlos starten","Einführung ansehen (EN)","Ohne Karte · Heute 0 €","Brauchst du Hilfe beim Start?","Lies die Dokumentation vor der Aktivierung."],"it":["Trova il tuo piano","Scegli in base al tuo negozio, senza registrarti.","Account Vinted autorizzati","Uno","Due o più","Annunci attivi","Fino a 150","Più di 150","Di cosa hai bisogno?","Funzioni essenziali e fino a 30 annunci IA al mese","IA avanzata, più annunci IA o analisi","Trova il mio piano","Piano consigliato","Vedi dettagli del piano","Il suggerimento si basa sui limiti del catalogo e non modifica l’abbonamento.","Inizia al tuo ritmo","Crea il tuo account","Registrati e inizia i 7 giorni gratuiti.","Configura Vinbot","Segui la guida introduttiva (in inglese).","Prova una funzione","Verifica i risultati nel tuo negozio.","Inizia gratis","Vedi la guida (EN)","Senza carta · 0 € oggi","Ti serve aiuto per iniziare?","Consulta la documentazione prima di attivare gli strumenti."],"pt":["Encontra o teu plano","Escolhe conforme a tua loja, sem registo.","Contas Vinted autorizadas","Uma","Duas ou mais","Anúncios ativos","Até 150","Mais de 150","De que precisas?","Funções essenciais e até 30 anúncios IA por mês","IA avançada, mais anúncios IA ou análises","Encontrar o meu plano","Plano sugerido","Ver detalhes do plano","A sugestão baseia-se nos limites do catálogo e não altera a subscrição.","Começa ao teu ritmo","Cria a tua conta","Regista-te e inicia os 7 dias grátis.","Configura a Vinbot","Segue o guia de introdução (em inglês).","Experimenta uma função","Verifica os resultados na tua loja.","Começa grátis","Ver guia (EN)","Sem cartão · 0 € hoje","Precisas de ajuda para começar?","Consulta a documentação antes de ativar as ferramentas."]};
+function pickPlan(accounts,volume,needs){return accounts==='multiple'?'enterprise':volume==='large'||needs==='advanced'?'pro':'basic';}
+function drawPlanMatch(pageCopy,planId){
+ const result=document.querySelector('#plan-match-result');if(!result||!planId)return;const plan=pageCopy.plans.find(p=>p.id===planId);if(!plan)return;
+ const t=planMatchCopy[activeLocale],make=(tag,cls,txt)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(txt)e.textContent=txt;return e;};
+ const info=make('div','plan-match-info');info.append(make('p','plan-match-label',t[12]),make('strong','plan-match-name',plan.name),make('span','plan-match-price',(selectedBillingPeriod==='annual'?plan.annualPrice:plan.price)+' €'+(selectedBillingPeriod==='annual'?pageCopy.annual:pageCopy.monthly)),make('p','plan-match-reason',plan.description));
+ const actions=make('div','plan-match-actions');const trial=make('a','button button-primary',t[22]);trial.href=dashboardUrl;trial.dataset.conversionSource='plan_match';trial.dataset.planId=planId;trial.dataset.billing=selectedBillingPeriod;
+ const details=make('button','button button-secondary',t[13]);details.type='button';details.addEventListener('click',()=>{const target=document.querySelector('.pricing-card[data-plan-id="'+planId+'"]');if(target){target.setAttribute('tabindex','-1');target.focus({preventScroll:true});target.scrollIntoView({behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'center'});}});actions.append(trial,details);result.replaceChildren(info,actions);result.hidden=false;
+}
+function setupPlanMatch(pageCopy){
+ const t=planMatchCopy[activeLocale];document.querySelectorAll('[data-match]').forEach(e=>{e.textContent=t[Number(e.dataset.match)]||e.textContent;});
+ document.querySelectorAll('[data-start-guide]').forEach(a=>a.href=guideUrl('empezar-con-vinbot'));
+ const form=document.querySelector('#plan-match-form');if(!form)return;const get=id=>document.getElementById(id).value;
+ form.addEventListener('submit',e=>{e.preventDefault();const id=pickPlan(get('match-accounts'),get('match-volume'),get('match-needs'));renderPricing(pageCopy,id);drawPlanMatch(pageCopy,id);document.dispatchEvent(new CustomEvent('vinbot:conversion-intent',{detail:{event:'plan_recommendation',locale:activeLocale,plan:id}}));window.lucide?.createIcons();});
+ form.addEventListener('change',()=>{if(!selectedRecommendedPlan)return;selectedRecommendedPlan=null;const result=document.querySelector('#plan-match-result');result.hidden=true;result.replaceChildren();renderPricing(pageCopy,null);window.lucide?.createIcons();});
+}
+
 async function loadLanding() {
   const pageCopy = copy[activeLocale];
   applyCopy(pageCopy);
@@ -3344,6 +3362,7 @@ async function loadLanding() {
   renderLanguageSwitchers(pageCopy);
   setUpMenu(pageCopy);
   setUpPlanner(pageCopy);
+  setupPlanMatch(pageCopy);
   setUpBillingToggle(pageCopy);
   renderPricing(pageCopy);
   renderComparison(pageCopy);
