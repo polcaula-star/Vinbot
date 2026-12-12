@@ -63,13 +63,21 @@ function createVideoSlot(article, title, copy, { hero = false } = {}) {
     }
     if (videoUrl) {
       const frame = document.createElement('iframe');
-      frame.src = videoUrl;
+      // Do not contact a third party before the user explicitly chooses to load this video.
+      const consent = make('button', 'video-consent', ({es:'Cargar vídeo externo (YouTube/Vimeo)',ca:'Carrega el vídeo extern (YouTube/Vimeo)',en:'Load external video (YouTube/Vimeo)',fr:'Charger la vidéo externe (YouTube/Vimeo)'})[locale] || 'Load external video');
+      consent.type = 'button';
+      const notice = make('p', 'video-privacy-notice', ({es:'Al cargarlo, el proveedor externo recibirá datos de conexión y podrá utilizar cookies.',ca:'En carregar-lo, el proveïdor extern rebrà dades de connexió i podrà utilitzar galetes.',en:'Loading this sends connection data to the external provider, which may use cookies.',fr:'Le chargement transmet des données de connexion au fournisseur, qui peut utiliser des cookies.'})[locale]);
+      slot.append(notice, consent);
+      const originalLabel=consent.textContent;let loaded=false;
+      const removeVideo=()=>{frame.removeAttribute('src');frame.remove();loaded=false;consent.textContent=originalLabel;notice.hidden=false;};
+      consent.addEventListener('click', () => { if(loaded){removeVideo();return;} frame.src = videoUrl.replace('www.youtube.com/embed/', 'www.youtube-nocookie.com/embed/'); slot.insertBefore(frame, consent); loaded=true;notice.hidden=true;consent.textContent=({es:'Retirar permiso y ocultar vídeo',ca:'Retira el permís i amaga el vídeo',en:'Withdraw permission and hide video',fr:'Retirer l’autorisation et masquer la vidéo'})[locale]; });
+      document.addEventListener('vinbot:withdraw-media',removeVideo);
       frame.title = `${text(copy, 'video_accessible_title')}: ${title}`;
       frame.loading = hero ? 'eager' : 'lazy';
       frame.allow = 'encrypted-media; picture-in-picture; fullscreen';
       frame.allowFullscreen = true;
       frame.referrerPolicy = 'strict-origin-when-cross-origin';
-      slot.append(frame);
+      // Frame is inserted only after the video-specific consent click.
       const youtubeVideo = videoUrl.match(/^https:\/\/www\.youtube\.com\/embed\/([A-Za-z0-9_-]+)$/);
       if (youtubeVideo) {
         const youtubeLink = make('a', 'article-video-youtube-link', text(copy, 'video_youtube_link'));
@@ -191,7 +199,7 @@ function renderGuideHome(guide, copy) {
     link.append(number, iconWrap, categoryText, arrow);
     grid.append(link);
   });
-  page.append(intro, grid);
+  const searchWrap=make('section','guide-search-panel');const label=make('label','',{"es":"Buscar una guía","ca":"Cerca una guia","en":"Search guides","fr":"Rechercher un guide"}[locale]);const search=document.createElement('input');search.type='search';search.id='guide-search';search.placeholder=label.textContent;label.htmlFor=search.id;const results=make('div','guide-article-list guide-search-results');const status=make('p','guide-search-status');status.setAttribute('aria-live','polite');const published=guide.articles.filter(a=>isCompleteTranslation(a,locale));const draw=()=>{const q=search.value.trim().toLocaleLowerCase(locale);const norm=s=>s.normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').toLocaleLowerCase(locale);const hits=q?published.filter(a=>norm(a.locales[locale].title+' '+a.locales[locale].summary).includes(norm(q))):published;results.replaceChildren(...hits.map(a=>articleLink(a,copy)));status.textContent=String(hits.length)+' / '+String(published.length);grid.hidden=Boolean(q);window.lucide?.createIcons();};search.addEventListener('input',draw);searchWrap.append(label,search,status,results);page.append(intro,grid,searchWrap);draw();
   window.lucide?.createIcons();
 }
 

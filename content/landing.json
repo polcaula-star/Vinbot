@@ -47,13 +47,13 @@
   },
   "hero": {
     "eyebrow": "AUTOMATIZACIÓN PARA VENDEDORES ACTIVOS EN VINTED",
-    "title": "Menos tareas repetitivas. Más control sobre tu operativa.",
-    "description": "Vinbot reúne herramientas para preparar publicaciones, mantener tus artículos activos y configurar automatizaciones según tu forma de vender.",
-    "primary_label": "Solicitar acceso anticipado",
+    "title": "Tu negocio de Vinted, al siguiente nivel.",
+    "description": "Automatiza negociaciones, crea anuncios con IA, organiza tus envíos y controla tu actividad desde una única plataforma.",
+    "primary_label": "Probar 7 días gratis",
     "secondary_label": "Explorar funciones",
     "primary_url": "https://start.vinbot.app/",
     "secondary_url": "#guias",
-    "note": "Acceso inicial limitado para vendedores con inventario y operativa activa."
+    "note": "Sin tarjeta · 0 € hoy · Te avisamos antes de que termine la prueba"
   },
   "benefit_section": {
     "eyebrow": "EL CUELLO DE BOTELLA",
@@ -127,9 +127,9 @@
       "description": "Informa a tus compradores en cada etapa de la compra con avisos personalizables."
     },
     {
-      "tag": "PRÓXIMAMENTE",
-      "title": "Mensajes automáticos por likes",
-      "description": "Esta función estará disponible próximamente."
+      "tag": "Pro y Enterprise",
+      "title": "Ofertas a favoritos",
+      "description": "Envía mensajes u ofertas a interesados, incluida una propuesta por varios artículos."
     },
     {
       "tag": "REGLAS",
@@ -235,9 +235,9 @@
       "href": "#mensajes-automaticos"
     },
     {
-      "tag": "PRÓXIMAMENTE",
-      "title": "Mensajes automáticos por likes",
-      "description": "Esta función estará disponible próximamente.",
+      "tag": "Pro y Enterprise",
+      "title": "Ofertas a favoritos",
+      "description": "Envía mensajes u ofertas a interesados, incluida una propuesta por varios artículos.",
       "href": "#respuestas-a-likes"
     },
     {
@@ -271,7 +271,7 @@
         "Completa Sobre tu negocio si quieres que la IA use esa información en las descripciones y palabras clave; revisa y ajusta el borrador antes de publicarlo."
       ],
       "closing": "Sustituye los datos de ejemplo por los de tu tienda o deja vacíos los campos opcionales. Comprueba siempre el texto generado antes de publicar.",
-      "cta": "Solicitar acceso anticipado",
+      "cta": "Probar 7 días gratis",
       "image": "/assets/Borradores%20con%20IA%20vinbot.png",
       "image_alt": "Borradores con IA para preparar publicaciones",
       "side": "left"
@@ -288,7 +288,7 @@
         "Busca o filtra los productos y marca los que quieras renovar; Seleccionar todos y Ninguno afectan a la selección de artículos."
       ],
       "closing": "Solo se renuevan los artículos marcados y de las cuentas activadas. El límite diario se aplica por cuenta; elige una frecuencia y un límite prudentes.",
-      "cta": "Solicitar acceso anticipado",
+      "cta": "Probar 7 días gratis",
       "image": "/assets/Vinbot%20app%20Renovaci%C3%B3%20articles.png",
       "image_alt": "Herramienta de renovación de artículos",
       "side": "right"
@@ -307,22 +307,22 @@
         "Vuelve al apartado cuando quieras modificar un texto o activar o desactivar un aviso.",
         "Configura el mensaje automático que se envía cuando un comprador te comparte un producto."
       ],
-      "closing": "Activa solo los mensajes que encajen con tu forma de gestionar los pedidos. Los mensajes por likes son una función distinta y estarán disponibles próximamente.",
-      "cta": "Solicitar acceso anticipado",
+      "closing": "Agradece la compra y configura mensajes de envío y entrega.",
+      "cta": "Probar 7 días gratis",
       "image": "/assets/vinbot/mascota/vinbot-missatges.png",
       "image_alt": "Mascota de Vinbot para la guía de mensajes automáticos",
       "side": "left"
     },
     {
       "id": "respuestas-a-likes",
-      "tag": "PRÓXIMAMENTE",
-      "title": "Mensajes automáticos cuando recibes likes",
-      "text": "La automatización de mensajes al recibir likes estará disponible próximamente. Esta función todavía no se puede activar.",
+      "tag": "Pro y Enterprise",
+      "title": "Ofertas a favoritos",
+      "text": "Envía mensajes u ofertas a interesados, incluida una propuesta por varios artículos.",
       "points": [],
-      "closing": "Próximamente",
-      "cta": "Solicitar acceso anticipado",
+      "closing": "Pro y Enterprise",
+      "cta": "Probar 7 días gratis",
       "image": "/assets/Vinbot%20Vot%20me%20gusta.png",
-      "image_alt": "Vista previa de mensajes automáticos por likes",
+      "image_alt": "Ofertas a favoritos",
       "side": "left"
     },
     {
@@ -337,7 +337,7 @@
         "Revisa los cambios en la actividad de las nuevas conversaciones y negociaciones."
       ],
       "closing": "Los cambios de configuración se aplican inmediatamente a las conversaciones y negociaciones nuevas.",
-      "cta": "Solicitar acceso anticipado",
+      "cta": "Probar 7 días gratis",
       "image": "/assets/VOT%20Negociador%20vinbot.png",
       "image_alt": "Bot negociador de Vinbot",
       "side": "right"
@@ -354,7 +354,7 @@
         "Activa Enviar un mensaje con cada oferta solo si quieres que el bot escriba también al comprador cuando envía una oferta."
       ],
       "closing": "Define primero los límites: cuando configuras un máximo porcentual y otro en euros, se aplica el más restrictivo. Los cambios afectan a nuevas negociaciones.",
-      "cta": "Solicitar acceso anticipado",
+      "cta": "Probar 7 días gratis",
       "image": "/assets/Estrategia%20negociaci%C3%B3%20Vinbot.png",
       "image_alt": "Estrategia de negociación en Vinbot",
       "side": "left"
@@ -371,7 +371,7 @@
         "Utiliza el editor de lotes para registrar y modificar tus compras y revisar la rentabilidad."
       ],
       "closing": "La captura contiene artículos de demostración. En tu cuenta, revisa los datos y la cuenta del artículo antes de sincronizar o republicar.",
-      "cta": "Solicitar acceso anticipado",
+      "cta": "Probar 7 días gratis",
       "image": "/assets/inventario-vinbot-demo.png",
       "image_alt": "Inventario de Vinbot en una vista clara y ordenada",
       "side": "left"
@@ -414,11 +414,11 @@
       "image_alt": "Configuración de la estrategia de negociación"
     },
     {
-      "category": "CONVERSIÓN",
-      "title": "Mensajes automáticos por likes — Próximamente",
-      "description": "La automatización de mensajes al recibir likes estará disponible próximamente.",
+      "category": "Pro y Enterprise",
+      "title": "Ofertas a favoritos",
+      "description": "Envía mensajes u ofertas a interesados, incluida una propuesta por varios artículos.",
       "image": "/assets/Vinbot%20Vot%20me%20gusta.png",
-      "image_alt": "Vista previa de mensajes automáticos por likes"
+      "image_alt": "Ofertas a favoritos"
     },
     {
       "category": "LOTES",

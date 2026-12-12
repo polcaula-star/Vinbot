@@ -5,7 +5,7 @@
       "guide_label": "Guía",
       "language_switch": "Cambiar idioma",
       "home_label": "Inicio",
-      "access_label": "Solicitar acceso anticipado",
+      "access_label": "Probar 7 días gratis",
       "mobile_cta": "Empieza con Vinbot",
       "category_heading": "Categorías",
       "category_select": "Seleccionar categoría",
@@ -30,7 +30,7 @@
       "tip_heading": "Consejo",
       "notice_heading": "Aviso",
       "cta_title": "¿Quieres verlo en tu propia operativa?",
-      "cta_button": "Solicitar acceso anticipado",
+      "cta_button": "Probar 7 días gratis",
       "not_found_title": "Esta guía no está disponible",
       "not_found_text": "El artículo todavía no está publicado en este idioma.",
       "error_text": "No se ha podido cargar la guía. Vuelve a intentarlo más tarde.",
@@ -41,7 +41,7 @@
       "guide_label": "Guia",
       "language_switch": "Canviar idioma",
       "home_label": "Inici",
-      "access_label": "Sol·licitar accés anticipat",
+      "access_label": "Prova 7 dies gratis",
       "mobile_cta": "Comença amb Vinbot",
       "category_heading": "Categories",
       "category_select": "Selecciona una categoria",
@@ -66,7 +66,7 @@
       "tip_heading": "Consell",
       "notice_heading": "Avís",
       "cta_title": "Vols veure-ho en la teva pròpia operativa?",
-      "cta_button": "Sol·licitar accés anticipat",
+      "cta_button": "Prova 7 dies gratis",
       "not_found_title": "Aquesta guia no està disponible",
       "not_found_text": "L’article encara no està publicat en aquest idioma.",
       "error_text": "No s’ha pogut carregar la guia. Torna-ho a provar més tard.",
@@ -77,7 +77,7 @@
       "guide_label": "Guide",
       "language_switch": "Change language",
       "home_label": "Home",
-      "access_label": "Request early access",
+      "access_label": "Start your 7-day free trial",
       "mobile_cta": "Get started with Vinbot",
       "category_heading": "Categories",
       "category_select": "Choose a category",
@@ -102,7 +102,7 @@
       "tip_heading": "Tip",
       "notice_heading": "Notice",
       "cta_title": "Want to see it in your own workflow?",
-      "cta_button": "Request early access",
+      "cta_button": "Start your 7-day free trial",
       "not_found_title": "This guide is unavailable",
       "not_found_text": "This article has not been published in this language yet.",
       "error_text": "The guide could not be loaded. Please try again later.",
@@ -113,7 +113,7 @@
       "guide_label": "Guide",
       "language_switch": "Changer de langue",
       "home_label": "Accueil",
-      "access_label": "Demander un accès anticipé",
+      "access_label": "Essayer 7 jours gratuitement",
       "mobile_cta": "Commencer avec Vinbot",
       "category_heading": "Catégories",
       "category_select": "Choisir une catégorie",
@@ -138,7 +138,7 @@
       "tip_heading": "Conseil",
       "notice_heading": "À savoir",
       "cta_title": "Envie de le voir dans votre propre activité ?",
-      "cta_button": "Demander un accès anticipé",
+      "cta_button": "Essayer 7 jours gratuitement",
       "not_found_title": "Ce guide n’est pas disponible",
       "not_found_text": "Cet article n’est pas encore publié dans cette langue.",
       "error_text": "Le guide n’a pas pu être chargé. Veuillez réessayer plus tard.",
@@ -147,28 +147,28 @@
   },
   "home": {
     "es": {
-        "page_title": "Guías de Vinbot | Configura tu operativa en Vinted",
-    "eyebrow": "GUÍAS VINBOT",
-    "title": "Aprende a sacar más partido a cada función.",
-    "description": "Consulta las guías de Vinbot para configurar publicaciones, renovaciones, mensajes automáticos y negociaciones en tu cuenta de Vinted."
+      "page_title": "Guías de Vinbot | Configura tu operativa en Vinted",
+      "eyebrow": "GUÍAS VINBOT",
+      "title": "Aprende a sacar más partido a cada función.",
+      "description": "Explora las funcionalidades de Vinbot, aprende cómo utilizarlas y consulta las guías paso a paso."
     },
     "ca": {
-        "page_title": "Guies de Vinbot | Configura la teva operativa a Vinted",
+      "page_title": "Guies de Vinbot | Configura la teva operativa a Vinted",
       "eyebrow": "GUIES VINBOT",
       "title": "Aprèn a treure més partit de cada funció.",
-      "description": "Consulta les guies de Vinbot per configurar publicacions, renovacions, missatges automàtics i negociacions al teu compte de Vinted."
+      "description": "Explora les funcionalitats de Vinbot, aprèn a utilitzar-les i consulta les guies pas a pas."
     },
     "en": {
-        "page_title": "Vinbot Guides | Set up your Vinted workflow",
+      "page_title": "Vinbot Guides | Set up your Vinted workflow",
       "eyebrow": "VINBOT GUIDES",
       "title": "Get more from every feature.",
-      "description": "Use Vinbot guides to configure listings, renewals, automatic messages and negotiations in your Vinted account."
+      "description": "Explore Vinbot features and learn how to use them with step-by-step guides."
     },
     "fr": {
-        "page_title": "Guides Vinbot | Configurez votre activité sur Vinted",
+      "page_title": "Guides Vinbot | Configurez votre activité sur Vinted",
       "eyebrow": "GUIDES VINBOT",
       "title": "Tirez le meilleur parti de chaque fonctionnalité.",
-      "description": "Consultez les guides Vinbot pour configurer les annonces, renouvellements, messages automatiques et négociations dans votre compte Vinted."
+      "description": "Explorez les fonctions Vinbot et apprenez à les utiliser grâce aux guides pas à pas."
     }
   },
   "categories": [
@@ -176,70 +176,264 @@
       "id": "borradores-ia",
       "icon": "sparkles",
       "locales": {
-        "es": { "title": "Borradores con IA", "description": "Prepara títulos y descripciones para revisar antes de publicar." },
-        "ca": { "title": "Esborranys amb IA", "description": "Prepara títols i descripcions per revisar abans de publicar." },
-        "en": { "title": "AI drafts", "description": "Prepare titles and descriptions to review before publishing." },
-        "fr": { "title": "Brouillons IA", "description": "Préparez les titres et descriptions à vérifier avant publication." }
+        "es": {
+          "title": "Borradores con IA",
+          "description": "Prepara títulos y descripciones para revisar antes de publicar."
+        },
+        "ca": {
+          "title": "Esborranys amb IA",
+          "description": "Prepara títols i descripcions per revisar abans de publicar."
+        },
+        "en": {
+          "title": "AI drafts",
+          "description": "Prepare titles and descriptions to review before publishing."
+        },
+        "fr": {
+          "title": "Brouillons IA",
+          "description": "Préparez les titres et descriptions à vérifier avant publication."
+        }
       }
     },
     {
       "id": "renovacion-visibilidad",
       "icon": "refresh-cw",
       "locales": {
-        "es": { "title": "Renovación y visibilidad", "description": "Aprende a mantener tus publicaciones activas con una estrategia definida por ti." },
-        "ca": { "title": "Renovació i visibilitat", "description": "Aprèn a mantenir les publicacions actives amb una estratègia definida per tu." },
-        "en": { "title": "Renewals and visibility", "description": "Learn to keep listings active with a strategy you define." },
-        "fr": { "title": "Renouvellement et visibilité", "description": "Apprenez à garder vos annonces actives avec une stratégie définie par vous." }
+        "es": {
+          "title": "Renovación y visibilidad",
+          "description": "Aprende a mantener tus publicaciones activas con una estrategia definida por ti."
+        },
+        "ca": {
+          "title": "Renovació i visibilitat",
+          "description": "Aprèn a mantenir les publicacions actives amb una estratègia definida per tu."
+        },
+        "en": {
+          "title": "Renewals and visibility",
+          "description": "Learn to keep listings active with a strategy you define."
+        },
+        "fr": {
+          "title": "Renouvellement et visibilité",
+          "description": "Apprenez à garder vos annonces actives avec une stratégie définie par vous."
+        }
       }
     },
     {
       "id": "mensajes-automaticos",
       "icon": "messages-square",
       "locales": {
-        "es": { "title": "Mensajes automáticos", "description": "Mantén informados a tus compradores en cada etapa de la compra con avisos que puedes activar y personalizar." },
-        "ca": { "title": "Missatges automàtics", "description": "Mantén els compradors informats en cada etapa de la compra amb avisos que pots activar i personalitzar." },
-        "en": { "title": "Automatic messages", "description": "Keep buyers informed at every stage of the purchase with updates you can activate and personalise." },
-        "fr": { "title": "Messages automatiques", "description": "Tenez les acheteurs informés à chaque étape de l’achat grâce à des messages que vous pouvez activer et personnaliser." }
+        "es": {
+          "title": "Mensajes automáticos",
+          "description": "Mantén informados a tus compradores en cada etapa de la compra con avisos que puedes activar y personalizar."
+        },
+        "ca": {
+          "title": "Missatges automàtics",
+          "description": "Mantén els compradors informats en cada etapa de la compra amb avisos que pots activar i personalitzar."
+        },
+        "en": {
+          "title": "Automatic messages",
+          "description": "Keep buyers informed at every stage of the purchase with updates you can activate and personalise."
+        },
+        "fr": {
+          "title": "Messages automatiques",
+          "description": "Tenez les acheteurs informés à chaque étape de l’achat grâce à des messages que vous pouvez activer et personnaliser."
+        }
       }
     },
     {
       "id": "respuestas-likes",
       "icon": "message-circle",
       "locales": {
-        "es": { "title": "Mensajes automáticos por likes — Próximamente", "description": "La automatización de mensajes al recibir likes estará disponible próximamente." },
-        "ca": { "title": "Missatges automàtics per likes — Properament", "description": "L’automatització de missatges quan reps likes estarà disponible properament." },
-        "en": { "title": "Automatic messages for likes — Coming soon", "description": "Automatic messages when likes are received will be available soon." },
-        "fr": { "title": "Messages automatiques pour les likes — Bientôt", "description": "L’automatisation des messages lors de la réception de likes sera bientôt disponible." }
+        "es": {
+          "title": "Mensajes automáticos por likes — Próximamente",
+          "description": "La automatización de mensajes al recibir likes estará disponible próximamente."
+        },
+        "ca": {
+          "title": "Missatges automàtics per likes — Properament",
+          "description": "L’automatització de missatges quan reps likes estarà disponible properament."
+        },
+        "en": {
+          "title": "Automatic messages for likes — Coming soon",
+          "description": "Automatic messages when likes are received will be available soon."
+        },
+        "fr": {
+          "title": "Messages automatiques pour les likes — Bientôt",
+          "description": "L’automatisation des messages lors de la réception de likes sera bientôt disponible."
+        }
       }
     },
     {
       "id": "negociacion-reglas",
       "icon": "handshake",
       "locales": {
-        "es": { "title": "Negociación con reglas", "description": "Define límites, márgenes y condiciones antes de automatizar una negociación." },
-        "ca": { "title": "Negociació amb regles", "description": "Defineix límits, marges i condicions abans d’automatitzar una negociació." },
-        "en": { "title": "Rule-based negotiation", "description": "Set limits, margins and conditions before automating a negotiation." },
-        "fr": { "title": "Négociation par règles", "description": "Définissez les limites, marges et conditions avant d’automatiser une négociation." }
+        "es": {
+          "title": "Negociación con reglas",
+          "description": "Define límites, márgenes y condiciones antes de automatizar una negociación."
+        },
+        "ca": {
+          "title": "Negociació amb regles",
+          "description": "Defineix límits, marges i condicions abans d’automatitzar una negociació."
+        },
+        "en": {
+          "title": "Rule-based negotiation",
+          "description": "Set limits, margins and conditions before automating a negotiation."
+        },
+        "fr": {
+          "title": "Négociation par règles",
+          "description": "Définissez les limites, marges et conditions avant d’automatiser une négociation."
+        }
       }
     },
     {
       "id": "estrategia-negociacion",
       "icon": "sliders-horizontal",
       "locales": {
-        "es": { "title": "Estrategia de negociación", "description": "Ajusta el comportamiento de cada automatización a tu manera de vender." },
-        "ca": { "title": "Estratègia de negociació", "description": "Ajusta el comportament de cada automatització a la teva manera de vendre." },
-        "en": { "title": "Negotiation strategy", "description": "Adjust each automation to the way you sell." },
-        "fr": { "title": "Stratégie de négociation", "description": "Adaptez chaque automatisation à votre manière de vendre." }
+        "es": {
+          "title": "Estrategia de negociación",
+          "description": "Ajusta el comportamiento de cada automatización a tu manera de vender."
+        },
+        "ca": {
+          "title": "Estratègia de negociació",
+          "description": "Ajusta el comportament de cada automatització a la teva manera de vendre."
+        },
+        "en": {
+          "title": "Negotiation strategy",
+          "description": "Adjust each automation to the way you sell."
+        },
+        "fr": {
+          "title": "Stratégie de négociation",
+          "description": "Adaptez chaque automatisation à votre manière de vendre."
+        }
       }
     },
     {
       "id": "inventario-actividad",
       "icon": "package-search",
       "locales": {
-        "es": { "title": "Inventario y actividad", "description": "Ten a la vista lo que está activo, pendiente o requiere revisión." },
-        "ca": { "title": "Inventari i activitat", "description": "Tingues a la vista què està actiu, pendent o requereix revisió." },
-        "en": { "title": "Inventory and activity", "description": "See what is active, pending or needs attention." },
-        "fr": { "title": "Inventaire et activité", "description": "Repérez ce qui est actif, en attente ou à vérifier." }
+        "es": {
+          "title": "Inventario y actividad",
+          "description": "Ten a la vista lo que está activo, pendiente o requiere revisión."
+        },
+        "ca": {
+          "title": "Inventari i activitat",
+          "description": "Tingues a la vista què està actiu, pendent o requereix revisió."
+        },
+        "en": {
+          "title": "Inventory and activity",
+          "description": "See what is active, pending or needs attention."
+        },
+        "fr": {
+          "title": "Inventaire et activité",
+          "description": "Repérez ce qui est actif, en attente ou à vérifier."
+        }
+      }
+    },
+    {
+      "id": "ventas-automatizacion",
+      "icon": "handshake",
+      "locales": {
+        "es": {
+          "title": "Ventas y automatización",
+          "description": "Bot negociador · IA que responde a compradores · Ofertas a favoritos · Seguimiento de chats fríos · Atención posventa"
+        },
+        "ca": {
+          "title": "Vendes i automatització",
+          "description": "Bot negociador · IA que respon compradors · Ofertes a favorits · Seguiment de xats freds · Atenció postvenda"
+        },
+        "en": {
+          "title": "Sales and automation",
+          "description": "Negotiation bot · AI buyer replies · Offers to favourites · Cold chat follow-up · After-sales messages"
+        },
+        "fr": {
+          "title": "Ventes et automatisation",
+          "description": "Bot négociateur · IA de réponse aux acheteurs · Offres aux favoris · Relance des conversations · Messages après-vente"
+        }
+      }
+    },
+    {
+      "id": "anuncios-inventario",
+      "icon": "layers",
+      "locales": {
+        "es": {
+          "title": "Anuncios e inventario",
+          "description": "Anuncios con IA desde fotos · Republicación automática · Republicación en horas punta · Publicación de borradores · Inventario · Lotes y rentabilidad · Fotos en la nube"
+        },
+        "ca": {
+          "title": "Anuncis i inventari",
+          "description": "Anuncis amb IA des de fotos · Republicació automàtica · Republicació en hores punta · Publicació d’esborranys · Inventari · Lots i rendibilitat · Fotos al núvol"
+        },
+        "en": {
+          "title": "Listings and inventory",
+          "description": "AI listings from photos · Automatic relisting · Peak-hour relisting · Publish drafts · Inventory · Purchase lots and profitability · Cloud photo library"
+        },
+        "fr": {
+          "title": "Annonces et inventaire",
+          "description": "Annonces IA à partir de photos · Republication automatique · Republication aux heures de pointe · Publication des brouillons · Inventaire · Lots et rentabilité · Photos dans le cloud"
+        }
+      }
+    },
+    {
+      "id": "chats-envios",
+      "icon": "messages-square",
+      "locales": {
+        "es": {
+          "title": "Chats, pedidos y envíos",
+          "description": "Bandeja de chats y ofertas · Calendario de envíos · Avisos personalizados"
+        },
+        "ca": {
+          "title": "Xats, comandes i enviaments",
+          "description": "Safata de xats i ofertes · Calendari d’enviaments · Avisos personalitzats"
+        },
+        "en": {
+          "title": "Chats, orders and shipping",
+          "description": "Chats and offers inbox · Shipping calendar · Custom alerts"
+        },
+        "fr": {
+          "title": "Chats, commandes et envois",
+          "description": "Boîte de chats et offres · Calendrier des envois · Alertes personnalisées"
+        }
+      }
+    },
+    {
+      "id": "gestion-negocio",
+      "icon": "chart-no-axes-combined",
+      "locales": {
+        "es": {
+          "title": "Gestión del negocio",
+          "description": "Analíticas y objetivos · Contabilidad · Seguidores · Asistente integrado · Gestión multicuenta · Mover anuncios entre cuentas · Satisfacción de compradores (beta)"
+        },
+        "ca": {
+          "title": "Gestió del negoci",
+          "description": "Analítiques i objectius · Comptabilitat · Seguidors · Assistent integrat · Gestió multicomptes · Mou anuncis entre comptes · Satisfacció de compradors (beta)"
+        },
+        "en": {
+          "title": "Business management",
+          "description": "Analytics and goals · Accounting · Followers · Built-in assistant · Multi-account management · Move listings between accounts · Buyer satisfaction (beta)"
+        },
+        "fr": {
+          "title": "Gestion de l’activité",
+          "description": "Analyses et objectifs · Comptabilité · Abonnés · Assistant intégré · Gestion multicomptes · Transfert d’annonces · Satisfaction des acheteurs (bêta)"
+        }
+      }
+    },
+    {
+      "id": "control-privacidad",
+      "icon": "shield-check",
+      "locales": {
+        "es": {
+          "title": "Control y privacidad",
+          "description": "Modo privado · Desde el móvil"
+        },
+        "ca": {
+          "title": "Control i privacitat",
+          "description": "Mode privat · Des del mòbil"
+        },
+        "en": {
+          "title": "Control and privacy",
+          "description": "Private mode · Mobile access"
+        },
+        "fr": {
+          "title": "Contrôle et confidentialité",
+          "description": "Mode privé · Accès mobile"
+        }
       }
     }
   ],
@@ -248,15 +442,45 @@
     "category": "",
     "status": "draft",
     "video_url": "",
-    "video_url_by_locale": { "es": "", "ca": "", "en": "", "fr": "" },
+    "video_url_by_locale": {
+      "es": "",
+      "ca": "",
+      "en": "",
+      "fr": ""
+    },
     "date": null,
     "reading_time_minutes": null,
-    "image_by_locale": { "es": "", "ca": "", "en": "", "fr": "" },
+    "image_by_locale": {
+      "es": "",
+      "ca": "",
+      "en": "",
+      "fr": ""
+    },
     "locales": {
-      "es": { "title": "", "summary": "", "introduction": "", "steps": [] },
-      "ca": { "title": "", "summary": "", "introduction": "", "steps": [] },
-      "en": { "title": "", "summary": "", "introduction": "", "steps": [] },
-      "fr": { "title": "", "summary": "", "introduction": "", "steps": [] }
+      "es": {
+        "title": "",
+        "summary": "",
+        "introduction": "",
+        "steps": []
+      },
+      "ca": {
+        "title": "",
+        "summary": "",
+        "introduction": "",
+        "steps": []
+      },
+      "en": {
+        "title": "",
+        "summary": "",
+        "introduction": "",
+        "steps": []
+      },
+      "fr": {
+        "title": "",
+        "summary": "",
+        "introduction": "",
+        "steps": []
+      }
     },
     "related": []
   },
@@ -272,11 +496,26 @@
           "summary": "Conoce el recorrido básico de Vinbot: preparar un artículo, revisar un borrador y elegir qué herramientas quieres activar.",
           "introduction": "Puedes empezar con un artículo y decidir paso a paso qué parte de tu operativa quieres organizar con Vinbot.",
           "steps": [
-            { "title": "Accede a Vinbot", "body": "Entra en tu panel para tener una visión ordenada de tu operativa." },
-            { "title": "Añade la información esencial de un artículo", "body": "Sube las fotografías y completa los datos básicos que necesitas para preparar una publicación." },
-            { "title": "Revisa el borrador", "body": "Vinbot puede ayudarte a estructurar el título y la descripción. Antes de la primera publicación, tú revisas y decides el resultado." },
-            { "title": "Configura solo las herramientas que necesitas", "body": "Puedes organizar renovaciones y reglas de negociación según tu forma de vender. Los mensajes automáticos por likes estarán disponibles próximamente." },
-            { "title": "Consulta la actividad desde tu panel", "body": "Revisa inventario, artículos activos, borradores y tareas pendientes desde una misma operativa." }
+            {
+              "title": "Accede a Vinbot",
+              "body": "Entra en tu panel para tener una visión ordenada de tu operativa."
+            },
+            {
+              "title": "Añade la información esencial de un artículo",
+              "body": "Sube las fotografías y completa los datos básicos que necesitas para preparar una publicación."
+            },
+            {
+              "title": "Revisa el borrador",
+              "body": "Vinbot puede ayudarte a estructurar el título y la descripción. Antes de la primera publicación, tú revisas y decides el resultado."
+            },
+            {
+              "title": "Configura solo las herramientas que necesitas",
+              "body": "Puedes organizar renovaciones y reglas de negociación según tu forma de vender. Los mensajes automáticos por likes estarán disponibles próximamente."
+            },
+            {
+              "title": "Consulta la actividad desde tu panel",
+              "body": "Revisa inventario, artículos activos, borradores y tareas pendientes desde una misma operativa."
+            }
           ],
           "cta_title": "¿Quieres verlo en tu propia operativa?"
         },
@@ -285,11 +524,26 @@
           "summary": "Descobreix el recorregut bàsic de Vinbot: prepara un article, revisa un esborrany i tria quines eines vols activar.",
           "introduction": "Pots començar amb un article i decidir pas a pas quina part de la teva operativa vols organitzar amb Vinbot.",
           "steps": [
-            { "title": "Accedeix a Vinbot", "body": "Entra al teu tauler per tenir una visió ordenada de la teva operativa." },
-            { "title": "Afegeix la informació essencial d’un article", "body": "Puja les fotografies i completa les dades bàsiques que necessites per preparar una publicació." },
-            { "title": "Revisa l’esborrany", "body": "Vinbot et pot ajudar a estructurar el títol i la descripció. Abans de la primera publicació, tu revises i decideixes el resultat." },
-            { "title": "Configura només les eines que necessites", "body": "Pots organitzar renovacions i regles de negociació segons la teva manera de vendre. Els missatges automàtics per likes estaran disponibles properament." },
-            { "title": "Consulta l’activitat des del teu tauler", "body": "Revisa l’inventari, els articles actius, els esborranys i les tasques pendents des d’una mateixa operativa." }
+            {
+              "title": "Accedeix a Vinbot",
+              "body": "Entra al teu tauler per tenir una visió ordenada de la teva operativa."
+            },
+            {
+              "title": "Afegeix la informació essencial d’un article",
+              "body": "Puja les fotografies i completa les dades bàsiques que necessites per preparar una publicació."
+            },
+            {
+              "title": "Revisa l’esborrany",
+              "body": "Vinbot et pot ajudar a estructurar el títol i la descripció. Abans de la primera publicació, tu revises i decideixes el resultat."
+            },
+            {
+              "title": "Configura només les eines que necessites",
+              "body": "Pots organitzar renovacions i regles de negociació segons la teva manera de vendre. Els missatges automàtics per likes estaran disponibles properament."
+            },
+            {
+              "title": "Consulta l’activitat des del teu tauler",
+              "body": "Revisa l’inventari, els articles actius, els esborranys i les tasques pendents des d’una mateixa operativa."
+            }
           ],
           "cta_title": "Vols veure-ho en la teva pròpia operativa?"
         },
@@ -298,11 +552,26 @@
           "summary": "Learn the basic Vinbot workflow: prepare an item, review a draft and choose which tools you want to activate.",
           "introduction": "Start with one item and decide step by step which parts of your workflow you want to organise with Vinbot.",
           "steps": [
-            { "title": "Sign in to Vinbot", "body": "Open your dashboard for an organised view of your workflow." },
-            { "title": "Add the essential details for an item", "body": "Upload photos and complete the basic details you need to prepare a listing." },
-            { "title": "Review the draft", "body": "Vinbot can help structure the title and description. You review the result and decide what to publish." },
-            { "title": "Set up only the tools you need", "body": "Organise renewals and negotiation rules to match the way you sell. Automatic messages for likes will be available soon." },
-            { "title": "Check activity from your dashboard", "body": "Review inventory, active items, drafts and pending tasks in one workflow." }
+            {
+              "title": "Sign in to Vinbot",
+              "body": "Open your dashboard for an organised view of your workflow."
+            },
+            {
+              "title": "Add the essential details for an item",
+              "body": "Upload photos and complete the basic details you need to prepare a listing."
+            },
+            {
+              "title": "Review the draft",
+              "body": "Vinbot can help structure the title and description. You review the result and decide what to publish."
+            },
+            {
+              "title": "Set up only the tools you need",
+              "body": "Organise renewals and negotiation rules to match the way you sell. Automatic messages for likes will be available soon."
+            },
+            {
+              "title": "Check activity from your dashboard",
+              "body": "Review inventory, active items, drafts and pending tasks in one workflow."
+            }
           ],
           "cta_title": "Want to see it in your own workflow?"
         },
@@ -311,11 +580,26 @@
           "summary": "Découvrez le parcours de base dans Vinbot : préparer un article, vérifier un brouillon et choisir les outils à activer.",
           "introduction": "Commencez par un article et décidez étape par étape quelles parties de votre activité vous souhaitez organiser avec Vinbot.",
           "steps": [
-            { "title": "Accédez à Vinbot", "body": "Ouvrez votre tableau de bord pour avoir une vue organisée de votre activité." },
-            { "title": "Ajoutez les informations essentielles d’un article", "body": "Ajoutez les photos et renseignez les informations de base nécessaires à la préparation d’une annonce." },
-            { "title": "Vérifiez le brouillon", "body": "Vinbot peut vous aider à structurer le titre et la description. Vous vérifiez le résultat et décidez quoi publier." },
-            { "title": "Configurez uniquement les outils dont vous avez besoin", "body": "Organisez les renouvellements et les règles de négociation selon votre manière de vendre. Les messages automatiques pour les likes seront bientôt disponibles." },
-            { "title": "Consultez l’activité depuis votre tableau de bord", "body": "Vérifiez l’inventaire, les articles actifs, les brouillons et les tâches en attente dans une même activité." }
+            {
+              "title": "Accédez à Vinbot",
+              "body": "Ouvrez votre tableau de bord pour avoir une vue organisée de votre activité."
+            },
+            {
+              "title": "Ajoutez les informations essentielles d’un article",
+              "body": "Ajoutez les photos et renseignez les informations de base nécessaires à la préparation d’une annonce."
+            },
+            {
+              "title": "Vérifiez le brouillon",
+              "body": "Vinbot peut vous aider à structurer le titre et la description. Vous vérifiez le résultat et décidez quoi publier."
+            },
+            {
+              "title": "Configurez uniquement les outils dont vous avez besoin",
+              "body": "Organisez les renouvellements et les règles de négociation selon votre manière de vendre. Les messages automatiques pour les likes seront bientôt disponibles."
+            },
+            {
+              "title": "Consultez l’activité depuis votre tableau de bord",
+              "body": "Vérifiez l’inventaire, les articles actifs, les brouillons et les tâches en attente dans une même activité."
+            }
           ],
           "cta_title": "Envie de le voir dans votre propre activité ?"
         }
@@ -339,12 +623,30 @@
           "summary": "Mantén informados a tus compradores con mensajes automáticos en cada etapa de la compra. Activa los avisos que necesites y personaliza los textos con tu propio estilo.",
           "introduction": "Los mensajes de evento te permiten mantener informados a tus compradores durante la compra y después de ella. Elige qué avisos enviar y adapta cada texto a la voz de tu tienda.",
           "steps": [
-            { "title": "Accede a Mensajes de evento", "body": "En Vinbot, abre Configuración y entra en el apartado Mensajes de evento para ver los avisos disponibles." },
-            { "title": "Activa los mensajes que quieras enviar", "body": "Marca la casilla de cada aviso que quieras activar. Puedes habilitar solo los mensajes que encajen con tu forma de gestionar los pedidos." },
-            { "title": "Personaliza el texto", "body": "Pulsa el icono del lápiz junto al mensaje que quieras editar, escribe el texto con tu propio estilo y guarda los cambios." },
-            { "title": "Elige los avisos para cada etapa", "body": "Configura los mensajes de compra y envío; reservas y retrasos; incidencias de pedidos; devoluciones y reembolsos; ofertas; y valoraciones." },
-            { "title": "Revisa el resumen de mensajes activados", "body": "Comprueba el resumen para confirmar qué avisos están activos y revisar los textos que recibirán tus compradores." },
-            { "title": "Vuelve a modificarlos cuando lo necesites", "body": "Regresa a Mensajes de evento para cambiar los textos o activar y desactivar avisos cuando cambie tu operativa." }
+            {
+              "title": "Accede a Mensajes de evento",
+              "body": "En Vinbot, abre Configuración y entra en el apartado Mensajes de evento para ver los avisos disponibles."
+            },
+            {
+              "title": "Activa los mensajes que quieras enviar",
+              "body": "Marca la casilla de cada aviso que quieras activar. Puedes habilitar solo los mensajes que encajen con tu forma de gestionar los pedidos."
+            },
+            {
+              "title": "Personaliza el texto",
+              "body": "Pulsa el icono del lápiz junto al mensaje que quieras editar, escribe el texto con tu propio estilo y guarda los cambios."
+            },
+            {
+              "title": "Elige los avisos para cada etapa",
+              "body": "Configura los mensajes de compra y envío; reservas y retrasos; incidencias de pedidos; devoluciones y reembolsos; ofertas; y valoraciones."
+            },
+            {
+              "title": "Revisa el resumen de mensajes activados",
+              "body": "Comprueba el resumen para confirmar qué avisos están activos y revisar los textos que recibirán tus compradores."
+            },
+            {
+              "title": "Vuelve a modificarlos cuando lo necesites",
+              "body": "Regresa a Mensajes de evento para cambiar los textos o activar y desactivar avisos cuando cambie tu operativa."
+            }
           ],
           "cta_title": "¿Quieres mantener informados a tus compradores?"
         },
@@ -353,12 +655,30 @@
           "summary": "Mantén els teus compradors informats amb missatges automàtics en cada etapa de la compra. Activa els avisos que necessitis i personalitza els textos amb el teu estil.",
           "introduction": "Els missatges d’esdeveniment et permeten mantenir els compradors informats durant la compra i després. Tria quins avisos vols enviar i adapta cada text a la veu de la teva botiga.",
           "steps": [
-            { "title": "Accedeix a Missatges d’esdeveniment", "body": "A Vinbot, obre Configuració i entra a l’apartat Missatges d’esdeveniment per veure els avisos disponibles." },
-            { "title": "Activa els missatges que vulguis enviar", "body": "Marca la casella de cada avís que vulguis activar. Pots habilitar només els missatges que s’adaptin a la teva manera de gestionar les comandes." },
-            { "title": "Personalitza el text", "body": "Prem la icona del llapis al costat del missatge que vulguis editar, escriu el text amb el teu estil i desa els canvis." },
-            { "title": "Tria els avisos per a cada etapa", "body": "Configura els missatges de compra i enviament; reserves i retards; incidències de comandes; devolucions i reemborsaments; ofertes, i valoracions." },
-            { "title": "Revisa el resum dels missatges activats", "body": "Comprova el resum per confirmar quins avisos estan actius i revisar els textos que rebran els compradors." },
-            { "title": "Torna a modificar-los quan calgui", "body": "Torna a Missatges d’esdeveniment per canviar els textos o activar i desactivar avisos quan canviï la teva operativa." }
+            {
+              "title": "Accedeix a Missatges d’esdeveniment",
+              "body": "A Vinbot, obre Configuració i entra a l’apartat Missatges d’esdeveniment per veure els avisos disponibles."
+            },
+            {
+              "title": "Activa els missatges que vulguis enviar",
+              "body": "Marca la casella de cada avís que vulguis activar. Pots habilitar només els missatges que s’adaptin a la teva manera de gestionar les comandes."
+            },
+            {
+              "title": "Personalitza el text",
+              "body": "Prem la icona del llapis al costat del missatge que vulguis editar, escriu el text amb el teu estil i desa els canvis."
+            },
+            {
+              "title": "Tria els avisos per a cada etapa",
+              "body": "Configura els missatges de compra i enviament; reserves i retards; incidències de comandes; devolucions i reemborsaments; ofertes, i valoracions."
+            },
+            {
+              "title": "Revisa el resum dels missatges activats",
+              "body": "Comprova el resum per confirmar quins avisos estan actius i revisar els textos que rebran els compradors."
+            },
+            {
+              "title": "Torna a modificar-los quan calgui",
+              "body": "Torna a Missatges d’esdeveniment per canviar els textos o activar i desactivar avisos quan canviï la teva operativa."
+            }
           ],
           "cta_title": "Vols mantenir els compradors informats?"
         },
@@ -367,12 +687,30 @@
           "summary": "Keep buyers informed with automatic messages at every stage of the purchase. Activate the updates you need and customise the wording in your own style.",
           "introduction": "Event messages keep buyers informed during and after a purchase. Choose which updates to send and tailor each message to your shop’s voice.",
           "steps": [
-            { "title": "Open Event messages", "body": "In Vinbot, open Settings and go to Event messages to see the available updates." },
-            { "title": "Activate the messages you want to send", "body": "Tick the checkbox next to each update you want to enable. You can activate only the messages that suit the way you manage orders." },
-            { "title": "Customise the wording", "body": "Click the pencil icon next to the message you want to edit, write it in your own style and save your changes." },
-            { "title": "Choose updates for each stage", "body": "Configure messages for purchases and shipping; reservations and delays; order issues; returns and refunds; offers; and ratings." },
-            { "title": "Review the active-message summary", "body": "Check the summary to confirm which updates are active and review the messages your buyers will receive." },
-            { "title": "Edit them again whenever needed", "body": "Return to Event messages to update the wording or turn notifications on and off as your workflow changes." }
+            {
+              "title": "Open Event messages",
+              "body": "In Vinbot, open Settings and go to Event messages to see the available updates."
+            },
+            {
+              "title": "Activate the messages you want to send",
+              "body": "Tick the checkbox next to each update you want to enable. You can activate only the messages that suit the way you manage orders."
+            },
+            {
+              "title": "Customise the wording",
+              "body": "Click the pencil icon next to the message you want to edit, write it in your own style and save your changes."
+            },
+            {
+              "title": "Choose updates for each stage",
+              "body": "Configure messages for purchases and shipping; reservations and delays; order issues; returns and refunds; offers; and ratings."
+            },
+            {
+              "title": "Review the active-message summary",
+              "body": "Check the summary to confirm which updates are active and review the messages your buyers will receive."
+            },
+            {
+              "title": "Edit them again whenever needed",
+              "body": "Return to Event messages to update the wording or turn notifications on and off as your workflow changes."
+            }
           ],
           "cta_title": "Want to keep your buyers informed?"
         },
@@ -381,27 +719,2912 @@
           "summary": "Tenez vos acheteurs informés à chaque étape de l’achat grâce à des messages automatiques. Activez les notifications utiles et personnalisez les textes à votre façon.",
           "introduction": "Les messages d’événement tiennent vos acheteurs informés pendant et après l’achat. Choisissez les notifications à envoyer et adaptez chaque texte au ton de votre boutique.",
           "steps": [
-            { "title": "Accédez aux messages d’événement", "body": "Dans Vinbot, ouvrez les Paramètres et accédez à la rubrique Messages d’événement pour voir les notifications disponibles." },
-            { "title": "Activez les messages à envoyer", "body": "Cochez la case de chaque notification que vous souhaitez activer. Vous pouvez choisir uniquement les messages adaptés à votre gestion des commandes." },
-            { "title": "Personnalisez le texte", "body": "Cliquez sur l’icône du crayon à côté du message à modifier, rédigez-le à votre façon et enregistrez vos changements." },
-            { "title": "Choisissez les notifications pour chaque étape", "body": "Configurez les messages d’achat et d’expédition ; de réservation et de retard ; de problème de commande ; de retour et de remboursement ; d’offre ; et d’évaluation." },
-            { "title": "Vérifiez le récapitulatif des messages activés", "body": "Consultez le récapitulatif pour confirmer les notifications actives et relire les textes que vos acheteurs recevront." },
-            { "title": "Modifiez-les à nouveau si nécessaire", "body": "Revenez aux Messages d’événement pour modifier les textes ou activer et désactiver les notifications selon l’évolution de votre activité." }
+            {
+              "title": "Accédez aux messages d’événement",
+              "body": "Dans Vinbot, ouvrez les Paramètres et accédez à la rubrique Messages d’événement pour voir les notifications disponibles."
+            },
+            {
+              "title": "Activez les messages à envoyer",
+              "body": "Cochez la case de chaque notification que vous souhaitez activer. Vous pouvez choisir uniquement les messages adaptés à votre gestion des commandes."
+            },
+            {
+              "title": "Personnalisez le texte",
+              "body": "Cliquez sur l’icône du crayon à côté du message à modifier, rédigez-le à votre façon et enregistrez vos changements."
+            },
+            {
+              "title": "Choisissez les notifications pour chaque étape",
+              "body": "Configurez les messages d’achat et d’expédition ; de réservation et de retard ; de problème de commande ; de retour et de remboursement ; d’offre ; et d’évaluation."
+            },
+            {
+              "title": "Vérifiez le récapitulatif des messages activés",
+              "body": "Consultez le récapitulatif pour confirmer les notifications actives et relire les textes que vos acheteurs recevront."
+            },
+            {
+              "title": "Modifiez-les à nouveau si nécessaire",
+              "body": "Revenez aux Messages d’événement pour modifier les textes ou activer et désactiver les notifications selon l’évolution de votre activité."
+            }
           ],
           "cta_title": "Envie de tenir vos acheteurs informés ?"
         }
       }
     },
-    { "slug": "preparar-tu-primera-operativa", "category": "borradores-ia", "status": "draft", "locales": { "es": { "title": "Cómo preparar tu primera operativa", "summary": "", "introduction": "", "steps": [] }, "ca": { "title": "", "summary": "", "introduction": "", "steps": [] }, "en": { "title": "", "summary": "", "introduction": "", "steps": [] }, "fr": { "title": "", "summary": "", "introduction": "", "steps": [] } } },
-    { "slug": "crear-borrador-con-ia", "category": "borradores-ia", "status": "draft", "locales": { "es": { "title": "Cómo crear un borrador con IA", "summary": "", "introduction": "", "steps": [] }, "ca": { "title": "", "summary": "", "introduction": "", "steps": [] }, "en": { "title": "", "summary": "", "introduction": "", "steps": [] }, "fr": { "title": "", "summary": "", "introduction": "", "steps": [] } } },
-    { "slug": "revisar-titulo-descripcion", "category": "borradores-ia", "status": "draft", "locales": { "es": { "title": "Cómo revisar un título y una descripción antes de publicar", "summary": "", "introduction": "", "steps": [] }, "ca": { "title": "", "summary": "", "introduction": "", "steps": [] }, "en": { "title": "", "summary": "", "introduction": "", "steps": [] }, "fr": { "title": "", "summary": "", "introduction": "", "steps": [] } } },
-    { "slug": "organizar-renovaciones", "category": "renovacion-visibilidad", "status": "draft", "locales": { "es": { "title": "Cómo organizar las renovaciones de artículos", "summary": "", "introduction": "", "steps": [] }, "ca": { "title": "", "summary": "", "introduction": "", "steps": [] }, "en": { "title": "", "summary": "", "introduction": "", "steps": [] }, "fr": { "title": "", "summary": "", "introduction": "", "steps": [] } } },
-    { "slug": "configurar-respuestas-likes", "category": "respuestas-likes", "status": "draft", "locales": { "es": { "title": "Cómo configurar respuestas a likes", "summary": "", "introduction": "", "steps": [] }, "ca": { "title": "", "summary": "", "introduction": "", "steps": [] }, "en": { "title": "", "summary": "", "introduction": "", "steps": [] }, "fr": { "title": "", "summary": "", "introduction": "", "steps": [] } } },
-    { "slug": "crear-estrategia-negociacion", "category": "estrategia-negociacion", "status": "draft", "locales": { "es": { "title": "Cómo crear una estrategia de negociación", "summary": "", "introduction": "", "steps": [] }, "ca": { "title": "", "summary": "", "introduction": "", "steps": [] }, "en": { "title": "", "summary": "", "introduction": "", "steps": [] }, "fr": { "title": "", "summary": "", "introduction": "", "steps": [] } } },
-    { "slug": "funciona-negociador-vinbot", "category": "negociacion-reglas", "status": "draft", "locales": { "es": { "title": "Cómo funciona el negociador Vinbot", "summary": "", "introduction": "", "steps": [] }, "ca": { "title": "", "summary": "", "introduction": "", "steps": [] }, "en": { "title": "", "summary": "", "introduction": "", "steps": [] }, "fr": { "title": "", "summary": "", "introduction": "", "steps": [] } } },
-    { "slug": "revisar-inventario-publicaciones", "category": "inventario-actividad", "status": "draft", "locales": { "es": { "title": "Cómo revisar tu inventario y publicaciones", "summary": "", "introduction": "", "steps": [] }, "ca": { "title": "", "summary": "", "introduction": "", "steps": [] }, "en": { "title": "", "summary": "", "introduction": "", "steps": [] }, "fr": { "title": "", "summary": "", "introduction": "", "steps": [] } } },
-    { "slug": "estados-articulos", "category": "inventario-actividad", "status": "draft", "locales": { "es": { "title": "Qué significan los estados de tus artículos", "summary": "", "introduction": "", "steps": [] }, "ca": { "title": "", "summary": "", "introduction": "", "steps": [] }, "en": { "title": "", "summary": "", "introduction": "", "steps": [] }, "fr": { "title": "", "summary": "", "introduction": "", "steps": [] } } },
-    { "slug": "preguntas-frecuentes-vinbot", "category": "ayuda-y-preguntas", "status": "draft", "locales": { "es": { "title": "Preguntas frecuentes sobre Vinbot", "summary": "", "introduction": "", "steps": [] }, "ca": { "title": "", "summary": "", "introduction": "", "steps": [] }, "en": { "title": "", "summary": "", "introduction": "", "steps": [] }, "fr": { "title": "", "summary": "", "introduction": "", "steps": [] } } },
-    { "slug": "reportar-incidencia", "category": "ayuda-y-preguntas", "status": "draft", "locales": { "es": { "title": "Cómo reportar una incidencia", "summary": "", "introduction": "", "steps": [] }, "ca": { "title": "", "summary": "", "introduction": "", "steps": [] }, "en": { "title": "", "summary": "", "introduction": "", "steps": [] }, "fr": { "title": "", "summary": "", "introduction": "", "steps": [] } } }
+    {
+      "slug": "preparar-tu-primera-operativa",
+      "category": "borradores-ia",
+      "status": "draft",
+      "locales": {
+        "es": {
+          "title": "Cómo preparar tu primera operativa",
+          "summary": "",
+          "introduction": "",
+          "steps": []
+        },
+        "ca": {
+          "title": "",
+          "summary": "",
+          "introduction": "",
+          "steps": []
+        },
+        "en": {
+          "title": "",
+          "summary": "",
+          "introduction": "",
+          "steps": []
+        },
+        "fr": {
+          "title": "",
+          "summary": "",
+          "introduction": "",
+          "steps": []
+        }
+      }
+    },
+    {
+      "slug": "crear-borrador-con-ia",
+      "category": "borradores-ia",
+      "status": "draft",
+      "locales": {
+        "es": {
+          "title": "Cómo crear un borrador con IA",
+          "summary": "",
+          "introduction": "",
+          "steps": []
+        },
+        "ca": {
+          "title": "",
+          "summary": "",
+          "introduction": "",
+          "steps": []
+        },
+        "en": {
+          "title": "",
+          "summary": "",
+          "introduction": "",
+          "steps": []
+        },
+        "fr": {
+          "title": "",
+          "summary": "",
+          "introduction": "",
+          "steps": []
+        }
+      }
+    },
+    {
+      "slug": "revisar-titulo-descripcion",
+      "category": "borradores-ia",
+      "status": "draft",
+      "locales": {
+        "es": {
+          "title": "Cómo revisar un título y una descripción antes de publicar",
+          "summary": "",
+          "introduction": "",
+          "steps": []
+        },
+        "ca": {
+          "title": "",
+          "summary": "",
+          "introduction": "",
+          "steps": []
+        },
+        "en": {
+          "title": "",
+          "summary": "",
+          "introduction": "",
+          "steps": []
+        },
+        "fr": {
+          "title": "",
+          "summary": "",
+          "introduction": "",
+          "steps": []
+        }
+      }
+    },
+    {
+      "slug": "organizar-renovaciones",
+      "category": "renovacion-visibilidad",
+      "status": "draft",
+      "locales": {
+        "es": {
+          "title": "Cómo organizar las renovaciones de artículos",
+          "summary": "",
+          "introduction": "",
+          "steps": []
+        },
+        "ca": {
+          "title": "",
+          "summary": "",
+          "introduction": "",
+          "steps": []
+        },
+        "en": {
+          "title": "",
+          "summary": "",
+          "introduction": "",
+          "steps": []
+        },
+        "fr": {
+          "title": "",
+          "summary": "",
+          "introduction": "",
+          "steps": []
+        }
+      }
+    },
+    {
+      "slug": "configurar-respuestas-likes",
+      "category": "respuestas-likes",
+      "status": "draft",
+      "locales": {
+        "es": {
+          "title": "Cómo configurar respuestas a likes",
+          "summary": "",
+          "introduction": "",
+          "steps": []
+        },
+        "ca": {
+          "title": "",
+          "summary": "",
+          "introduction": "",
+          "steps": []
+        },
+        "en": {
+          "title": "",
+          "summary": "",
+          "introduction": "",
+          "steps": []
+        },
+        "fr": {
+          "title": "",
+          "summary": "",
+          "introduction": "",
+          "steps": []
+        }
+      }
+    },
+    {
+      "slug": "crear-estrategia-negociacion",
+      "category": "estrategia-negociacion",
+      "status": "draft",
+      "locales": {
+        "es": {
+          "title": "Cómo crear una estrategia de negociación",
+          "summary": "",
+          "introduction": "",
+          "steps": []
+        },
+        "ca": {
+          "title": "",
+          "summary": "",
+          "introduction": "",
+          "steps": []
+        },
+        "en": {
+          "title": "",
+          "summary": "",
+          "introduction": "",
+          "steps": []
+        },
+        "fr": {
+          "title": "",
+          "summary": "",
+          "introduction": "",
+          "steps": []
+        }
+      }
+    },
+    {
+      "slug": "funciona-negociador-vinbot",
+      "category": "negociacion-reglas",
+      "status": "draft",
+      "locales": {
+        "es": {
+          "title": "Cómo funciona el negociador Vinbot",
+          "summary": "",
+          "introduction": "",
+          "steps": []
+        },
+        "ca": {
+          "title": "",
+          "summary": "",
+          "introduction": "",
+          "steps": []
+        },
+        "en": {
+          "title": "",
+          "summary": "",
+          "introduction": "",
+          "steps": []
+        },
+        "fr": {
+          "title": "",
+          "summary": "",
+          "introduction": "",
+          "steps": []
+        }
+      }
+    },
+    {
+      "slug": "revisar-inventario-publicaciones",
+      "category": "inventario-actividad",
+      "status": "draft",
+      "locales": {
+        "es": {
+          "title": "Cómo revisar tu inventario y publicaciones",
+          "summary": "",
+          "introduction": "",
+          "steps": []
+        },
+        "ca": {
+          "title": "",
+          "summary": "",
+          "introduction": "",
+          "steps": []
+        },
+        "en": {
+          "title": "",
+          "summary": "",
+          "introduction": "",
+          "steps": []
+        },
+        "fr": {
+          "title": "",
+          "summary": "",
+          "introduction": "",
+          "steps": []
+        }
+      }
+    },
+    {
+      "slug": "estados-articulos",
+      "category": "inventario-actividad",
+      "status": "draft",
+      "locales": {
+        "es": {
+          "title": "Qué significan los estados de tus artículos",
+          "summary": "",
+          "introduction": "",
+          "steps": []
+        },
+        "ca": {
+          "title": "",
+          "summary": "",
+          "introduction": "",
+          "steps": []
+        },
+        "en": {
+          "title": "",
+          "summary": "",
+          "introduction": "",
+          "steps": []
+        },
+        "fr": {
+          "title": "",
+          "summary": "",
+          "introduction": "",
+          "steps": []
+        }
+      }
+    },
+    {
+      "slug": "preguntas-frecuentes-vinbot",
+      "category": "ayuda-y-preguntas",
+      "status": "draft",
+      "locales": {
+        "es": {
+          "title": "Preguntas frecuentes sobre Vinbot",
+          "summary": "",
+          "introduction": "",
+          "steps": []
+        },
+        "ca": {
+          "title": "",
+          "summary": "",
+          "introduction": "",
+          "steps": []
+        },
+        "en": {
+          "title": "",
+          "summary": "",
+          "introduction": "",
+          "steps": []
+        },
+        "fr": {
+          "title": "",
+          "summary": "",
+          "introduction": "",
+          "steps": []
+        }
+      }
+    },
+    {
+      "slug": "reportar-incidencia",
+      "category": "ayuda-y-preguntas",
+      "status": "draft",
+      "locales": {
+        "es": {
+          "title": "Cómo reportar una incidencia",
+          "summary": "",
+          "introduction": "",
+          "steps": []
+        },
+        "ca": {
+          "title": "",
+          "summary": "",
+          "introduction": "",
+          "steps": []
+        },
+        "en": {
+          "title": "",
+          "summary": "",
+          "introduction": "",
+          "steps": []
+        },
+        "fr": {
+          "title": "",
+          "summary": "",
+          "introduction": "",
+          "steps": []
+        }
+      }
+    },
+    {
+      "slug": "bot-negociador",
+      "category": "ventas-automatizacion",
+      "status": "published",
+      "related": [
+        "ia-respuestas",
+        "ofertas-favoritos",
+        "seguimiento-chats"
+      ],
+      "locales": {
+        "es": {
+          "title": "Bot negociador",
+          "summary": "Acepta ofertas que cumplen tus reglas y contraoferta sin bajar de tu mínimo.",
+          "introduction": "Acepta ofertas que cumplen tus reglas y contraoferta sin bajar de tu mínimo. Disponibilidad: Todos los planes.",
+          "steps": [
+            {
+              "title": "Preparar",
+              "body": "Define el precio mínimo y los márgenes que aceptarías."
+            },
+            {
+              "title": "Configurar o revisar",
+              "body": "Comprueba que las contraofertas respetan esos límites."
+            },
+            {
+              "title": "Comprobar el resultado",
+              "body": "Revisa las negociaciones y ajusta las reglas según el resultado."
+            }
+          ],
+          "notice": {
+            "text": "Guía funcional basada en el catálogo actual. Los nombres de los controles pueden variar según la versión de la aplicación."
+          },
+          "screenshots": [
+            {
+              "src": "/assets/vinbot/screenshots/04-negociador.png",
+              "alt": "Bot negociador"
+            }
+          ]
+        },
+        "ca": {
+          "title": "Bot negociador",
+          "summary": "Accepta ofertes segons les teves regles i fa contraofertes sense baixar del mínim.",
+          "introduction": "Accepta ofertes segons les teves regles i fa contraofertes sense baixar del mínim. Disponibilitat: Tots els plans.",
+          "steps": [
+            {
+              "title": "Preparar",
+              "body": "Defineix el preu mínim i els marges que acceptaries."
+            },
+            {
+              "title": "Configurar o revisar",
+              "body": "Comprova que les contraofertes respecten aquests límits."
+            },
+            {
+              "title": "Comprovar el resultat",
+              "body": "Revisa les negociacions i ajusta les regles segons el resultat."
+            }
+          ],
+          "notice": {
+            "text": "Guia funcional basada en el catàleg actual. Els noms dels controls poden variar segons la versió de l’aplicació."
+          },
+          "screenshots": [
+            {
+              "src": "/assets/vinbot/screenshots/04-negociador.png",
+              "alt": "Bot negociador"
+            }
+          ]
+        },
+        "en": {
+          "title": "Negotiation bot",
+          "summary": "Accepts offers meeting your rules and counters others without going below your minimum.",
+          "introduction": "Accepts offers meeting your rules and counters others without going below your minimum. Availability: All plans.",
+          "steps": [
+            {
+              "title": "Prepare",
+              "body": "Set your minimum price and acceptable margins."
+            },
+            {
+              "title": "Configure or review",
+              "body": "Check that counteroffers respect those limits."
+            },
+            {
+              "title": "Check the result",
+              "body": "Review negotiations and adjust your rules based on the outcome."
+            }
+          ],
+          "notice": {
+            "text": "Feature guide based on the current catalogue. Control labels may vary by app version."
+          },
+          "screenshots": [
+            {
+              "src": "/assets/vinbot/screenshots/04-negociador.png",
+              "alt": "Negotiation bot"
+            }
+          ]
+        },
+        "fr": {
+          "title": "Bot négociateur",
+          "summary": "Accepte les offres conformes à vos règles et contre-propose sans descendre sous votre minimum.",
+          "introduction": "Accepte les offres conformes à vos règles et contre-propose sans descendre sous votre minimum. Disponibilité: Toutes les formules.",
+          "steps": [
+            {
+              "title": "Préparer",
+              "body": "Définissez votre prix minimum et les marges acceptables."
+            },
+            {
+              "title": "Configurer ou vérifier",
+              "body": "Vérifiez que les contre-offres respectent ces limites."
+            },
+            {
+              "title": "Contrôler le résultat",
+              "body": "Examinez les négociations et ajustez vos règles."
+            }
+          ],
+          "notice": {
+            "text": "Guide fonctionnel basé sur le catalogue actuel. Les libellés des commandes peuvent varier selon la version."
+          },
+          "screenshots": [
+            {
+              "src": "/assets/vinbot/screenshots/04-negociador.png",
+              "alt": "Bot négociateur"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "ia-respuestas",
+      "category": "ventas-automatizacion",
+      "status": "published",
+      "related": [
+        "bot-negociador",
+        "ofertas-favoritos",
+        "seguimiento-chats"
+      ],
+      "locales": {
+        "es": {
+          "title": "IA que responde a compradores",
+          "summary": "Resuelve dudas usando datos y fotos del anuncio; si no está segura, te deja el chat.",
+          "introduction": "Resuelve dudas usando datos y fotos del anuncio; si no está segura, te deja el chat. Disponibilidad: Pro y Enterprise.",
+          "steps": [
+            {
+              "title": "Preparar",
+              "body": "Revisa las fotos y los datos del anuncio antes de activar respuestas."
+            },
+            {
+              "title": "Configurar o revisar",
+              "body": "Comprueba las respuestas sobre talla, estado o medidas; corrige datos incompletos."
+            },
+            {
+              "title": "Comprobar el resultado",
+              "body": "Atiende personalmente las preguntas que la IA no pueda resolver."
+            }
+          ],
+          "notice": {
+            "text": "Guía funcional basada en el catálogo actual. Los nombres de los controles pueden variar según la versión de la aplicación."
+          }
+        },
+        "ca": {
+          "title": "IA que respon compradors",
+          "summary": "Resol dubtes amb dades i fotos de l’anunci; si no està segura, et deixa el xat.",
+          "introduction": "Resol dubtes amb dades i fotos de l’anunci; si no està segura, et deixa el xat. Disponibilitat: Pro i Enterprise.",
+          "steps": [
+            {
+              "title": "Preparar",
+              "body": "Revisa les fotos i les dades de l’anunci abans d’activar respostes."
+            },
+            {
+              "title": "Configurar o revisar",
+              "body": "Comprova les respostes sobre talla, estat o mides; corregeix dades incompletes."
+            },
+            {
+              "title": "Comprovar el resultat",
+              "body": "Atén personalment les preguntes que la IA no pugui resoldre."
+            }
+          ],
+          "notice": {
+            "text": "Guia funcional basada en el catàleg actual. Els noms dels controls poden variar segons la versió de l’aplicació."
+          }
+        },
+        "en": {
+          "title": "AI buyer replies",
+          "summary": "Answers using listing data and photos; leaves the chat to you if uncertain.",
+          "introduction": "Answers using listing data and photos; leaves the chat to you if uncertain. Availability: Pro and Enterprise.",
+          "steps": [
+            {
+              "title": "Prepare",
+              "body": "Review listing photos and details before enabling replies."
+            },
+            {
+              "title": "Configure or review",
+              "body": "Check answers about size, condition or measurements and correct missing data."
+            },
+            {
+              "title": "Check the result",
+              "body": "Handle questions the AI cannot answer yourself."
+            }
+          ],
+          "notice": {
+            "text": "Feature guide based on the current catalogue. Control labels may vary by app version."
+          }
+        },
+        "fr": {
+          "title": "IA de réponse aux acheteurs",
+          "summary": "Répond avec les données et photos de l’annonce ; vous laisse le chat en cas de doute.",
+          "introduction": "Répond avec les données et photos de l’annonce ; vous laisse le chat en cas de doute. Disponibilité: Pro et Enterprise.",
+          "steps": [
+            {
+              "title": "Préparer",
+              "body": "Vérifiez les photos et données avant d’activer les réponses."
+            },
+            {
+              "title": "Configurer ou vérifier",
+              "body": "Contrôlez les réponses sur la taille, l’état ou les mesures et corrigez les données manquantes."
+            },
+            {
+              "title": "Contrôler le résultat",
+              "body": "Traitez personnellement les questions que l’IA ne peut résoudre."
+            }
+          ],
+          "notice": {
+            "text": "Guide fonctionnel basé sur le catalogue actuel. Les libellés des commandes peuvent varier selon la version."
+          }
+        }
+      }
+    },
+    {
+      "slug": "ofertas-favoritos",
+      "category": "ventas-automatizacion",
+      "status": "published",
+      "related": [
+        "bot-negociador",
+        "ia-respuestas",
+        "seguimiento-chats"
+      ],
+      "locales": {
+        "es": {
+          "title": "Ofertas a favoritos",
+          "summary": "Envía mensajes u ofertas a interesados, incluida una propuesta por varios artículos.",
+          "introduction": "Envía mensajes u ofertas a interesados, incluida una propuesta por varios artículos. Disponibilidad: Pro y Enterprise.",
+          "steps": [
+            {
+              "title": "Preparar",
+              "body": "Decide qué mensaje u oferta enviar a quienes guardan tus artículos."
+            },
+            {
+              "title": "Configurar o revisar",
+              "body": "Calcula un descuento que conserve tu margen, también para varios artículos."
+            },
+            {
+              "title": "Comprobar el resultado",
+              "body": "Revisa las respuestas y evita mensajes insistentes o repetidos."
+            }
+          ],
+          "notice": {
+            "text": "Guía funcional basada en el catálogo actual. Los nombres de los controles pueden variar según la versión de la aplicación."
+          },
+          "screenshots": [
+            {
+              "src": "/assets/vinbot/screenshots/03-respuestas-likes.png",
+              "alt": "Ofertas a favoritos"
+            }
+          ]
+        },
+        "ca": {
+          "title": "Ofertes a favorits",
+          "summary": "Envia missatges o ofertes a interessats, inclosa una proposta per diversos articles.",
+          "introduction": "Envia missatges o ofertes a interessats, inclosa una proposta per diversos articles. Disponibilitat: Pro i Enterprise.",
+          "steps": [
+            {
+              "title": "Preparar",
+              "body": "Decideix quin missatge o oferta enviar a qui desa els articles."
+            },
+            {
+              "title": "Configurar o revisar",
+              "body": "Calcula un descompte que conservi el marge, també per a diversos articles."
+            },
+            {
+              "title": "Comprovar el resultat",
+              "body": "Revisa les respostes i evita missatges insistents o repetits."
+            }
+          ],
+          "notice": {
+            "text": "Guia funcional basada en el catàleg actual. Els noms dels controls poden variar segons la versió de l’aplicació."
+          },
+          "screenshots": [
+            {
+              "src": "/assets/vinbot/screenshots/03-respuestas-likes.png",
+              "alt": "Ofertes a favorits"
+            }
+          ]
+        },
+        "en": {
+          "title": "Offers to favourites",
+          "summary": "Send messages or offers to interested buyers, including bundle offers.",
+          "introduction": "Send messages or offers to interested buyers, including bundle offers. Availability: Pro and Enterprise.",
+          "steps": [
+            {
+              "title": "Prepare",
+              "body": "Choose a message or offer for interested buyers."
+            },
+            {
+              "title": "Configure or review",
+              "body": "Calculate a discount that preserves margin, including for bundles."
+            },
+            {
+              "title": "Check the result",
+              "body": "Review replies and avoid repeated or intrusive messages."
+            }
+          ],
+          "notice": {
+            "text": "Feature guide based on the current catalogue. Control labels may vary by app version."
+          },
+          "screenshots": [
+            {
+              "src": "/assets/vinbot/screenshots/03-respuestas-likes.png",
+              "alt": "Offers to favourites"
+            }
+          ]
+        },
+        "fr": {
+          "title": "Offres aux favoris",
+          "summary": "Envoie des messages ou offres aux acheteurs intéressés, y compris des offres groupées.",
+          "introduction": "Envoie des messages ou offres aux acheteurs intéressés, y compris des offres groupées. Disponibilité: Pro et Enterprise.",
+          "steps": [
+            {
+              "title": "Préparer",
+              "body": "Choisissez le message ou l’offre pour les acheteurs intéressés."
+            },
+            {
+              "title": "Configurer ou vérifier",
+              "body": "Calculez une remise qui préserve votre marge, y compris pour les lots."
+            },
+            {
+              "title": "Contrôler le résultat",
+              "body": "Examinez les réponses et évitez les messages insistants."
+            }
+          ],
+          "notice": {
+            "text": "Guide fonctionnel basé sur le catalogue actuel. Les libellés des commandes peuvent varier selon la version."
+          },
+          "screenshots": [
+            {
+              "src": "/assets/vinbot/screenshots/03-respuestas-likes.png",
+              "alt": "Offres aux favoris"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "seguimiento-chats",
+      "category": "ventas-automatizacion",
+      "status": "published",
+      "related": [
+        "bot-negociador",
+        "ia-respuestas",
+        "ofertas-favoritos"
+      ],
+      "locales": {
+        "es": {
+          "title": "Seguimiento de chats fríos",
+          "summary": "Envía un recordatorio respetuoso a conversaciones pendientes.",
+          "introduction": "Envía un recordatorio respetuoso a conversaciones pendientes. Disponibilidad: Pro y Enterprise.",
+          "steps": [
+            {
+              "title": "Preparar",
+              "body": "Identifica conversaciones pendientes en las que tenga sentido un seguimiento."
+            },
+            {
+              "title": "Configurar o revisar",
+              "body": "Redacta un recordatorio breve y respetuoso sin presionar al comprador."
+            },
+            {
+              "title": "Comprobar el resultado",
+              "body": "Comprueba las respuestas y no insistas si no hay interés."
+            }
+          ],
+          "notice": {
+            "text": "Guía funcional basada en el catálogo actual. Los nombres de los controles pueden variar según la versión de la aplicación."
+          }
+        },
+        "ca": {
+          "title": "Seguiment de xats freds",
+          "summary": "Envia un recordatori respectuós a converses pendents.",
+          "introduction": "Envia un recordatori respectuós a converses pendents. Disponibilitat: Pro i Enterprise.",
+          "steps": [
+            {
+              "title": "Preparar",
+              "body": "Identifica converses pendents que mereixin un seguiment."
+            },
+            {
+              "title": "Configurar o revisar",
+              "body": "Redacta un recordatori breu i respectuós sense pressionar el comprador."
+            },
+            {
+              "title": "Comprovar el resultat",
+              "body": "Comprova les respostes i no insisteixis si no hi ha interès."
+            }
+          ],
+          "notice": {
+            "text": "Guia funcional basada en el catàleg actual. Els noms dels controls poden variar segons la versió de l’aplicació."
+          }
+        },
+        "en": {
+          "title": "Cold chat follow-up",
+          "summary": "Send a respectful reminder to stalled conversations.",
+          "introduction": "Send a respectful reminder to stalled conversations. Availability: Pro and Enterprise.",
+          "steps": [
+            {
+              "title": "Prepare",
+              "body": "Identify pending chats where a follow-up makes sense."
+            },
+            {
+              "title": "Configure or review",
+              "body": "Write a short, respectful reminder without pressuring the buyer."
+            },
+            {
+              "title": "Check the result",
+              "body": "Check replies and stop if there is no interest."
+            }
+          ],
+          "notice": {
+            "text": "Feature guide based on the current catalogue. Control labels may vary by app version."
+          }
+        },
+        "fr": {
+          "title": "Relance des conversations",
+          "summary": "Envoie un rappel respectueux aux conversations en attente.",
+          "introduction": "Envoie un rappel respectueux aux conversations en attente. Disponibilité: Pro et Enterprise.",
+          "steps": [
+            {
+              "title": "Préparer",
+              "body": "Identifiez les conversations pour lesquelles une relance est pertinente."
+            },
+            {
+              "title": "Configurer ou vérifier",
+              "body": "Rédigez un rappel bref et respectueux sans pression."
+            },
+            {
+              "title": "Contrôler le résultat",
+              "body": "Vérifiez les réponses et n’insistez pas en l’absence d’intérêt."
+            }
+          ],
+          "notice": {
+            "text": "Guide fonctionnel basé sur le catalogue actuel. Les libellés des commandes peuvent varier selon la version."
+          }
+        }
+      }
+    },
+    {
+      "slug": "atencion-posventa",
+      "category": "ventas-automatizacion",
+      "status": "published",
+      "related": [
+        "bot-negociador",
+        "ia-respuestas",
+        "ofertas-favoritos"
+      ],
+      "locales": {
+        "es": {
+          "title": "Atención posventa",
+          "summary": "Agradece la compra y configura mensajes de envío y entrega.",
+          "introduction": "Agradece la compra y configura mensajes de envío y entrega.",
+          "steps": [
+            {
+              "title": "Preparar",
+              "body": "Prepara mensajes de agradecimiento, envío y entrega."
+            },
+            {
+              "title": "Configurar o revisar",
+              "body": "Personaliza el texto sin prometer fechas que no puedas cumplir."
+            },
+            {
+              "title": "Comprobar el resultado",
+              "body": "Revisa cuándo corresponde cada mensaje y corrige incidencias manualmente."
+            }
+          ],
+          "notice": {
+            "text": "Guía funcional basada en el catálogo actual. Los nombres de los controles pueden variar según la versión de la aplicación."
+          }
+        },
+        "ca": {
+          "title": "Atenció postvenda",
+          "summary": "Agraeix la compra i configura missatges d’enviament i lliurament.",
+          "introduction": "Agraeix la compra i configura missatges d’enviament i lliurament.",
+          "steps": [
+            {
+              "title": "Preparar",
+              "body": "Prepara missatges d’agraïment, enviament i lliurament."
+            },
+            {
+              "title": "Configurar o revisar",
+              "body": "Personalitza el text sense prometre dates que no puguis complir."
+            },
+            {
+              "title": "Comprovar el resultat",
+              "body": "Revisa quan correspon cada missatge i resol incidències manualment."
+            }
+          ],
+          "notice": {
+            "text": "Guia funcional basada en el catàleg actual. Els noms dels controls poden variar segons la versió de l’aplicació."
+          }
+        },
+        "en": {
+          "title": "After-sales messages",
+          "summary": "Thank buyers and configure shipping and delivery updates.",
+          "introduction": "Thank buyers and configure shipping and delivery updates.",
+          "steps": [
+            {
+              "title": "Prepare",
+              "body": "Prepare thank-you, shipping and delivery messages."
+            },
+            {
+              "title": "Configure or review",
+              "body": "Personalise the wording without promising dates you cannot meet."
+            },
+            {
+              "title": "Check the result",
+              "body": "Review when each message applies and handle exceptions manually."
+            }
+          ],
+          "notice": {
+            "text": "Feature guide based on the current catalogue. Control labels may vary by app version."
+          }
+        },
+        "fr": {
+          "title": "Messages après-vente",
+          "summary": "Remerciez l’acheteur et configurez les messages d’envoi et de livraison.",
+          "introduction": "Remerciez l’acheteur et configurez les messages d’envoi et de livraison.",
+          "steps": [
+            {
+              "title": "Préparer",
+              "body": "Préparez des messages de remerciement, d’expédition et de livraison."
+            },
+            {
+              "title": "Configurer ou vérifier",
+              "body": "Personnalisez le texte sans promettre de dates incertaines."
+            },
+            {
+              "title": "Contrôler le résultat",
+              "body": "Vérifiez quand chaque message s’applique et gérez les incidents manuellement."
+            }
+          ],
+          "notice": {
+            "text": "Guide fonctionnel basé sur le catalogue actuel. Les libellés des commandes peuvent varier selon la version."
+          }
+        }
+      }
+    },
+    {
+      "slug": "anuncios-ia",
+      "category": "anuncios-inventario",
+      "status": "published",
+      "related": [
+        "republicacion-automatica",
+        "republicacion-horas-punta",
+        "publicar-borradores"
+      ],
+      "locales": {
+        "es": {
+          "title": "Anuncios con IA desde fotos",
+          "summary": "Genera títulos, descripciones SEO, marca, talla, estado, colores y medidas verificables.",
+          "introduction": "Genera títulos, descripciones SEO, marca, talla, estado, colores y medidas verificables. Disponibilidad: Todos los planes.",
+          "steps": [
+            {
+              "title": "Preparar",
+              "body": "Selecciona fotos claras y representativas del artículo."
+            },
+            {
+              "title": "Configurar o revisar",
+              "body": "Revisa el título, descripción, marca, talla, estado y medidas generados."
+            },
+            {
+              "title": "Comprobar el resultado",
+              "body": "Corrige cualquier dato no verificable antes de publicar."
+            }
+          ],
+          "notice": {
+            "text": "Guía funcional basada en el catálogo actual. Los nombres de los controles pueden variar según la versión de la aplicación."
+          },
+          "screenshots": [
+            {
+              "src": "/assets/vinbot/screenshots/01-borradores-ia.png",
+              "alt": "Anuncios con IA desde fotos"
+            }
+          ]
+        },
+        "ca": {
+          "title": "Anuncis amb IA des de fotos",
+          "summary": "Genera títols, descripcions SEO, marca, talla, estat, colors i mesures verificables.",
+          "introduction": "Genera títols, descripcions SEO, marca, talla, estat, colors i mesures verificables. Disponibilitat: Tots els plans.",
+          "steps": [
+            {
+              "title": "Preparar",
+              "body": "Selecciona fotos clares i representatives de l’article."
+            },
+            {
+              "title": "Configurar o revisar",
+              "body": "Revisa el títol, descripció, marca, talla, estat i mides generats."
+            },
+            {
+              "title": "Comprovar el resultat",
+              "body": "Corregeix qualsevol dada no verificable abans de publicar."
+            }
+          ],
+          "notice": {
+            "text": "Guia funcional basada en el catàleg actual. Els noms dels controls poden variar segons la versió de l’aplicació."
+          },
+          "screenshots": [
+            {
+              "src": "/assets/vinbot/screenshots/01-borradores-ia.png",
+              "alt": "Anuncis amb IA des de fotos"
+            }
+          ]
+        },
+        "en": {
+          "title": "AI listings from photos",
+          "summary": "Generate titles, SEO descriptions, brand, size, condition, colours and verifiable measurements.",
+          "introduction": "Generate titles, SEO descriptions, brand, size, condition, colours and verifiable measurements. Availability: All plans.",
+          "steps": [
+            {
+              "title": "Prepare",
+              "body": "Choose clear, representative item photos."
+            },
+            {
+              "title": "Configure or review",
+              "body": "Review the generated title, description, brand, size, condition and measurements."
+            },
+            {
+              "title": "Check the result",
+              "body": "Correct any unverifiable information before publishing."
+            }
+          ],
+          "notice": {
+            "text": "Feature guide based on the current catalogue. Control labels may vary by app version."
+          },
+          "screenshots": [
+            {
+              "src": "/assets/vinbot/screenshots/01-borradores-ia.png",
+              "alt": "AI listings from photos"
+            }
+          ]
+        },
+        "fr": {
+          "title": "Annonces IA à partir de photos",
+          "summary": "Génère titre, description SEO, marque, taille, état, couleurs et mesures vérifiables.",
+          "introduction": "Génère titre, description SEO, marque, taille, état, couleurs et mesures vérifiables. Disponibilité: Toutes les formules.",
+          "steps": [
+            {
+              "title": "Préparer",
+              "body": "Choisissez des photos claires et représentatives."
+            },
+            {
+              "title": "Configurer ou vérifier",
+              "body": "Vérifiez le titre, la description, la marque, la taille, l’état et les mesures générés."
+            },
+            {
+              "title": "Contrôler le résultat",
+              "body": "Corrigez toute donnée non vérifiable avant publication."
+            }
+          ],
+          "notice": {
+            "text": "Guide fonctionnel basé sur le catalogue actuel. Les libellés des commandes peuvent varier selon la version."
+          },
+          "screenshots": [
+            {
+              "src": "/assets/vinbot/screenshots/01-borradores-ia.png",
+              "alt": "Annonces IA à partir de photos"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "republicacion-automatica",
+      "category": "anuncios-inventario",
+      "status": "published",
+      "related": [
+        "anuncios-ia",
+        "republicacion-horas-punta",
+        "publicar-borradores"
+      ],
+      "locales": {
+        "es": {
+          "title": "Republicación automática",
+          "summary": "Renueva artículos según tu frecuencia, selección y límites.",
+          "introduction": "Renueva artículos según tu frecuencia, selección y límites. Disponibilidad: Todos los planes.",
+          "steps": [
+            {
+              "title": "Preparar",
+              "body": "Selecciona los artículos cuya renovación esté permitida."
+            },
+            {
+              "title": "Configurar o revisar",
+              "body": "Define una frecuencia y límites compatibles con las normas de la plataforma."
+            },
+            {
+              "title": "Comprobar el resultado",
+              "body": "Revisa el estado de cada publicación y evita duplicados o renovaciones no permitidas."
+            }
+          ],
+          "notice": {
+            "text": "Guía funcional basada en el catálogo actual. Los nombres de los controles pueden variar según la versión de la aplicación."
+          },
+          "screenshots": [
+            {
+              "src": "/assets/vinbot/screenshots/02-renovaciones.png",
+              "alt": "Republicación automática"
+            }
+          ]
+        },
+        "ca": {
+          "title": "Republicació automàtica",
+          "summary": "Renova articles segons la freqüència, selecció i límits.",
+          "introduction": "Renova articles segons la freqüència, selecció i límits. Disponibilitat: Tots els plans.",
+          "steps": [
+            {
+              "title": "Preparar",
+              "body": "Selecciona els articles que es puguin renovar segons les normes."
+            },
+            {
+              "title": "Configurar o revisar",
+              "body": "Defineix una freqüència i límits compatibles amb la plataforma."
+            },
+            {
+              "title": "Comprovar el resultat",
+              "body": "Revisa l’estat de cada publicació i evita duplicats o renovacions no permeses."
+            }
+          ],
+          "notice": {
+            "text": "Guia funcional basada en el catàleg actual. Els noms dels controls poden variar segons la versió de l’aplicació."
+          },
+          "screenshots": [
+            {
+              "src": "/assets/vinbot/screenshots/02-renovaciones.png",
+              "alt": "Republicació automàtica"
+            }
+          ]
+        },
+        "en": {
+          "title": "Automatic relisting",
+          "summary": "Renew items according to your frequency, selection and limits.",
+          "introduction": "Renew items according to your frequency, selection and limits. Availability: All plans.",
+          "steps": [
+            {
+              "title": "Prepare",
+              "body": "Select listings that are eligible for renewal."
+            },
+            {
+              "title": "Configure or review",
+              "body": "Set a frequency and limits consistent with platform rules."
+            },
+            {
+              "title": "Check the result",
+              "body": "Review listing status and avoid duplicates or prohibited renewals."
+            }
+          ],
+          "notice": {
+            "text": "Feature guide based on the current catalogue. Control labels may vary by app version."
+          },
+          "screenshots": [
+            {
+              "src": "/assets/vinbot/screenshots/02-renovaciones.png",
+              "alt": "Automatic relisting"
+            }
+          ]
+        },
+        "fr": {
+          "title": "Republication automatique",
+          "summary": "Renouvelle les articles selon vos réglages, sélection et limites.",
+          "introduction": "Renouvelle les articles selon vos réglages, sélection et limites. Disponibilité: Toutes les formules.",
+          "steps": [
+            {
+              "title": "Préparer",
+              "body": "Sélectionnez les annonces dont le renouvellement est autorisé."
+            },
+            {
+              "title": "Configurer ou vérifier",
+              "body": "Définissez une fréquence et des limites conformes aux règles de la plateforme."
+            },
+            {
+              "title": "Contrôler le résultat",
+              "body": "Vérifiez leur état et évitez les doublons ou renouvellements interdits."
+            }
+          ],
+          "notice": {
+            "text": "Guide fonctionnel basé sur le catalogue actuel. Les libellés des commandes peuvent varier selon la version."
+          },
+          "screenshots": [
+            {
+              "src": "/assets/vinbot/screenshots/02-renovaciones.png",
+              "alt": "Republication automatique"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "republicacion-horas-punta",
+      "category": "anuncios-inventario",
+      "status": "published",
+      "related": [
+        "anuncios-ia",
+        "republicacion-automatica",
+        "publicar-borradores"
+      ],
+      "locales": {
+        "es": {
+          "title": "Republicación en horas punta",
+          "summary": "Programa renovaciones en momentos de mayor actividad.",
+          "introduction": "Programa renovaciones en momentos de mayor actividad. Disponibilidad: Pro y Enterprise.",
+          "steps": [
+            {
+              "title": "Preparar",
+              "body": "Observa las franjas en que tu tienda recibe más actividad."
+            },
+            {
+              "title": "Configurar o revisar",
+              "body": "Elige horarios de renovación permitidos por la plataforma."
+            },
+            {
+              "title": "Comprobar el resultado",
+              "body": "Compara resultados sin asumir que una franja garantiza más ventas."
+            }
+          ],
+          "notice": {
+            "text": "Guía funcional basada en el catálogo actual. Los nombres de los controles pueden variar según la versión de la aplicación."
+          },
+          "screenshots": [
+            {
+              "src": "/assets/vinbot/screenshots/02-renovaciones.png",
+              "alt": "Republicación en horas punta"
+            }
+          ]
+        },
+        "ca": {
+          "title": "Republicació en hores punta",
+          "summary": "Programa renovacions en moments de més activitat.",
+          "introduction": "Programa renovacions en moments de més activitat. Disponibilitat: Pro i Enterprise.",
+          "steps": [
+            {
+              "title": "Preparar",
+              "body": "Observa les franges amb més activitat a la botiga."
+            },
+            {
+              "title": "Configurar o revisar",
+              "body": "Tria horaris de renovació permesos per la plataforma."
+            },
+            {
+              "title": "Comprovar el resultat",
+              "body": "Compara resultats sense assumir que una franja garanteix vendes."
+            }
+          ],
+          "notice": {
+            "text": "Guia funcional basada en el catàleg actual. Els noms dels controls poden variar segons la versió de l’aplicació."
+          },
+          "screenshots": [
+            {
+              "src": "/assets/vinbot/screenshots/02-renovaciones.png",
+              "alt": "Republicació en hores punta"
+            }
+          ]
+        },
+        "en": {
+          "title": "Peak-hour relisting",
+          "summary": "Schedule renewals for periods of higher activity.",
+          "introduction": "Schedule renewals for periods of higher activity. Availability: Pro and Enterprise.",
+          "steps": [
+            {
+              "title": "Prepare",
+              "body": "Observe when your shop receives the most activity."
+            },
+            {
+              "title": "Configure or review",
+              "body": "Choose renewal times allowed by the platform."
+            },
+            {
+              "title": "Check the result",
+              "body": "Compare results without assuming any time slot guarantees sales."
+            }
+          ],
+          "notice": {
+            "text": "Feature guide based on the current catalogue. Control labels may vary by app version."
+          },
+          "screenshots": [
+            {
+              "src": "/assets/vinbot/screenshots/02-renovaciones.png",
+              "alt": "Peak-hour relisting"
+            }
+          ]
+        },
+        "fr": {
+          "title": "Republication aux heures de pointe",
+          "summary": "Planifie les renouvellements pendant les périodes de forte activité.",
+          "introduction": "Planifie les renouvellements pendant les périodes de forte activité. Disponibilité: Pro et Enterprise.",
+          "steps": [
+            {
+              "title": "Préparer",
+              "body": "Observez les créneaux les plus actifs de votre boutique."
+            },
+            {
+              "title": "Configurer ou vérifier",
+              "body": "Choisissez des horaires de renouvellement autorisés."
+            },
+            {
+              "title": "Contrôler le résultat",
+              "body": "Comparez les résultats sans supposer qu’un créneau garantit des ventes."
+            }
+          ],
+          "notice": {
+            "text": "Guide fonctionnel basé sur le catalogue actuel. Les libellés des commandes peuvent varier selon la version."
+          },
+          "screenshots": [
+            {
+              "src": "/assets/vinbot/screenshots/02-renovaciones.png",
+              "alt": "Republication aux heures de pointe"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "publicar-borradores",
+      "category": "anuncios-inventario",
+      "status": "published",
+      "related": [
+        "anuncios-ia",
+        "republicacion-automatica",
+        "republicacion-horas-punta"
+      ],
+      "locales": {
+        "es": {
+          "title": "Publicación de borradores",
+          "summary": "Publica progresivamente tus borradores pendientes con un botón.",
+          "introduction": "Publica progresivamente tus borradores pendientes con un botón. Disponibilidad: Pro y Enterprise.",
+          "steps": [
+            {
+              "title": "Preparar",
+              "body": "Comprueba que cada borrador tiene fotos y datos correctos."
+            },
+            {
+              "title": "Configurar o revisar",
+              "body": "Selecciona los borradores listos para publicar de forma progresiva."
+            },
+            {
+              "title": "Comprobar el resultado",
+              "body": "Revisa qué publicaciones se han completado y cuáles requieren corrección."
+            }
+          ],
+          "notice": {
+            "text": "Guía funcional basada en el catálogo actual. Los nombres de los controles pueden variar según la versión de la aplicación."
+          }
+        },
+        "ca": {
+          "title": "Publicació d’esborranys",
+          "summary": "Publica progressivament els esborranys pendents amb un botó.",
+          "introduction": "Publica progressivament els esborranys pendents amb un botó. Disponibilitat: Pro i Enterprise.",
+          "steps": [
+            {
+              "title": "Preparar",
+              "body": "Comprova que cada esborrany té fotos i dades correctes."
+            },
+            {
+              "title": "Configurar o revisar",
+              "body": "Selecciona els esborranys preparats per publicar progressivament."
+            },
+            {
+              "title": "Comprovar el resultat",
+              "body": "Revisa les publicacions completades i les que cal corregir."
+            }
+          ],
+          "notice": {
+            "text": "Guia funcional basada en el catàleg actual. Els noms dels controls poden variar segons la versió de l’aplicació."
+          }
+        },
+        "en": {
+          "title": "Publish drafts",
+          "summary": "Publish pending drafts progressively with one button.",
+          "introduction": "Publish pending drafts progressively with one button. Availability: Pro and Enterprise.",
+          "steps": [
+            {
+              "title": "Prepare",
+              "body": "Check that each draft has accurate photos and details."
+            },
+            {
+              "title": "Configure or review",
+              "body": "Select ready drafts for gradual publishing."
+            },
+            {
+              "title": "Check the result",
+              "body": "Review which listings were completed and which need correction."
+            }
+          ],
+          "notice": {
+            "text": "Feature guide based on the current catalogue. Control labels may vary by app version."
+          }
+        },
+        "fr": {
+          "title": "Publication des brouillons",
+          "summary": "Publie progressivement les brouillons en attente en un clic.",
+          "introduction": "Publie progressivement les brouillons en attente en un clic. Disponibilité: Pro et Enterprise.",
+          "steps": [
+            {
+              "title": "Préparer",
+              "body": "Vérifiez les photos et données de chaque brouillon."
+            },
+            {
+              "title": "Configurer ou vérifier",
+              "body": "Sélectionnez les brouillons prêts à être publiés progressivement."
+            },
+            {
+              "title": "Contrôler le résultat",
+              "body": "Repérez les publications terminées et celles à corriger."
+            }
+          ],
+          "notice": {
+            "text": "Guide fonctionnel basé sur le catalogue actuel. Les libellés des commandes peuvent varier selon la version."
+          }
+        }
+      }
+    },
+    {
+      "slug": "inventario",
+      "category": "anuncios-inventario",
+      "status": "published",
+      "related": [
+        "anuncios-ia",
+        "republicacion-automatica",
+        "republicacion-horas-punta"
+      ],
+      "locales": {
+        "es": {
+          "title": "Inventario",
+          "summary": "Organiza y consulta tus artículos y su actividad.",
+          "introduction": "Organiza y consulta tus artículos y su actividad.",
+          "steps": [
+            {
+              "title": "Preparar",
+              "body": "Revisa los artículos activos y pendientes."
+            },
+            {
+              "title": "Configurar o revisar",
+              "body": "Contrasta su estado con tu stock físico y tus ventas."
+            },
+            {
+              "title": "Comprobar el resultado",
+              "body": "Corrige discrepancias antes de preparar nuevos anuncios."
+            }
+          ],
+          "notice": {
+            "text": "Guía funcional basada en el catálogo actual. Los nombres de los controles pueden variar según la versión de la aplicación."
+          },
+          "screenshots": [
+            {
+              "src": "/assets/vinbot/screenshots/06-inventario-demo.png",
+              "alt": "Inventario"
+            }
+          ]
+        },
+        "ca": {
+          "title": "Inventari",
+          "summary": "Organitza i consulta els articles i l’activitat.",
+          "introduction": "Organitza i consulta els articles i l’activitat.",
+          "steps": [
+            {
+              "title": "Preparar",
+              "body": "Revisa els articles actius i pendents."
+            },
+            {
+              "title": "Configurar o revisar",
+              "body": "Contrasta l’estat amb l’estoc físic i les vendes."
+            },
+            {
+              "title": "Comprovar el resultat",
+              "body": "Corregeix discrepàncies abans de preparar nous anuncis."
+            }
+          ],
+          "notice": {
+            "text": "Guia funcional basada en el catàleg actual. Els noms dels controls poden variar segons la versió de l’aplicació."
+          },
+          "screenshots": [
+            {
+              "src": "/assets/vinbot/screenshots/06-inventario-demo.png",
+              "alt": "Inventari"
+            }
+          ]
+        },
+        "en": {
+          "title": "Inventory",
+          "summary": "Organise and view your items and activity.",
+          "introduction": "Organise and view your items and activity.",
+          "steps": [
+            {
+              "title": "Prepare",
+              "body": "Review active and pending items."
+            },
+            {
+              "title": "Configure or review",
+              "body": "Compare their status with physical stock and sales."
+            },
+            {
+              "title": "Check the result",
+              "body": "Resolve discrepancies before preparing new listings."
+            }
+          ],
+          "notice": {
+            "text": "Feature guide based on the current catalogue. Control labels may vary by app version."
+          },
+          "screenshots": [
+            {
+              "src": "/assets/vinbot/screenshots/06-inventario-demo.png",
+              "alt": "Inventory"
+            }
+          ]
+        },
+        "fr": {
+          "title": "Inventaire",
+          "summary": "Consultez et organisez vos articles et leur activité.",
+          "introduction": "Consultez et organisez vos articles et leur activité.",
+          "steps": [
+            {
+              "title": "Préparer",
+              "body": "Vérifiez les articles actifs et en attente."
+            },
+            {
+              "title": "Configurer ou vérifier",
+              "body": "Comparez leur état avec le stock physique et les ventes."
+            },
+            {
+              "title": "Contrôler le résultat",
+              "body": "Corrigez les écarts avant de préparer de nouvelles annonces."
+            }
+          ],
+          "notice": {
+            "text": "Guide fonctionnel basé sur le catalogue actuel. Les libellés des commandes peuvent varier selon la version."
+          },
+          "screenshots": [
+            {
+              "src": "/assets/vinbot/screenshots/06-inventario-demo.png",
+              "alt": "Inventaire"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "lotes-rentabilidad",
+      "category": "anuncios-inventario",
+      "status": "published",
+      "related": [
+        "anuncios-ia",
+        "republicacion-automatica",
+        "republicacion-horas-punta"
+      ],
+      "locales": {
+        "es": {
+          "title": "Lotes y rentabilidad",
+          "summary": "Agrupa artículos y comprueba el rendimiento de cada lote de compra.",
+          "introduction": "Agrupa artículos y comprueba el rendimiento de cada lote de compra. Disponibilidad: Pro y Enterprise.",
+          "steps": [
+            {
+              "title": "Preparar",
+              "body": "Agrupa las prendas de una misma compra en un lote."
+            },
+            {
+              "title": "Configurar o revisar",
+              "body": "Registra el coste de compra y revisa los ingresos asociados."
+            },
+            {
+              "title": "Comprobar el resultado",
+              "body": "Compara los resultados para valorar la rentabilidad real del lote."
+            }
+          ],
+          "notice": {
+            "text": "Guía funcional basada en el catálogo actual. Los nombres de los controles pueden variar según la versión de la aplicación."
+          }
+        },
+        "ca": {
+          "title": "Lots i rendibilitat",
+          "summary": "Agrupa articles i comprova el rendiment de cada lot de compra.",
+          "introduction": "Agrupa articles i comprova el rendiment de cada lot de compra. Disponibilitat: Pro i Enterprise.",
+          "steps": [
+            {
+              "title": "Preparar",
+              "body": "Agrupa les peces d’una mateixa compra en un lot."
+            },
+            {
+              "title": "Configurar o revisar",
+              "body": "Registra el cost de compra i revisa els ingressos associats."
+            },
+            {
+              "title": "Comprovar el resultat",
+              "body": "Compara els resultats per valorar la rendibilitat real del lot."
+            }
+          ],
+          "notice": {
+            "text": "Guia funcional basada en el catàleg actual. Els noms dels controls poden variar segons la versió de l’aplicació."
+          }
+        },
+        "en": {
+          "title": "Purchase lots and profitability",
+          "summary": "Group items and check the return on each purchase lot.",
+          "introduction": "Group items and check the return on each purchase lot. Availability: Pro and Enterprise.",
+          "steps": [
+            {
+              "title": "Prepare",
+              "body": "Group items from the same purchase into a lot."
+            },
+            {
+              "title": "Configure or review",
+              "body": "Record purchase cost and review associated revenue."
+            },
+            {
+              "title": "Check the result",
+              "body": "Compare results to assess the actual profitability of the lot."
+            }
+          ],
+          "notice": {
+            "text": "Feature guide based on the current catalogue. Control labels may vary by app version."
+          }
+        },
+        "fr": {
+          "title": "Lots et rentabilité",
+          "summary": "Regroupez les articles et mesurez la rentabilité de chaque lot d’achat.",
+          "introduction": "Regroupez les articles et mesurez la rentabilité de chaque lot d’achat. Disponibilité: Pro et Enterprise.",
+          "steps": [
+            {
+              "title": "Préparer",
+              "body": "Regroupez les articles d’un même achat dans un lot."
+            },
+            {
+              "title": "Configurer ou vérifier",
+              "body": "Enregistrez le coût d’achat et vérifiez les revenus associés."
+            },
+            {
+              "title": "Contrôler le résultat",
+              "body": "Comparez les résultats pour évaluer la rentabilité réelle."
+            }
+          ],
+          "notice": {
+            "text": "Guide fonctionnel basé sur le catalogue actuel. Les libellés des commandes peuvent varier selon la version."
+          }
+        }
+      }
+    },
+    {
+      "slug": "fotos-nube",
+      "category": "anuncios-inventario",
+      "status": "published",
+      "related": [
+        "anuncios-ia",
+        "republicacion-automatica",
+        "republicacion-horas-punta"
+      ],
+      "locales": {
+        "es": {
+          "title": "Fotos en la nube",
+          "summary": "Recupera imágenes para crear o rehacer anuncios.",
+          "introduction": "Recupera imágenes para crear o rehacer anuncios. Disponibilidad: Pro y Enterprise.",
+          "steps": [
+            {
+              "title": "Preparar",
+              "body": "Organiza las imágenes que tienes derecho a utilizar."
+            },
+            {
+              "title": "Configurar o revisar",
+              "body": "Recupera las fotos del artículo correspondiente al crear o rehacer un anuncio."
+            },
+            {
+              "title": "Comprobar el resultado",
+              "body": "Comprueba que coinciden con el artículo actual y elimina datos personales visibles."
+            }
+          ],
+          "notice": {
+            "text": "Guía funcional basada en el catálogo actual. Los nombres de los controles pueden variar según la versión de la aplicación."
+          }
+        },
+        "ca": {
+          "title": "Fotos al núvol",
+          "summary": "Recupera imatges per crear o refer anuncis.",
+          "introduction": "Recupera imatges per crear o refer anuncis. Disponibilitat: Pro i Enterprise.",
+          "steps": [
+            {
+              "title": "Preparar",
+              "body": "Organitza les imatges que tens dret a utilitzar."
+            },
+            {
+              "title": "Configurar o revisar",
+              "body": "Recupera les fotos de l’article corresponent quan creïs o refacis un anunci."
+            },
+            {
+              "title": "Comprovar el resultat",
+              "body": "Comprova que coincideixen amb l’article i elimina dades personals visibles."
+            }
+          ],
+          "notice": {
+            "text": "Guia funcional basada en el catàleg actual. Els noms dels controls poden variar segons la versió de l’aplicació."
+          }
+        },
+        "en": {
+          "title": "Cloud photo library",
+          "summary": "Retrieve images for creating or rebuilding listings.",
+          "introduction": "Retrieve images for creating or rebuilding listings. Availability: Pro and Enterprise.",
+          "steps": [
+            {
+              "title": "Prepare",
+              "body": "Organise images you have permission to use."
+            },
+            {
+              "title": "Configure or review",
+              "body": "Retrieve the correct item's photos when creating or revising a listing."
+            },
+            {
+              "title": "Check the result",
+              "body": "Check that they match the current item and remove visible personal data."
+            }
+          ],
+          "notice": {
+            "text": "Feature guide based on the current catalogue. Control labels may vary by app version."
+          }
+        },
+        "fr": {
+          "title": "Photos dans le cloud",
+          "summary": "Retrouvez vos photos pour créer ou refaire des annonces.",
+          "introduction": "Retrouvez vos photos pour créer ou refaire des annonces. Disponibilité: Pro et Enterprise.",
+          "steps": [
+            {
+              "title": "Préparer",
+              "body": "Organisez les images que vous avez le droit d’utiliser."
+            },
+            {
+              "title": "Configurer ou vérifier",
+              "body": "Récupérez les photos de l’article lors de la création ou modification d’une annonce."
+            },
+            {
+              "title": "Contrôler le résultat",
+              "body": "Vérifiez leur correspondance et retirez les données personnelles visibles."
+            }
+          ],
+          "notice": {
+            "text": "Guide fonctionnel basé sur le catalogue actuel. Les libellés des commandes peuvent varier selon la version."
+          }
+        }
+      }
+    },
+    {
+      "slug": "bandeja-chats",
+      "category": "chats-envios",
+      "status": "published",
+      "related": [
+        "calendario-envios",
+        "avisos-personalizados"
+      ],
+      "locales": {
+        "es": {
+          "title": "Bandeja de chats y ofertas",
+          "summary": "Filtra conversaciones y comprueba qué resolvió el bot y qué requiere tu atención.",
+          "introduction": "Filtra conversaciones y comprueba qué resolvió el bot y qué requiere tu atención. Disponibilidad: Todos los planes.",
+          "steps": [
+            {
+              "title": "Preparar",
+              "body": "Revisa las conversaciones y ofertas pendientes."
+            },
+            {
+              "title": "Configurar o revisar",
+              "body": "Distingue lo que ha resuelto la automatización de lo que requiere tu intervención."
+            },
+            {
+              "title": "Comprobar el resultado",
+              "body": "Responde a las dudas y comprueba el historial antes de cerrar una conversación."
+            }
+          ],
+          "notice": {
+            "text": "Guía funcional basada en el catálogo actual. Los nombres de los controles pueden variar según la versión de la aplicación."
+          }
+        },
+        "ca": {
+          "title": "Safata de xats i ofertes",
+          "summary": "Filtra converses i comprova què ha resolt el bot i què requereix atenció.",
+          "introduction": "Filtra converses i comprova què ha resolt el bot i què requereix atenció. Disponibilitat: Tots els plans.",
+          "steps": [
+            {
+              "title": "Preparar",
+              "body": "Revisa les converses i ofertes pendents."
+            },
+            {
+              "title": "Configurar o revisar",
+              "body": "Distingeix què ha resolt l’automatització i què requereix la teva intervenció."
+            },
+            {
+              "title": "Comprovar el resultat",
+              "body": "Respon els dubtes i comprova l’historial abans de tancar una conversa."
+            }
+          ],
+          "notice": {
+            "text": "Guia funcional basada en el catàleg actual. Els noms dels controls poden variar segons la versió de l’aplicació."
+          }
+        },
+        "en": {
+          "title": "Chats and offers inbox",
+          "summary": "Filter conversations and see what the bot resolved and what needs attention.",
+          "introduction": "Filter conversations and see what the bot resolved and what needs attention. Availability: All plans.",
+          "steps": [
+            {
+              "title": "Prepare",
+              "body": "Review pending conversations and offers."
+            },
+            {
+              "title": "Configure or review",
+              "body": "Distinguish automated resolutions from tasks that need your attention."
+            },
+            {
+              "title": "Check the result",
+              "body": "Answer questions and check the history before closing a conversation."
+            }
+          ],
+          "notice": {
+            "text": "Feature guide based on the current catalogue. Control labels may vary by app version."
+          }
+        },
+        "fr": {
+          "title": "Boîte de chats et offres",
+          "summary": "Filtrez les échanges et identifiez les conversations qui nécessitent votre attention.",
+          "introduction": "Filtrez les échanges et identifiez les conversations qui nécessitent votre attention. Disponibilité: Toutes les formules.",
+          "steps": [
+            {
+              "title": "Préparer",
+              "body": "Vérifiez les conversations et offres en attente."
+            },
+            {
+              "title": "Configurer ou vérifier",
+              "body": "Distinguez les réponses automatisées des tâches nécessitant votre intervention."
+            },
+            {
+              "title": "Contrôler le résultat",
+              "body": "Répondez aux questions et consultez l’historique avant de clôturer."
+            }
+          ],
+          "notice": {
+            "text": "Guide fonctionnel basé sur le catalogue actuel. Les libellés des commandes peuvent varier selon la version."
+          }
+        }
+      }
+    },
+    {
+      "slug": "calendario-envios",
+      "category": "chats-envios",
+      "status": "published",
+      "related": [
+        "bandeja-chats",
+        "avisos-personalizados"
+      ],
+      "locales": {
+        "es": {
+          "title": "Calendario de envíos",
+          "summary": "Consulta las fechas límite y los pedidos para enviar hoy.",
+          "introduction": "Consulta las fechas límite y los pedidos para enviar hoy. Disponibilidad: Todos los planes.",
+          "steps": [
+            {
+              "title": "Preparar",
+              "body": "Consulta los pedidos pendientes y las fechas límite."
+            },
+            {
+              "title": "Configurar o revisar",
+              "body": "Prioriza los envíos más próximos y prepara sus paquetes."
+            },
+            {
+              "title": "Comprobar el resultado",
+              "body": "Contrasta el estado con la plataforma después de enviarlos."
+            }
+          ],
+          "notice": {
+            "text": "Guía funcional basada en el catálogo actual. Los nombres de los controles pueden variar según la versión de la aplicación."
+          }
+        },
+        "ca": {
+          "title": "Calendari d’enviaments",
+          "summary": "Consulta dates límit i comandes per enviar avui.",
+          "introduction": "Consulta dates límit i comandes per enviar avui. Disponibilitat: Tots els plans.",
+          "steps": [
+            {
+              "title": "Preparar",
+              "body": "Consulta les comandes pendents i les dates límit."
+            },
+            {
+              "title": "Configurar o revisar",
+              "body": "Prioritza els enviaments més pròxims i prepara els paquets."
+            },
+            {
+              "title": "Comprovar el resultat",
+              "body": "Contrasta l’estat amb la plataforma després d’enviar-los."
+            }
+          ],
+          "notice": {
+            "text": "Guia funcional basada en el catàleg actual. Els noms dels controls poden variar segons la versió de l’aplicació."
+          }
+        },
+        "en": {
+          "title": "Shipping calendar",
+          "summary": "See deadlines and the orders to send today.",
+          "introduction": "See deadlines and the orders to send today. Availability: All plans.",
+          "steps": [
+            {
+              "title": "Prepare",
+              "body": "Review pending orders and deadlines."
+            },
+            {
+              "title": "Configure or review",
+              "body": "Prioritise the nearest deadlines and prepare parcels."
+            },
+            {
+              "title": "Check the result",
+              "body": "Check the platform status after shipping."
+            }
+          ],
+          "notice": {
+            "text": "Feature guide based on the current catalogue. Control labels may vary by app version."
+          }
+        },
+        "fr": {
+          "title": "Calendrier des envois",
+          "summary": "Consultez les dates limites et les commandes à envoyer aujourd’hui.",
+          "introduction": "Consultez les dates limites et les commandes à envoyer aujourd’hui. Disponibilité: Toutes les formules.",
+          "steps": [
+            {
+              "title": "Préparer",
+              "body": "Consultez les commandes en attente et les échéances."
+            },
+            {
+              "title": "Configurer ou vérifier",
+              "body": "Priorisez les envois les plus proches et préparez les colis."
+            },
+            {
+              "title": "Contrôler le résultat",
+              "body": "Vérifiez leur état sur la plateforme après expédition."
+            }
+          ],
+          "notice": {
+            "text": "Guide fonctionnel basé sur le catalogue actuel. Les libellés des commandes peuvent varier selon la version."
+          }
+        }
+      }
+    },
+    {
+      "slug": "avisos-personalizados",
+      "category": "chats-envios",
+      "status": "published",
+      "related": [
+        "bandeja-chats",
+        "calendario-envios"
+      ],
+      "locales": {
+        "es": {
+          "title": "Avisos personalizados",
+          "summary": "Elige avisos de ventas, ofertas, favoritos y próximos vencimientos.",
+          "introduction": "Elige avisos de ventas, ofertas, favoritos y próximos vencimientos. Disponibilidad: Todos los planes.",
+          "steps": [
+            {
+              "title": "Preparar",
+              "body": "Decide qué eventos necesitas conocer: ventas, ofertas o vencimientos."
+            },
+            {
+              "title": "Configurar o revisar",
+              "body": "Selecciona los avisos relevantes que estén disponibles."
+            },
+            {
+              "title": "Comprobar el resultado",
+              "body": "Revisa su utilidad y desactiva los avisos innecesarios."
+            }
+          ],
+          "notice": {
+            "text": "Guía funcional basada en el catálogo actual. Los nombres de los controles pueden variar según la versión de la aplicación."
+          }
+        },
+        "ca": {
+          "title": "Avisos personalitzats",
+          "summary": "Tria avisos de vendes, ofertes, favorits i venciments.",
+          "introduction": "Tria avisos de vendes, ofertes, favorits i venciments. Disponibilitat: Tots els plans.",
+          "steps": [
+            {
+              "title": "Preparar",
+              "body": "Decideix quins esdeveniments necessites conèixer: vendes, ofertes o venciments."
+            },
+            {
+              "title": "Configurar o revisar",
+              "body": "Selecciona els avisos rellevants disponibles."
+            },
+            {
+              "title": "Comprovar el resultat",
+              "body": "Revisa’n la utilitat i desactiva els innecessaris."
+            }
+          ],
+          "notice": {
+            "text": "Guia funcional basada en el catàleg actual. Els noms dels controls poden variar segons la versió de l’aplicació."
+          }
+        },
+        "en": {
+          "title": "Custom alerts",
+          "summary": "Choose alerts for sales, offers, favourites and upcoming deadlines.",
+          "introduction": "Choose alerts for sales, offers, favourites and upcoming deadlines. Availability: All plans.",
+          "steps": [
+            {
+              "title": "Prepare",
+              "body": "Decide which events matter: sales, offers or deadlines."
+            },
+            {
+              "title": "Configure or review",
+              "body": "Select the relevant available alerts."
+            },
+            {
+              "title": "Check the result",
+              "body": "Review usefulness and disable unnecessary alerts."
+            }
+          ],
+          "notice": {
+            "text": "Feature guide based on the current catalogue. Control labels may vary by app version."
+          }
+        },
+        "fr": {
+          "title": "Alertes personnalisées",
+          "summary": "Choisissez les alertes pour ventes, offres, favoris et échéances.",
+          "introduction": "Choisissez les alertes pour ventes, offres, favoris et échéances. Disponibilité: Toutes les formules.",
+          "steps": [
+            {
+              "title": "Préparer",
+              "body": "Choisissez les événements utiles : ventes, offres ou échéances."
+            },
+            {
+              "title": "Configurer ou vérifier",
+              "body": "Sélectionnez les alertes disponibles pertinentes."
+            },
+            {
+              "title": "Contrôler le résultat",
+              "body": "Évaluez leur utilité et désactivez les alertes superflues."
+            }
+          ],
+          "notice": {
+            "text": "Guide fonctionnel basé sur le catalogue actuel. Les libellés des commandes peuvent varier selon la version."
+          }
+        }
+      }
+    },
+    {
+      "slug": "analiticas-objetivos",
+      "category": "gestion-negocio",
+      "status": "published",
+      "related": [
+        "contabilidad",
+        "seguidores",
+        "asistente-integrado"
+      ],
+      "locales": {
+        "es": {
+          "title": "Analíticas y objetivos",
+          "summary": "Consulta la evolución de tu actividad y tus objetivos.",
+          "introduction": "Consulta la evolución de tu actividad y tus objetivos. Disponibilidad: Pro y Enterprise.",
+          "steps": [
+            {
+              "title": "Preparar",
+              "body": "Elige un periodo de análisis y un objetivo realista."
+            },
+            {
+              "title": "Configurar o revisar",
+              "body": "Consulta la evolución de ventas y actividad."
+            },
+            {
+              "title": "Comprobar el resultado",
+              "body": "Compara con periodos anteriores y ajusta tu estrategia."
+            }
+          ],
+          "notice": {
+            "text": "Guía funcional basada en el catálogo actual. Los nombres de los controles pueden variar según la versión de la aplicación."
+          }
+        },
+        "ca": {
+          "title": "Analítiques i objectius",
+          "summary": "Consulta l’evolució de l’activitat i els objectius.",
+          "introduction": "Consulta l’evolució de l’activitat i els objectius. Disponibilitat: Pro i Enterprise.",
+          "steps": [
+            {
+              "title": "Preparar",
+              "body": "Tria un període d’anàlisi i un objectiu realista."
+            },
+            {
+              "title": "Configurar o revisar",
+              "body": "Consulta l’evolució de vendes i activitat."
+            },
+            {
+              "title": "Comprovar el resultat",
+              "body": "Compara amb períodes anteriors i ajusta l’estratègia."
+            }
+          ],
+          "notice": {
+            "text": "Guia funcional basada en el catàleg actual. Els noms dels controls poden variar segons la versió de l’aplicació."
+          }
+        },
+        "en": {
+          "title": "Analytics and goals",
+          "summary": "Track sales activity and progress towards goals.",
+          "introduction": "Track sales activity and progress towards goals. Availability: Pro and Enterprise.",
+          "steps": [
+            {
+              "title": "Prepare",
+              "body": "Choose a reporting period and a realistic goal."
+            },
+            {
+              "title": "Configure or review",
+              "body": "Review sales and activity trends."
+            },
+            {
+              "title": "Check the result",
+              "body": "Compare previous periods and adjust your strategy."
+            }
+          ],
+          "notice": {
+            "text": "Feature guide based on the current catalogue. Control labels may vary by app version."
+          }
+        },
+        "fr": {
+          "title": "Analyses et objectifs",
+          "summary": "Suivez votre activité et votre progression vers vos objectifs.",
+          "introduction": "Suivez votre activité et votre progression vers vos objectifs. Disponibilité: Pro et Enterprise.",
+          "steps": [
+            {
+              "title": "Préparer",
+              "body": "Choisissez une période d’analyse et un objectif réaliste."
+            },
+            {
+              "title": "Configurer ou vérifier",
+              "body": "Suivez l’évolution des ventes et de l’activité."
+            },
+            {
+              "title": "Contrôler le résultat",
+              "body": "Comparez les périodes précédentes et ajustez votre stratégie."
+            }
+          ],
+          "notice": {
+            "text": "Guide fonctionnel basé sur le catalogue actuel. Les libellés des commandes peuvent varier selon la version."
+          }
+        }
+      }
+    },
+    {
+      "slug": "contabilidad",
+      "category": "gestion-negocio",
+      "status": "published",
+      "related": [
+        "analiticas-objetivos",
+        "seguidores",
+        "asistente-integrado"
+      ],
+      "locales": {
+        "es": {
+          "title": "Contabilidad",
+          "summary": "Controla ingresos, gastos y rentabilidad.",
+          "introduction": "Controla ingresos, gastos y rentabilidad. Disponibilidad: Pro y Enterprise.",
+          "steps": [
+            {
+              "title": "Preparar",
+              "body": "Revisa ingresos y gastos asociados a tu actividad."
+            },
+            {
+              "title": "Configurar o revisar",
+              "body": "Contrasta las cifras con tus justificantes y movimientos reales."
+            },
+            {
+              "title": "Comprobar el resultado",
+              "body": "Utiliza el resultado como control de gestión, no como sustituto de tus obligaciones fiscales."
+            }
+          ],
+          "notice": {
+            "text": "Guía funcional basada en el catálogo actual. Los nombres de los controles pueden variar según la versión de la aplicación."
+          }
+        },
+        "ca": {
+          "title": "Comptabilitat",
+          "summary": "Controla ingressos, despeses i rendibilitat.",
+          "introduction": "Controla ingressos, despeses i rendibilitat. Disponibilitat: Pro i Enterprise.",
+          "steps": [
+            {
+              "title": "Preparar",
+              "body": "Revisa ingressos i despeses associats a l’activitat."
+            },
+            {
+              "title": "Configurar o revisar",
+              "body": "Contrasta les xifres amb justificants i moviments reals."
+            },
+            {
+              "title": "Comprovar el resultat",
+              "body": "Utilitza el resultat com a control de gestió, no com a substitut de les obligacions fiscals."
+            }
+          ],
+          "notice": {
+            "text": "Guia funcional basada en el catàleg actual. Els noms dels controls poden variar segons la versió de l’aplicació."
+          }
+        },
+        "en": {
+          "title": "Accounting",
+          "summary": "Track income, expenses and profitability.",
+          "introduction": "Track income, expenses and profitability. Availability: Pro and Enterprise.",
+          "steps": [
+            {
+              "title": "Prepare",
+              "body": "Review business revenue and expenses."
+            },
+            {
+              "title": "Configure or review",
+              "body": "Reconcile figures with actual transactions and supporting documents."
+            },
+            {
+              "title": "Check the result",
+              "body": "Use results for management, not as a substitute for tax obligations."
+            }
+          ],
+          "notice": {
+            "text": "Feature guide based on the current catalogue. Control labels may vary by app version."
+          }
+        },
+        "fr": {
+          "title": "Comptabilité",
+          "summary": "Suivez revenus, dépenses et rentabilité.",
+          "introduction": "Suivez revenus, dépenses et rentabilité. Disponibilité: Pro et Enterprise.",
+          "steps": [
+            {
+              "title": "Préparer",
+              "body": "Vérifiez les recettes et dépenses liées à votre activité."
+            },
+            {
+              "title": "Configurer ou vérifier",
+              "body": "Rapprochez les chiffres des justificatifs et mouvements réels."
+            },
+            {
+              "title": "Contrôler le résultat",
+              "body": "Utilisez les résultats pour la gestion, sans remplacer vos obligations fiscales."
+            }
+          ],
+          "notice": {
+            "text": "Guide fonctionnel basé sur le catalogue actuel. Les libellés des commandes peuvent varier selon la version."
+          }
+        }
+      }
+    },
+    {
+      "slug": "seguidores",
+      "category": "gestion-negocio",
+      "status": "published",
+      "related": [
+        "analiticas-objetivos",
+        "contabilidad",
+        "asistente-integrado"
+      ],
+      "locales": {
+        "es": {
+          "title": "Seguidores",
+          "summary": "Consulta las herramientas de gestión de seguidores.",
+          "introduction": "Consulta las herramientas de gestión de seguidores. Disponibilidad: Pro y Enterprise.",
+          "steps": [
+            {
+              "title": "Preparar",
+              "body": "Consulta la información de seguidores que esté disponible."
+            },
+            {
+              "title": "Configurar o revisar",
+              "body": "Identifica tendencias útiles para entender tu audiencia."
+            },
+            {
+              "title": "Comprobar el resultado",
+              "body": "Respeta las preferencias de los usuarios y evita acciones no autorizadas."
+            }
+          ],
+          "notice": {
+            "text": "Guía funcional basada en el catálogo actual. Los nombres de los controles pueden variar según la versión de la aplicación."
+          }
+        },
+        "ca": {
+          "title": "Seguidors",
+          "summary": "Consulta les eines de gestió de seguidors.",
+          "introduction": "Consulta les eines de gestió de seguidors. Disponibilitat: Pro i Enterprise.",
+          "steps": [
+            {
+              "title": "Preparar",
+              "body": "Consulta la informació de seguidors disponible."
+            },
+            {
+              "title": "Configurar o revisar",
+              "body": "Identifica tendències útils per entendre l’audiència."
+            },
+            {
+              "title": "Comprovar el resultat",
+              "body": "Respecta les preferències dels usuaris i evita accions no autoritzades."
+            }
+          ],
+          "notice": {
+            "text": "Guia funcional basada en el catàleg actual. Els noms dels controls poden variar segons la versió de l’aplicació."
+          }
+        },
+        "en": {
+          "title": "Followers",
+          "summary": "Access follower management tools.",
+          "introduction": "Access follower management tools. Availability: Pro and Enterprise.",
+          "steps": [
+            {
+              "title": "Prepare",
+              "body": "Review available follower information."
+            },
+            {
+              "title": "Configure or review",
+              "body": "Identify useful patterns to understand your audience."
+            },
+            {
+              "title": "Check the result",
+              "body": "Respect user preferences and avoid unauthorised actions."
+            }
+          ],
+          "notice": {
+            "text": "Feature guide based on the current catalogue. Control labels may vary by app version."
+          }
+        },
+        "fr": {
+          "title": "Abonnés",
+          "summary": "Accédez aux outils de gestion des abonnés.",
+          "introduction": "Accédez aux outils de gestion des abonnés. Disponibilité: Pro et Enterprise.",
+          "steps": [
+            {
+              "title": "Préparer",
+              "body": "Consultez les informations disponibles sur les abonnés."
+            },
+            {
+              "title": "Configurer ou vérifier",
+              "body": "Repérez les tendances utiles pour comprendre votre audience."
+            },
+            {
+              "title": "Contrôler le résultat",
+              "body": "Respectez les préférences et évitez les actions non autorisées."
+            }
+          ],
+          "notice": {
+            "text": "Guide fonctionnel basé sur le catalogue actuel. Les libellés des commandes peuvent varier selon la version."
+          }
+        }
+      }
+    },
+    {
+      "slug": "asistente-integrado",
+      "category": "gestion-negocio",
+      "status": "published",
+      "related": [
+        "analiticas-objetivos",
+        "contabilidad",
+        "seguidores"
+      ],
+      "locales": {
+        "es": {
+          "title": "Asistente integrado",
+          "summary": "3, 10 o 30 respuestas diarias según el plan; distinto de la IA que atiende compradores.",
+          "introduction": "3, 10 o 30 respuestas diarias según el plan; distinto de la IA que atiende compradores. Disponibilidad: Todos los planes.",
+          "steps": [
+            {
+              "title": "Preparar",
+              "body": "Plantea una pregunta concreta al asistente integrado."
+            },
+            {
+              "title": "Configurar o revisar",
+              "body": "Revisa la respuesta y comprueba los datos relevantes."
+            },
+            {
+              "title": "Comprobar el resultado",
+              "body": "Ten presente el límite diario de tu plan: 3, 10 o 30 respuestas."
+            }
+          ],
+          "notice": {
+            "text": "Guía funcional basada en el catálogo actual. Los nombres de los controles pueden variar según la versión de la aplicación."
+          }
+        },
+        "ca": {
+          "title": "Assistent integrat",
+          "summary": "3, 10 o 30 respostes diàries segons el pla; diferent de la IA que atén compradors.",
+          "introduction": "3, 10 o 30 respostes diàries segons el pla; diferent de la IA que atén compradors. Disponibilitat: Tots els plans.",
+          "steps": [
+            {
+              "title": "Preparar",
+              "body": "Fes una pregunta concreta a l’assistent integrat."
+            },
+            {
+              "title": "Configurar o revisar",
+              "body": "Revisa la resposta i comprova les dades rellevants."
+            },
+            {
+              "title": "Comprovar el resultat",
+              "body": "Tingues present el límit diari del pla: 3, 10 o 30 respostes."
+            }
+          ],
+          "notice": {
+            "text": "Guia funcional basada en el catàleg actual. Els noms dels controls poden variar segons la versió de l’aplicació."
+          }
+        },
+        "en": {
+          "title": "Built-in assistant",
+          "summary": "3, 10 or 30 replies per day by plan; separate from buyer-reply AI.",
+          "introduction": "3, 10 or 30 replies per day by plan; separate from buyer-reply AI. Availability: All plans.",
+          "steps": [
+            {
+              "title": "Prepare",
+              "body": "Ask the built-in assistant a specific question."
+            },
+            {
+              "title": "Configure or review",
+              "body": "Review its answer and verify relevant details."
+            },
+            {
+              "title": "Check the result",
+              "body": "Keep your plan's daily limit in mind: 3, 10 or 30 replies."
+            }
+          ],
+          "notice": {
+            "text": "Feature guide based on the current catalogue. Control labels may vary by app version."
+          }
+        },
+        "fr": {
+          "title": "Assistant intégré",
+          "summary": "3, 10 ou 30 réponses par jour selon la formule, distinct de l’IA qui répond aux acheteurs.",
+          "introduction": "3, 10 ou 30 réponses par jour selon la formule, distinct de l’IA qui répond aux acheteurs. Disponibilité: Toutes les formules.",
+          "steps": [
+            {
+              "title": "Préparer",
+              "body": "Posez une question précise à l’assistant intégré."
+            },
+            {
+              "title": "Configurer ou vérifier",
+              "body": "Vérifiez sa réponse et les données pertinentes."
+            },
+            {
+              "title": "Contrôler le résultat",
+              "body": "Respectez la limite quotidienne du forfait : 3, 10 ou 30 réponses."
+            }
+          ],
+          "notice": {
+            "text": "Guide fonctionnel basé sur le catalogue actuel. Les libellés des commandes peuvent varier selon la version."
+          }
+        }
+      }
+    },
+    {
+      "slug": "multicuenta",
+      "category": "gestion-negocio",
+      "status": "published",
+      "related": [
+        "analiticas-objetivos",
+        "contabilidad",
+        "seguidores"
+      ],
+      "locales": {
+        "es": {
+          "title": "Gestión multicuenta",
+          "summary": "Tres cuentas incluidas y una bandeja unificada en Enterprise.",
+          "introduction": "Tres cuentas incluidas y una bandeja unificada en Enterprise. Disponibilidad: Enterprise.",
+          "steps": [
+            {
+              "title": "Preparar",
+              "body": "Confirma que tienes autorización para gestionar cada cuenta y que lo permiten las normas de Vinted."
+            },
+            {
+              "title": "Configurar o revisar",
+              "body": "Identifica la cuenta correcta antes de actuar desde la bandeja unificada."
+            },
+            {
+              "title": "Comprobar el resultado",
+              "body": "Revisa cada operación y mantén separados los datos de las cuentas."
+            }
+          ],
+          "notice": {
+            "text": "Guía funcional basada en el catálogo actual. Los nombres de los controles pueden variar según la versión de la aplicación."
+          }
+        },
+        "ca": {
+          "title": "Gestió multicomptes",
+          "summary": "Tres comptes inclosos i una safata unificada a Enterprise.",
+          "introduction": "Tres comptes inclosos i una safata unificada a Enterprise. Disponibilitat: Enterprise.",
+          "steps": [
+            {
+              "title": "Preparar",
+              "body": "Confirma que tens autorització per gestionar cada compte i que ho permeten les normes de Vinted."
+            },
+            {
+              "title": "Configurar o revisar",
+              "body": "Identifica el compte correcte abans d’actuar des de la safata unificada."
+            },
+            {
+              "title": "Comprovar el resultat",
+              "body": "Revisa cada operació i mantén separades les dades dels comptes."
+            }
+          ],
+          "notice": {
+            "text": "Guia funcional basada en el catàleg actual. Els noms dels controls poden variar segons la versió de l’aplicació."
+          }
+        },
+        "en": {
+          "title": "Multi-account management",
+          "summary": "Three accounts included and a unified inbox with Enterprise.",
+          "introduction": "Three accounts included and a unified inbox with Enterprise. Availability: Enterprise.",
+          "steps": [
+            {
+              "title": "Prepare",
+              "body": "Confirm you are authorised to manage each account and that Vinted rules permit it."
+            },
+            {
+              "title": "Configure or review",
+              "body": "Identify the correct account before acting from the unified inbox."
+            },
+            {
+              "title": "Check the result",
+              "body": "Review each action and keep account data separate."
+            }
+          ],
+          "notice": {
+            "text": "Feature guide based on the current catalogue. Control labels may vary by app version."
+          }
+        },
+        "fr": {
+          "title": "Gestion multicomptes",
+          "summary": "Trois comptes inclus et boîte de réception unifiée avec Enterprise.",
+          "introduction": "Trois comptes inclus et boîte de réception unifiée avec Enterprise. Disponibilité: Enterprise.",
+          "steps": [
+            {
+              "title": "Préparer",
+              "body": "Confirmez votre autorisation pour chaque compte et la conformité aux règles de Vinted."
+            },
+            {
+              "title": "Configurer ou vérifier",
+              "body": "Identifiez le bon compte avant d’agir depuis la boîte unifiée."
+            },
+            {
+              "title": "Contrôler le résultat",
+              "body": "Vérifiez chaque opération et séparez les données des comptes."
+            }
+          ],
+          "notice": {
+            "text": "Guide fonctionnel basé sur le catalogue actuel. Les libellés des commandes peuvent varier selon la version."
+          }
+        }
+      }
+    },
+    {
+      "slug": "mover-anuncios",
+      "category": "gestion-negocio",
+      "status": "published",
+      "related": [
+        "analiticas-objetivos",
+        "contabilidad",
+        "seguidores"
+      ],
+      "locales": {
+        "es": {
+          "title": "Mover anuncios entre cuentas",
+          "summary": "Traslada artículos entre cuentas autorizadas sin volver a prepararlos manualmente.",
+          "introduction": "Traslada artículos entre cuentas autorizadas sin volver a prepararlos manualmente. Disponibilidad: Enterprise.",
+          "steps": [
+            {
+              "title": "Preparar",
+              "body": "Comprueba que el traslado está permitido y que controlas ambas cuentas."
+            },
+            {
+              "title": "Configurar o revisar",
+              "body": "Revisa fotos, descripción y datos del artículo antes de trasladarlo."
+            },
+            {
+              "title": "Comprobar el resultado",
+              "body": "Verifica el resultado y evita mantener anuncios duplicados prohibidos."
+            }
+          ],
+          "notice": {
+            "text": "Guía funcional basada en el catálogo actual. Los nombres de los controles pueden variar según la versión de la aplicación."
+          }
+        },
+        "ca": {
+          "title": "Mou anuncis entre comptes",
+          "summary": "Trasllada articles entre comptes autoritzats sense tornar-los a preparar manualment.",
+          "introduction": "Trasllada articles entre comptes autoritzats sense tornar-los a preparar manualment. Disponibilitat: Enterprise.",
+          "steps": [
+            {
+              "title": "Preparar",
+              "body": "Comprova que el trasllat està permès i controles tots dos comptes."
+            },
+            {
+              "title": "Configurar o revisar",
+              "body": "Revisa fotos, descripció i dades abans de traslladar l’article."
+            },
+            {
+              "title": "Comprovar el resultat",
+              "body": "Verifica el resultat i evita duplicats prohibits."
+            }
+          ],
+          "notice": {
+            "text": "Guia funcional basada en el catàleg actual. Els noms dels controls poden variar segons la versió de l’aplicació."
+          }
+        },
+        "en": {
+          "title": "Move listings between accounts",
+          "summary": "Transfer items between authorised accounts without preparing each listing again.",
+          "introduction": "Transfer items between authorised accounts without preparing each listing again. Availability: Enterprise.",
+          "steps": [
+            {
+              "title": "Prepare",
+              "body": "Check that the transfer is allowed and you control both accounts."
+            },
+            {
+              "title": "Configure or review",
+              "body": "Review photos, description and item details before transferring."
+            },
+            {
+              "title": "Check the result",
+              "body": "Verify the result and avoid prohibited duplicate listings."
+            }
+          ],
+          "notice": {
+            "text": "Feature guide based on the current catalogue. Control labels may vary by app version."
+          }
+        },
+        "fr": {
+          "title": "Transfert d’annonces",
+          "summary": "Déplacez les articles entre comptes autorisés sans les préparer à nouveau.",
+          "introduction": "Déplacez les articles entre comptes autorisés sans les préparer à nouveau. Disponibilité: Enterprise.",
+          "steps": [
+            {
+              "title": "Préparer",
+              "body": "Vérifiez que le transfert est autorisé et que vous contrôlez les deux comptes."
+            },
+            {
+              "title": "Configurer ou vérifier",
+              "body": "Vérifiez les photos, la description et les données avant le transfert."
+            },
+            {
+              "title": "Contrôler le résultat",
+              "body": "Contrôlez le résultat et évitez les doublons interdits."
+            }
+          ],
+          "notice": {
+            "text": "Guide fonctionnel basé sur le catalogue actuel. Les libellés des commandes peuvent varier selon la version."
+          }
+        }
+      }
+    },
+    {
+      "slug": "satisfaccion-compradores",
+      "category": "gestion-negocio",
+      "status": "published",
+      "related": [
+        "analiticas-objetivos",
+        "contabilidad",
+        "seguidores"
+      ],
+      "locales": {
+        "es": {
+          "title": "Satisfacción de compradores (beta)",
+          "summary": "Consulta el NPS estimado.",
+          "introduction": "Consulta el NPS estimado. Disponibilidad: Enterprise.",
+          "steps": [
+            {
+              "title": "Preparar",
+              "body": "Consulta el indicador de satisfacción estimado si la beta está disponible."
+            },
+            {
+              "title": "Configurar o revisar",
+              "body": "Interpreta el NPS como una aproximación, no como una medición definitiva."
+            },
+            {
+              "title": "Comprobar el resultado",
+              "body": "Contrasta el indicador con comentarios y experiencias reales."
+            }
+          ],
+          "notice": {
+            "text": "Guía funcional basada en el catálogo actual. Los nombres de los controles pueden variar según la versión de la aplicación."
+          }
+        },
+        "ca": {
+          "title": "Satisfacció de compradors (beta)",
+          "summary": "Consulta l’NPS estimat.",
+          "introduction": "Consulta l’NPS estimat. Disponibilitat: Enterprise.",
+          "steps": [
+            {
+              "title": "Preparar",
+              "body": "Consulta l’indicador de satisfacció estimat si la beta està disponible."
+            },
+            {
+              "title": "Configurar o revisar",
+              "body": "Interpreta l’NPS com una aproximació, no com una mesura definitiva."
+            },
+            {
+              "title": "Comprovar el resultat",
+              "body": "Contrasta l’indicador amb comentaris i experiències reals."
+            }
+          ],
+          "notice": {
+            "text": "Guia funcional basada en el catàleg actual. Els noms dels controls poden variar segons la versió de l’aplicació."
+          }
+        },
+        "en": {
+          "title": "Buyer satisfaction (beta)",
+          "summary": "View estimated NPS.",
+          "introduction": "View estimated NPS. Availability: Enterprise.",
+          "steps": [
+            {
+              "title": "Prepare",
+              "body": "Review the estimated satisfaction indicator if the beta is available."
+            },
+            {
+              "title": "Configure or review",
+              "body": "Treat NPS as an approximation, not a definitive measurement."
+            },
+            {
+              "title": "Check the result",
+              "body": "Compare it with real feedback and experiences."
+            }
+          ],
+          "notice": {
+            "text": "Feature guide based on the current catalogue. Control labels may vary by app version."
+          }
+        },
+        "fr": {
+          "title": "Satisfaction des acheteurs (bêta)",
+          "summary": "Consultez le NPS estimé.",
+          "introduction": "Consultez le NPS estimé. Disponibilité: Enterprise.",
+          "steps": [
+            {
+              "title": "Préparer",
+              "body": "Consultez l’indicateur de satisfaction estimé si la bêta est disponible."
+            },
+            {
+              "title": "Configurer ou vérifier",
+              "body": "Interprétez le NPS comme une approximation et non une mesure définitive."
+            },
+            {
+              "title": "Contrôler le résultat",
+              "body": "Comparez-le aux commentaires et expériences réels."
+            }
+          ],
+          "notice": {
+            "text": "Guide fonctionnel basé sur le catalogue actuel. Les libellés des commandes peuvent varier selon la version."
+          }
+        }
+      }
+    },
+    {
+      "slug": "modo-privado",
+      "category": "control-privacidad",
+      "status": "published",
+      "related": [
+        "acceso-movil"
+      ],
+      "locales": {
+        "es": {
+          "title": "Modo privado",
+          "summary": "Oculta nombres de compradores y datos de cuentas al compartir pantalla.",
+          "introduction": "Oculta nombres de compradores y datos de cuentas al compartir pantalla.",
+          "steps": [
+            {
+              "title": "Preparar",
+              "body": "Activa el modo privado antes de compartir pantalla o hacer capturas."
+            },
+            {
+              "title": "Configurar o revisar",
+              "body": "Comprueba que nombres y datos de cuentas están ocultos."
+            },
+            {
+              "title": "Comprobar el resultado",
+              "body": "Revisa la captura completa antes de enviarla a terceros."
+            }
+          ],
+          "notice": {
+            "text": "Guía funcional basada en el catálogo actual. Los nombres de los controles pueden variar según la versión de la aplicación."
+          }
+        },
+        "ca": {
+          "title": "Mode privat",
+          "summary": "Oculta noms de compradors i dades de comptes quan comparteixes pantalla.",
+          "introduction": "Oculta noms de compradors i dades de comptes quan comparteixes pantalla.",
+          "steps": [
+            {
+              "title": "Preparar",
+              "body": "Activa el mode privat abans de compartir pantalla o fer captures."
+            },
+            {
+              "title": "Configurar o revisar",
+              "body": "Comprova que els noms i dades dels comptes estan ocults."
+            },
+            {
+              "title": "Comprovar el resultat",
+              "body": "Revisa la captura completa abans d’enviar-la a tercers."
+            }
+          ],
+          "notice": {
+            "text": "Guia funcional basada en el catàleg actual. Els noms dels controls poden variar segons la versió de l’aplicació."
+          }
+        },
+        "en": {
+          "title": "Private mode",
+          "summary": "Hide buyer names and account details when sharing your screen.",
+          "introduction": "Hide buyer names and account details when sharing your screen.",
+          "steps": [
+            {
+              "title": "Prepare",
+              "body": "Enable private mode before screen sharing or taking screenshots."
+            },
+            {
+              "title": "Configure or review",
+              "body": "Check that names and account details are hidden."
+            },
+            {
+              "title": "Check the result",
+              "body": "Review the entire screenshot before sharing it with others."
+            }
+          ],
+          "notice": {
+            "text": "Feature guide based on the current catalogue. Control labels may vary by app version."
+          }
+        },
+        "fr": {
+          "title": "Mode privé",
+          "summary": "Masquez les noms des acheteurs et les données de compte lors du partage d’écran.",
+          "introduction": "Masquez les noms des acheteurs et les données de compte lors du partage d’écran.",
+          "steps": [
+            {
+              "title": "Préparer",
+              "body": "Activez le mode privé avant le partage d’écran ou les captures."
+            },
+            {
+              "title": "Configurer ou vérifier",
+              "body": "Vérifiez que les noms et données de comptes sont masqués."
+            },
+            {
+              "title": "Contrôler le résultat",
+              "body": "Examinez la capture complète avant de la transmettre."
+            }
+          ],
+          "notice": {
+            "text": "Guide fonctionnel basé sur le catalogue actuel. Les libellés des commandes peuvent varier selon la version."
+          }
+        }
+      }
+    },
+    {
+      "slug": "acceso-movil",
+      "category": "control-privacidad",
+      "status": "published",
+      "related": [
+        "modo-privado"
+      ],
+      "locales": {
+        "es": {
+          "title": "Desde el móvil",
+          "summary": "Instala Vinbot como aplicación web y consulta tu actividad.",
+          "introduction": "Instala Vinbot como aplicación web y consulta tu actividad.",
+          "steps": [
+            {
+              "title": "Preparar",
+              "body": "Abre Vinbot en el navegador de tu móvil."
+            },
+            {
+              "title": "Configurar o revisar",
+              "body": "Si tu navegador lo admite, añade la aplicación web a la pantalla de inicio."
+            },
+            {
+              "title": "Comprobar el resultado",
+              "body": "Accede y comprueba las funciones disponibles en tu dispositivo."
+            }
+          ],
+          "notice": {
+            "text": "Guía funcional basada en el catálogo actual. Los nombres de los controles pueden variar según la versión de la aplicación."
+          }
+        },
+        "ca": {
+          "title": "Des del mòbil",
+          "summary": "Instal·la Vinbot com a aplicació web i consulta l’activitat.",
+          "introduction": "Instal·la Vinbot com a aplicació web i consulta l’activitat.",
+          "steps": [
+            {
+              "title": "Preparar",
+              "body": "Obre Vinbot al navegador del mòbil."
+            },
+            {
+              "title": "Configurar o revisar",
+              "body": "Si el navegador ho permet, afegeix l’aplicació web a la pantalla d’inici."
+            },
+            {
+              "title": "Comprovar el resultat",
+              "body": "Accedeix-hi i comprova les funcions disponibles al dispositiu."
+            }
+          ],
+          "notice": {
+            "text": "Guia funcional basada en el catàleg actual. Els noms dels controls poden variar segons la versió de l’aplicació."
+          }
+        },
+        "en": {
+          "title": "Mobile access",
+          "summary": "Install Vinbot as a web app and check your activity.",
+          "introduction": "Install Vinbot as a web app and check your activity.",
+          "steps": [
+            {
+              "title": "Prepare",
+              "body": "Open Vinbot in your mobile browser."
+            },
+            {
+              "title": "Configure or review",
+              "body": "If supported, add the web app to your home screen."
+            },
+            {
+              "title": "Check the result",
+              "body": "Sign in and check the features available on your device."
+            }
+          ],
+          "notice": {
+            "text": "Feature guide based on the current catalogue. Control labels may vary by app version."
+          }
+        },
+        "fr": {
+          "title": "Accès mobile",
+          "summary": "Installez Vinbot comme application web et suivez votre activité.",
+          "introduction": "Installez Vinbot comme application web et suivez votre activité.",
+          "steps": [
+            {
+              "title": "Préparer",
+              "body": "Ouvrez Vinbot dans le navigateur mobile."
+            },
+            {
+              "title": "Configurer ou vérifier",
+              "body": "Si le navigateur le permet, ajoutez l’application web à l’écran d’accueil."
+            },
+            {
+              "title": "Contrôler le résultat",
+              "body": "Connectez-vous et vérifiez les fonctions disponibles sur votre appareil."
+            }
+          ],
+          "notice": {
+            "text": "Guide fonctionnel basé sur le catalogue actuel. Les libellés des commandes peuvent varier selon la version."
+          }
+        }
+      }
+    }
   ]
 }

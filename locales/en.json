@@ -26,13 +26,13 @@
   },
   "hero": {
     "eyebrow": "AUTOMATION FOR ACTIVE VINTED SELLERS",
-    "title": "Less repetitive work. More control over your operation.",
-    "description": "Vinbot brings together tools to prepare listings, keep your items active and configure automations based on how you sell.",
-    "primary_label": "Request early access",
+    "title": "Take your Vinted business to the next level.",
+    "description": "Automate negotiations, create AI listings, organise shipping and manage your activity in one workspace.",
+    "primary_label": "Start your 7-day free trial",
     "secondary_label": "Explore features",
     "primary_url": "https://start.vinbot.app/",
     "secondary_url": "#guias",
-    "note": "Initial access is limited to sellers with active inventory and workflows."
+    "note": "No card · €0 today · We remind you before the trial ends"
   },
   "dashboard": {
     "kicker": "CONTROL PANEL",
@@ -127,9 +127,9 @@
       "description": "Keep buyers informed at every stage of the purchase with customisable updates."
     },
     {
-      "tag": "COMING SOON",
-      "title": "Automatic messages for likes",
-      "description": "This feature will be available soon."
+      "tag": "Pro and Enterprise",
+      "title": "Offers to favourites",
+      "description": "Send messages or offers to interested buyers, including bundle offers."
     },
     {
       "tag": "RULES",
@@ -216,9 +216,9 @@
       "href": "#mensajes-automaticos"
     },
     {
-      "tag": "COMING SOON",
-      "title": "Automatic messages for likes",
-      "description": "This feature will be available soon.",
+      "tag": "Pro and Enterprise",
+      "title": "Offers to favourites",
+      "description": "Send messages or offers to interested buyers, including bundle offers.",
       "href": "#respuestas-a-likes"
     },
     {
@@ -252,7 +252,7 @@
         "Fill in About your business if you want the AI to use that information in descriptions and keywords; review and edit the draft before publishing."
       ],
       "closing": "Replace the example values with your shop details or leave optional fields blank. Always review generated text before publishing.",
-      "cta": "Request early access",
+      "cta": "Start your 7-day free trial",
       "image": "/assets/DRAFTS%20IA.png",
       "image_alt": "AI-assisted listing drafts",
       "side": "left"
@@ -269,7 +269,7 @@
         "Search or filter the products and select the ones to renew; Select all and None apply to the item selection."
       ],
       "closing": "Only selected items from enabled accounts are renewed. The daily limit applies per account; choose a cautious frequency and limit.",
-      "cta": "Request early access",
+      "cta": "Start your 7-day free trial",
       "image": "/assets/RENEWAL%20IA.png",
       "image_alt": "Article renewal workflow in Vinbot",
       "side": "right"
@@ -288,22 +288,22 @@
         "Return to the section whenever you need to edit a message or switch an update on or off.",
         "Set up the automatic message sent when a buyer shares a product with you."
       ],
-      "closing": "Activate only the messages that suit the way you manage orders. Messages triggered by likes are a separate feature and are coming soon.",
-      "cta": "Request early access",
+      "closing": "Thank buyers and configure shipping and delivery updates.",
+      "cta": "Start your 7-day free trial",
       "image": "/assets/vinbot/mascota/vinbot-missatges.png",
       "image_alt": "Vinbot mascot for the automatic messages guide",
       "side": "left"
     },
     {
       "id": "respuestas-a-likes",
-      "tag": "COMING SOON",
-      "title": "Automatic messages when likes are received",
-      "text": "Automatic messages when likes are received will be available soon. This feature cannot be enabled yet.",
+      "tag": "Pro and Enterprise",
+      "title": "Offers to favourites",
+      "text": "Send messages or offers to interested buyers, including bundle offers.",
       "points": [],
-      "closing": "Coming soon",
-      "cta": "Request early access",
+      "closing": "Pro and Enterprise",
+      "cta": "Start your 7-day free trial",
       "image": "/assets/LIKES%20IA.png",
-      "image_alt": "Preview of automatic messages for likes",
+      "image_alt": "Offers to favourites",
       "side": "left"
     },
     {
@@ -318,7 +318,7 @@
         "Review activity for new conversations and negotiations."
       ],
       "closing": "Configuration changes take effect immediately for new conversations and negotiations.",
-      "cta": "Request early access",
+      "cta": "Start your 7-day free trial",
       "image": "/assets/NEGITIATION%20IA.png",
       "image_alt": "Vinbot negotiation bot",
       "side": "right"
@@ -335,7 +335,7 @@
         "Enable Send a message with each offer only if you also want the bot to message the buyer when it sends an offer."
       ],
       "closing": "Set the limits first: when you configure both a percentage and a euro maximum, the more restrictive limit applies. Changes affect new negotiations.",
-      "cta": "Request early access",
+      "cta": "Start your 7-day free trial",
       "image": "/assets/STATS%20NEGOTIATION.png",
       "image_alt": "Vinbot negotiation strategy settings",
       "side": "left"
@@ -352,7 +352,7 @@
         "Use the lot editor to record and update purchases and review their profitability."
       ],
       "closing": "The screenshot contains demo items. In your account, check the item details and account before syncing or relisting.",
-      "cta": "Request early access",
+      "cta": "Start your 7-day free trial",
       "image": "/assets/inventario-vinbot-demo-en.png",
       "image_alt": "Vinbot inventory overview in a clean, organised view",
       "side": "left"
@@ -395,11 +395,11 @@
       "image_alt": "Negotiation limits and strategy settings"
     },
     {
-      "category": "COMING SOON",
-      "title": "Automatic messages for likes — Coming soon",
-      "description": "Automatic messages when likes are received will be available soon.",
+      "category": "Pro and Enterprise",
+      "title": "Offers to favourites",
+      "description": "Send messages or offers to interested buyers, including bundle offers.",
       "image": "/assets/LIKES%20IA.png",
-      "image_alt": "Preview of automatic messages for likes"
+      "image_alt": "Offers to favourites"
     },
     {
       "category": "LOTES",
