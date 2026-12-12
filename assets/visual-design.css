@@ -127,3 +127,102 @@ body:has(.hero-layout) .feature-filters button:focus-visible { outline:3px solid
   body:has(.hero-layout) .feature-filters { justify-content:flex-start; margin-bottom:16px; }
   body:has(.hero-layout) .storefront-feature { min-height:88px; padding:13px 9px; }
 }
+
+/* Signature storefront: spacious first impression and consistent surfaces. */
+body:has(.hero-layout) .hero {
+  padding: clamp(134px, 11vw, 164px) 0 clamp(58px, 6vw, 88px)!important;
+  background: radial-gradient(ellipse at 86% 20%,#245fbe 0%,transparent 45%),linear-gradient(130deg,#0b2041 0%,#153a73 100%)!important;
+}
+body:has(.hero-layout) .site-header {
+  border-color:#d4e2f2!important;
+  box-shadow:0 12px 38px #091c3b1a!important;
+}
+body:has(.hero-layout) .nav-links a,
+body:has(.hero-layout) .nav-login { color:#233d60; }
+body:has(.hero-layout) .nav-links a:hover,
+body:has(.hero-layout) .nav-login:hover { color:#154fa8; }
+body:has(.hero-layout) .hero-presentation {
+  padding:12px!important;
+  border-color:#ffffff4d!important;
+  border-radius:22px!important;
+  background:linear-gradient(145deg,#ffffff22,#ffffff0b)!important;
+  box-shadow:0 28px 75px #07162f66,0 1px 0 #ffffff22 inset!important;
+}
+body:has(.hero-layout) .hero-demo-frame { border-radius:14px!important; }
+body:has(.hero-layout) .hero-video-play { background:#124dac; }
+body:has(.hero-layout) .hero-video-play:hover { background:#0d397e; }
+body:has(.hero-layout) .hero-note { display:flex; align-items:center; gap:7px; }
+body:has(.hero-layout) .product-section,
+body:has(.hero-layout) .pricing-section,
+body:has(.hero-layout) .reviews-section,
+body:has(.hero-layout) .faq-section { scroll-margin-top:110px; }
+body:has(.hero-layout) .product-section { padding:clamp(56px,7vw,94px) 0!important; }
+body:has(.hero-layout) .pricing-section { padding:clamp(56px,7vw,94px) 0!important; }
+body:has(.hero-layout) .storefront-heading,
+body:has(.hero-layout) .section-heading h2 { text-wrap:balance; }
+body:has(.hero-layout) .storefront-feature-grid { gap:12px; }
+body:has(.hero-layout) .storefront-feature {
+  border-radius:16px!important;
+  box-shadow:0 6px 18px #122e5c0d!important;
+}
+body:has(.hero-layout) .storefront-feature-icon {
+  width:40px; height:40px; border-radius:12px;
+  background:#e8f1ff!important;
+}
+body:has(.hero-layout) .billing-toggle {
+  border:1px solid #c8d8ec;
+  padding:5px;
+  background:#fff;
+  box-shadow:0 5px 16px #132f5a0d;
+}
+body:has(.hero-layout) .billing-option { min-height:40px; color:#344c6c; }
+body:has(.hero-layout) .billing-option.is-active { color:#fff; background:#153f7b; }
+body:has(.hero-layout) .pricing-grid { gap:16px!important; }
+body:has(.hero-layout) .pricing-card {
+  border-radius:22px!important;
+  box-shadow:0 14px 36px #193b7012!important;
+}
+body:has(.hero-layout) .pricing-card[data-plan-id="pro"] {
+  box-shadow:0 18px 48px #2456a52b!important;
+}
+body:has(.hero-layout) .pricing-card .pricing-badges { min-height:28px; }
+body:has(.hero-layout) .pricing-card .pricing-badges:empty { display:flex!important; visibility:hidden; }
+body:has(.hero-layout) .pricing-card .pricing-description { min-height:4.5em; }
+body:has(.hero-layout) .pricing-card .pricing-account-note { min-height:3.1em; }
+body:has(.hero-layout) .pricing-card .pricing-features li { color:#344c6c; }
+body:has(.hero-layout) .pricing-card .pricing-price span { color:#425673; }
+body:has(.hero-layout) .pricing-card .pricing-extra-features > summary,
+body:has(.hero-layout) .plan-match > summary { color:#174f9f; }
+body:has(.hero-layout) .review-card { border:1px solid #d5e2f1; box-shadow:0 8px 24px #102f5a0d!important; }
+body:has(.hero-layout) .review-card blockquote { color:#233d60; }
+body:has(.hero-layout) .faq-item { border-color:#ccdaeb; box-shadow:0 4px 14px #14346008; }
+body:has(.hero-layout) .faq-item summary { color:#173451; min-height:60px; }
+body:has(.hero-layout) .faq-item p { color:#425673; }
+body:has(.hero-layout) .faq-item[open] { background:#fff!important; border-color:#9bbbe8; }
+body:has(.hero-layout) .compact-guide-section { padding:clamp(32px,4vw,48px) 0!important; }
+body:has(.hero-layout) .compact-guide-inner { gap:24px; }
+@media (max-width:900px) {
+  body:has(.hero-layout) .hero { padding-top:120px!important; }
+  body:has(.hero-layout) .pricing-card .pricing-badges:empty { display:none!important; }
+  body:has(.hero-layout) .pricing-card .pricing-badges,
+  body:has(.hero-layout) .pricing-card .pricing-description,
+  body:has(.hero-layout) .pricing-card .pricing-account-note { min-height:0; }
+}
+@media (max-width:640px) {
+  body:has(.hero-layout) .hero { padding:108px 0 42px!important; }
+  body:has(.hero-layout) .hero-presentation { padding:8px!important; border-radius:17px!important; }
+  body:has(.hero-layout) .storefront-feature-grid { gap:9px; }
+  body:has(.hero-layout) .storefront-feature-icon { width:36px; height:36px; }
+  body:has(.hero-layout) .product-section,
+  body:has(.hero-layout) .pricing-section { padding:50px 0!important; }
+}
+@media (hover:hover) and (prefers-reduced-motion:no-preference) {
+  body:has(.hero-layout) .storefront-feature:hover { border-color:#91b5e9!important; box-shadow:0 12px 28px #163a721a!important; }
+  body:has(.hero-layout) .faq-item:hover { border-color:#a6c1e6; }
+}
+@media (prefers-reduced-motion:reduce) {
+  body:has(.hero-layout) .pricing-card,
+  body:has(.hero-layout) .faq-item,
+  body:has(.hero-layout) .storefront-feature-arrow { transition:none!important; }
+  body:has(.hero-layout) .pricing-card:hover { transform:none; }
+}
