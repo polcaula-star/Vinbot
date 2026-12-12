@@ -124,7 +124,9 @@
       "cookies": "Cookies",
       "legal": "Aviso legal",
       "preset": "Ejemplos rápidos",
-      "calcLink": "Calcula cuánto podrías ganar"
+      "calcLink": "Calcula cuánto podrías ganar",
+      "inputHint": "Introduce cualquier número de referidos, también por encima de 100.",
+      "inputInvalid": "Introduce un número entero válido, igual o superior a cero."
     },
     "ca": {
       "nav": "Afiliats",
@@ -221,7 +223,9 @@
       "cookies": "Galetes",
       "legal": "Avís legal",
       "preset": "Exemples ràpids",
-      "calcLink": "Calcula quant podries guanyar"
+      "calcLink": "Calcula quant podries guanyar",
+      "inputHint": "Introdueix qualsevol nombre de referits, també per sobre de 100.",
+      "inputInvalid": "Introdueix un nombre enter vàlid, igual o superior a zero."
     },
     "en": {
       "nav": "Affiliates",
@@ -318,7 +322,9 @@
       "cookies": "Cookies",
       "legal": "Legal notice",
       "preset": "Quick examples",
-      "calcLink": "Calculate your potential earnings"
+      "calcLink": "Calculate your potential earnings",
+      "inputHint": "Enter any number of referrals, including more than 100.",
+      "inputInvalid": "Enter a valid whole number of zero or more."
     },
     "fr": {
       "nav": "Affiliation",
@@ -415,7 +421,9 @@
       "cookies": "Cookies",
       "legal": "Mentions légales",
       "preset": "Exemples rapides",
-      "calcLink": "Estimez vos revenus"
+      "calcLink": "Estimez vos revenus",
+      "inputHint": "Saisissez un nombre de parrainages, même supérieur à 100.",
+      "inputInvalid": "Saisissez un nombre entier valide supérieur ou égal à zéro."
     },
     "de": {
       "nav": "Partnerprogramm",
@@ -512,7 +520,9 @@
       "cookies": "Cookies (EN)",
       "legal": "Impressum (EN)",
       "preset": "Schnellbeispiele",
-      "calcLink": "Berechne deine möglichen Einnahmen"
+      "calcLink": "Berechne deine möglichen Einnahmen",
+      "inputHint": "Gib eine beliebige Anzahl geworbener Nutzer ein, auch mehr als 100.",
+      "inputInvalid": "Gib eine gültige ganze Zahl ab null ein."
     },
     "it": {
       "nav": "Affiliati",
@@ -609,7 +619,9 @@
       "cookies": "Cookie (EN)",
       "legal": "Note legali (EN)",
       "preset": "Esempi rapidi",
-      "calcLink": "Calcola i tuoi possibili guadagni"
+      "calcLink": "Calcola i tuoi possibili guadagni",
+      "inputHint": "Inserisci qualsiasi numero di utenti invitati, anche oltre 100.",
+      "inputInvalid": "Inserisci un numero intero valido, pari o superiore a zero."
     },
     "pt": {
       "nav": "Afiliados",
@@ -706,7 +718,9 @@
       "cookies": "Cookies (EN)",
       "legal": "Aviso legal (EN)",
       "preset": "Exemplos rápidos",
-      "calcLink": "Calcula quanto poderias ganhar"
+      "calcLink": "Calcula quanto poderias ganhar",
+      "inputHint": "Introduz qualquer número de utilizadores referidos, mesmo acima de 100.",
+      "inputInvalid": "Introduz um número inteiro válido, igual ou superior a zero."
     }
   }
 }

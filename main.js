@@ -2789,9 +2789,8 @@ async function setUpPresentation() {
     let entry={src:'/assets/vinbot/presentation/vinbot-'+activeLocale+'.mp4',poster:conventionalPoster,captions:''};
     const config=await fetch('/content/presentation.json',{cache:'no-cache'});
     if(config.ok){const data=await config.json();entry={...entry,...data.videos?.[activeLocale]};}
-    const poster=await mediaExists(entry.poster||conventionalPoster,'image/');
+    const [poster,source]=await Promise.all([mediaExists(entry.poster||conventionalPoster,'image/'),mediaExists(entry.src,'video/')]);
     if(poster){image.src=poster;video.poster=poster;}else{video.poster=image.src;}
-    const source=await mediaExists(entry.src,'video/');
     if(!source){showPreview();return;}
     video.src=source;
     if(entry.captions&&localUrl(entry.captions)){const track=document.createElement('track');track.kind='captions';track.src=localUrl(entry.captions);track.srclang=activeLocale;track.label=localeNames[activeLocale];video.append(track);}
@@ -2949,6 +2948,7 @@ function renderPricing(pageCopy, recommendedPlanId = selectedRecommendedPlan) {
     choose.dataset.planId = plan.id;
     choose.dataset.conversionSource = 'pricing';
     choose.dataset.billing = selectedBillingPeriod;
+    if(campaignFocus)choose.dataset.campaignFocus=campaignFocus;
     choose.setAttribute('aria-label', `${pageCopy.choosePlan}: ${plan.name}`);
     choose.append(document.createTextNode(pageCopy.choosePlan), makeIcon('arrow-right'));
     const trial = document.createElement('p');
@@ -3313,6 +3313,23 @@ for(const [locale,d] of Object.entries(extraLocales)){
   reviewUi[locale]={...reviewUi.en,empty:d.empty};
 }
 
+const campaignCopy={"es":{"hint":"Introduce cualquier número de referidos, también por encima de 100.","invalid":"Introduce un número entero válido, igual o superior a cero.","more":"Explora todas las funciones","automation":["Automatiza las tareas repetitivas de tu Vinted.","Configura la negociación, las ofertas a favoritos y el seguimiento de compradores desde Vinbot."],"ai":["Crea anuncios con IA a partir de tus fotos.","Prepara títulos, descripciones y borradores. Revisa los datos antes de publicar y organiza tu inventario."],"business":["Gestiona tu negocio de Vinted desde un solo panel.","Organiza inventario, lotes, pedidos y resultados. Consulta tus ingresos y gastos y gestiona las cuentas que tengas autorizadas."]},"ca":{"hint":"Introdueix qualsevol nombre de referits, també per sobre de 100.","invalid":"Introdueix un nombre enter vàlid, igual o superior a zero.","more":"Explora totes les funcionalitats","automation":["Automatitza les tasques repetitives del teu Vinted.","Configura la negociació, les ofertes a favorits i el seguiment de compradors des de Vinbot."],"ai":["Crea anuncis amb IA a partir de les teves fotos.","Prepara títols, descripcions i esborranys. Revisa les dades abans de publicar i organitza l’inventari."],"business":["Gestiona el teu negoci de Vinted des d’un sol panell.","Organitza inventari, lots, comandes i resultats. Consulta ingressos i despeses i gestiona els comptes que tinguis autoritzats."]},"en":{"hint":"Enter any number of referrals, including more than 100.","invalid":"Enter a valid whole number of zero or more.","more":"Explore all features","automation":["Automate repetitive work on Vinted.","Configure negotiations, offers to favourites and buyer follow-ups in Vinbot."],"ai":["Create AI listings from your photos.","Prepare titles, descriptions and drafts. Check details before publishing and organise inventory."],"business":["Manage your Vinted business from one dashboard.","Organise inventory, lots, orders and results. Review income and expenses and manage accounts you are authorised to use."]},"fr":{"hint":"Saisissez un nombre de parrainages, même supérieur à 100.","invalid":"Saisissez un nombre entier valide supérieur ou égal à zéro.","more":"Découvrir toutes les fonctionnalités","automation":["Automatisez les tâches répétitives sur Vinted.","Configurez la négociation, les offres aux favoris et le suivi des acheteurs dans Vinbot."],"ai":["Créez des annonces IA à partir de vos photos.","Préparez titres, descriptions et brouillons. Vérifiez les données avant publication et organisez votre inventaire."],"business":["Gérez votre activité Vinted depuis un tableau de bord.","Organisez inventaire, lots, commandes et résultats. Consultez recettes et dépenses et gérez les comptes autorisés."]},"de":{"hint":"Gib eine beliebige Anzahl geworbener Nutzer ein, auch mehr als 100.","invalid":"Gib eine gültige ganze Zahl ab null ein.","more":"Alle Funktionen entdecken","automation":["Automatisiere wiederkehrende Aufgaben auf Vinted.","Konfiguriere Verhandlungen, Angebote an Favoriten und die Nachverfolgung von Käufern in Vinbot."],"ai":["Erstelle KI-Anzeigen aus deinen Fotos.","Bereite Titel, Beschreibungen und Entwürfe vor. Prüfe die Daten vor der Veröffentlichung und organisiere dein Inventar."],"business":["Verwalte dein Vinted-Geschäft in einem Dashboard.","Organisiere Inventar, Einkaufspakete, Bestellungen und Ergebnisse. Prüfe Einnahmen und Ausgaben und verwalte autorisierte Konten."]},"it":{"hint":"Inserisci qualsiasi numero di utenti invitati, anche oltre 100.","invalid":"Inserisci un numero intero valido, pari o superiore a zero.","more":"Esplora tutte le funzionalità","automation":["Automatizza le attività ripetitive su Vinted.","Configura negoziazioni, offerte ai preferiti e follow-up degli acquirenti in Vinbot."],"ai":["Crea annunci con IA a partire dalle tue foto.","Prepara titoli, descrizioni e bozze. Verifica i dati prima di pubblicare e organizza l’inventario."],"business":["Gestisci la tua attività Vinted da un unico pannello.","Organizza inventario, lotti, ordini e risultati. Controlla entrate e spese e gestisci gli account autorizzati."]},"pt":{"hint":"Introduz qualquer número de utilizadores referidos, mesmo acima de 100.","invalid":"Introduz um número inteiro válido, igual ou superior a zero.","more":"Explorar todas as funcionalidades","automation":["Automatiza as tarefas repetitivas na Vinted.","Configura negociações, ofertas a favoritos e seguimento de compradores na Vinbot."],"ai":["Cria anúncios com IA a partir das tuas fotos.","Prepara títulos, descrições e rascunhos. Revê os dados antes de publicar e organiza o inventário."],"business":["Gere o teu negócio na Vinted num único painel.","Organiza inventário, lotes, encomendas e resultados. Consulta receitas e despesas e gere as contas autorizadas."]}};
+const campaignFeatures={automation:['bot-negociador','ofertas-favoritos','seguimiento-chats'],ai:['anuncios-ia','publicar-borradores','inventario'],business:['lotes-rentabilidad','contabilidad','calendario-envios']};
+const rawFocus=new URLSearchParams(location.search).get('focus');
+const campaignFocus=Object.prototype.hasOwnProperty.call(campaignFeatures,rawFocus)?rawFocus:null;
+function setupCampaignLanding(){
+ if(!campaignFocus)return;
+ const t=campaignCopy[activeLocale],values=t[campaignFocus],heading=document.querySelector('[data-storefront="headline"]'),description=document.querySelector('[data-storefront="sub"]');
+ if(!heading||!description)return;
+ heading.textContent=values[0];description.textContent=values[1];document.title='Vinbot | '+values[0];document.querySelector('meta[name="description"]')?.setAttribute('content',values[1]);
+ const row=document.createElement('div');row.className='campaign-feature-links';
+ const groupItems=productContent[activeLocale].groups.flatMap((group,gi)=>group.items.map((item,ii)=>({item,slug:featureGuideIds[gi][ii]})));
+ for(const slug of campaignFeatures[campaignFocus]){const data=groupItems.find(x=>x.slug===slug);if(!data)continue;const link=document.createElement('a');link.href=guideUrl(slug);link.dataset.featureId=slug;link.append(makeIcon(data.item.icon),document.createTextNode(data.item.title));row.append(link);}
+ const more=document.createElement('a');more.href='#funcionalidades';more.className='campaign-more';more.textContent=t.more+' →';row.append(more);description.after(row);
+ document.querySelectorAll('[data-conversion-source]').forEach(a=>a.dataset.campaignFocus=campaignFocus);
+ document.body.dataset.campaignFocus=campaignFocus;
+}
+
 async function loadLanding() {
   const pageCopy = copy[activeLocale];
   applyCopy(pageCopy);
@@ -3322,6 +3339,7 @@ async function loadLanding() {
   renderStorefrontReviews();
   renderProductFeatures();
   initTimeEstimator();
+  setupCampaignLanding();
   setUpPresentation();
   renderLanguageSwitchers(pageCopy);
   setUpMenu(pageCopy);
