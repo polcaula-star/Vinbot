@@ -861,3 +861,6 @@ h4,
   .feature-link:hover,
   .feature-link:focus-visible { transform: none; }
 }
+
+/* Official star head supplied by Vinbot; preserve original artwork and clip exterior black backdrop in the UI. */
+img[src$="image-1797092650584.jpg"]{object-fit:contain;clip-path:polygon(55% 3%,59% 3%,60% 6%,66% 7%,73% 10%,82% 15%,91% 23%,94% 28%,95% 33%,93% 36%,89% 36%,90% 39%,85% 40%,80% 39%,85% 43%,94% 49%,96% 52%,96% 55%,88% 62%,79% 70%,76% 74%,78% 89%,79% 94%,77% 97%,72% 96%,51% 82%,26% 93%,23% 93%,22% 90%,26% 70%,19% 61%,9% 47%,9% 42%,13% 39%,31% 33%,36% 28%,32% 26%,26% 29%,26% 26%,34% 24%,27% 22%,24% 18%,24% 14%,28% 10%,36% 7%,48% 6%,55% 6%);background:transparent!important}

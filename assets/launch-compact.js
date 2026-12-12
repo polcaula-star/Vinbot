@@ -55,8 +55,8 @@
     root.replaceChildren(...blocks,allLink);
   }
   function media(){
-    const logo='/assets/vinbot/brand/vinbot-star.webp';
-    fetch(logo,{method:'HEAD'}).then(r=>{if(!r.ok||!/^image\//i.test(r.headers.get('content-type')||''))return;document.querySelectorAll('.brand img,.guide-brand img,.legal-brand img,.hero-demo-brand img').forEach(img=>{img.src=logo;});document.querySelectorAll('link[rel="icon"]').forEach(x=>{x.href=logo;x.type='image/webp';});}).catch(()=>{});
+    const logo='/assets/vinbot/brand/image-1797092650584.jpg';
+    fetch(logo,{method:'HEAD'}).then(r=>{if(!r.ok||!/^image\//i.test(r.headers.get('content-type')||''))return;document.querySelectorAll('.brand img,.guide-brand img,.legal-brand img,.hero-demo-brand img').forEach(img=>{img.src=logo;});document.querySelectorAll('link[rel="icon"]').forEach(x=>{x.href=logo;x.type='image/jpeg';});}).catch(()=>{});
     const v=document.querySelector('#presentacion video');if(!v)return;
     const section=document.querySelector('#presentacion');const note=element('p','launch-video-language');note.hidden=true;v.insertAdjacentElement('afterend',note);
     const sync=()=>{const src=v.getAttribute('src')||v.currentSrc||'';note.hidden=v.hidden||lang==='es'||!src.includes('vinbot-es.mp4');note.textContent=labels.note;};

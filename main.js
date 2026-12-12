@@ -3266,11 +3266,18 @@ async function renderStorefrontReviews(){
       const card=document.createElement('article');card.className='review-card';
       const stars=document.createElement('div');stars.className='review-stars';stars.setAttribute('aria-label',x.rating+'/5'+(demo?' · '+t.example:''));stars.textContent='★'.repeat(x.rating)+'☆'.repeat(5-x.rating);
       const quote=document.createElement('blockquote');quote.textContent=x.locales?.[activeLocale]||x.text;
+      const author=document.createElement('div');author.className='review-author-row';
+      const avatar=document.createElement('span');avatar.className='review-avatar';avatar.setAttribute('aria-hidden','true');
+      const initials=demo?'':x.name.trim().split(/\s+/).slice(0,2).map(s=>Array.from(s)[0]||'').join('').toLocaleUpperCase();
+      if(initials)avatar.textContent=initials;else avatar.append(makeIcon('user-round'));
+      if(!demo&&x.photoConsent===true&&typeof x.photo==='string'&&/^\/assets\/vinbot\/reviews\/[a-zA-Z0-9._-]+\.(?:webp|png|jpe?g)$/i.test(x.photo)){
+        const photo=document.createElement('img');photo.src=x.photo;photo.alt='';photo.loading='lazy';photo.width=40;photo.height=40;photo.addEventListener('error',()=>photo.remove(),{once:true});avatar.append(photo);
+      }
       const name=document.createElement('p');name.className='review-author';name.textContent=x.name;
-      card.append(stars,quote,name);grid.append(card);
+      author.append(avatar,name);card.append(stars,quote,author);grid.append(card);
     }};
-    draw();grid.hidden=false;
-    if(entries.length>6){const button=document.createElement('button');button.type='button';button.className='button button-secondary review-expand';button.setAttribute('aria-controls','reviews-grid');button.setAttribute('aria-expanded','false');button.textContent=t.show+' ('+entries.length+')';grid.after(button);button.addEventListener('click',()=>{expanded=!expanded;draw();button.setAttribute('aria-expanded',String(expanded));button.textContent=expanded?t.less:t.show+' ('+entries.length+')';});}
+    draw();grid.hidden=false;window.lucide?.createIcons();
+    if(entries.length>6){const button=document.createElement('button');button.type='button';button.className='button button-secondary review-expand';button.setAttribute('aria-controls','reviews-grid');button.setAttribute('aria-expanded','false');button.textContent=t.show+' ('+entries.length+')';grid.after(button);button.addEventListener('click',()=>{expanded=!expanded;draw();window.lucide?.createIcons();button.setAttribute('aria-expanded',String(expanded));button.textContent=expanded?t.less:t.show+' ('+entries.length+')';});}
   }catch(e){console.warn('Vinbot reviews unavailable',e);}
 }
 
