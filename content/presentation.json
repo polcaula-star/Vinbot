@@ -1,7 +1,7 @@
 {
   "videos": {
     "es": {
-      "src": "",
+      "src": "/assets/vinbot/presentation/vinbot-es.mp4",
       "poster": "",
       "captions": ""
     },
@@ -11,7 +11,7 @@
       "captions": ""
     },
     "en": {
-      "src": "",
+      "src": "/assets/vinbot/presentation/vinbot-en.mp4",
       "poster": "",
       "captions": ""
     },
