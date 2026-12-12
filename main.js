@@ -16,30 +16,6 @@ const activeLocale = supportedLocales.includes(requestedLocale) ? requestedLocal
 let selectedBillingPeriod = 'monthly';
 let selectedRecommendedPlan = null;
 
-const featureProfiles = [
-  { id: 'drafts', category: 'borradores-ia', catalogId: 'borradores-con-ia', blockId: 'borradores-con-ia', image: '/assets/vinbot/screenshots/01-borradores-ia.png', icon: 'sparkles' },
-  { id: 'renewals', category: 'renovacion-visibilidad', catalogId: 'renovaciones', blockId: 'renovaciones', image: '/assets/vinbot/screenshots/02-renovaciones.png', icon: 'refresh-cw' },
-  {
-    id: 'event-messages',
-    category: 'mensajes-automaticos',
-    catalogId: 'mensajes-automaticos',
-    blockId: 'mensajes-automaticos',
-    article: 'mensajes-automaticos-eventos',
-    image: '/assets/vinbot/mascota/vinbot-missatges.png',
-    icon: 'messages-square',
-    videoUrls: {
-      ca: 'https://www.youtube.com/embed/0oXR1CP4OYM',
-      es: 'https://www.youtube.com/embed/LD0AIUaJuF4',
-      en: 'https://www.youtube.com/embed/ylNBS9wyrvY',
-      fr: 'https://www.youtube.com/embed/brTk0nd6UXs',
-    },
-  },
-  { id: 'likes', category: 'respuestas-likes', catalogId: 'respuestas-a-likes', blockId: 'respuestas-a-likes', image: '/assets/vinbot/screenshots/03-respuestas-likes.png', icon: 'heart' },
-  { id: 'negotiator', category: 'negociacion-reglas', catalogId: 'negociador-vinbot', blockId: 'negociador-vinbot', image: '/assets/vinbot/screenshots/04-negociador.png', icon: 'handshake' },
-  { id: 'strategy', category: 'estrategia-negociacion', catalogId: 'estrategia-de-negociacion', blockId: 'estrategia-de-negociacion', image: '/assets/vinbot/screenshots/05-estrategia-negociacion.png', icon: 'sliders-horizontal' },
-  { id: 'inventory', category: 'inventario-actividad', catalogId: 'inventario-y-actividad', blockId: 'inventario-y-actividad', image: '/assets/vinbot/screenshots/06-inventario-demo.png', icon: 'package-search' },
-];
-
 const copy = {
   es: {
     title: 'Vinbot | Automatiza tus ventas en Vinted',
@@ -332,7 +308,6 @@ const copy = {
     monthly: '/mes',
     basedOn: 'Recomendación según tus respuestas',
     resultPlanLabel: 'PLAN RECOMENDADO',
-    closeScreenshot: 'Cerrar',
     howEyebrow: 'CÓMO FUNCIONA',
     howTitle: 'Configuras una vez. Vinbot mantiene el ritmo.',
     howDescription: 'No sustituye tu criterio: ejecuta el trabajo repetitivo siguiendo las reglas que tú defines.',
@@ -344,14 +319,7 @@ const copy = {
     stepThreeText: 'Vinbot se ocupa de las tareas repetitivas mientras tú preparas pedidos y compras.',
     guidesEyebrow: 'GUÍAS VINBOT',
     guidesTitle: 'Configura Vinbot paso a paso.',
-    guidesDescription: 'Explicaciones paso a paso y videotutoriales disponibles para algunas funciones.',
-    videoUpcoming: 'Vídeo próximamente',
-    guideExpand: 'Ver explicación',
-    guideWritten: 'Abrir guía escrita',
-    guideSteps: 'Pasos para configurarla',
-    guideTip: 'Consejo',
-    guideVideo: 'Videotutorial',
-    zoomScreenshot: 'Ampliar captura',
+    guidesDescription: 'Consulta todas las guías publicadas, agrupadas por función.',
     faqEyebrow: 'PREGUNTAS FRECUENTES',
     faqTitle: 'Todo claro antes de empezar.',
     faqDescription: "Resuelve tus dudas sobre los planes, la automatización y la gestión de tu suscripción.",
@@ -829,7 +797,6 @@ const copy = {
     monthly: '/mes',
     basedOn: 'Recomanació segons les teves respostes',
     resultPlanLabel: 'PLA RECOMANAT',
-    closeScreenshot: 'Tancar',
     howEyebrow: 'COM FUNCIONA',
     howTitle: 'Configures una vegada. Vinbot manté el ritme.',
     howDescription: 'No substitueix el teu criteri: executa la feina repetitiva seguint les regles que tu defineixes.',
@@ -841,14 +808,7 @@ const copy = {
     stepThreeText: 'Vinbot s’ocupa de les tasques repetitives mentre tu prepares comandes i compres.',
     guidesEyebrow: 'GUIES VINBOT',
     guidesTitle: 'Configura Vinbot pas a pas.',
-    guidesDescription: 'Explicacions pas a pas i videotutorials disponibles per a algunes funcions.',
-    videoUpcoming: 'Vídeo pròximament',
-    guideExpand: 'Veure explicació',
-    guideWritten: 'Obrir guia escrita',
-    guideSteps: 'Passos per configurar-la',
-    guideTip: 'Consell',
-    guideVideo: 'Videotutorial',
-    zoomScreenshot: 'Ampliar captura',
+    guidesDescription: 'Consulta totes les guies publicades, agrupades per funció.',
     faqEyebrow: 'PREGUNTES FREQÜENTS',
     faqTitle: 'Tot clar abans de començar.',
     faqDescription: "Resol els dubtes sobre els plans, l’automatització i la gestió de la subscripció.",
@@ -1326,7 +1286,6 @@ const copy = {
     monthly: '/month',
     basedOn: 'Recommended based on your answers',
     resultPlanLabel: 'RECOMMENDED PLAN',
-    closeScreenshot: 'Close',
     howEyebrow: 'HOW IT WORKS',
     howTitle: 'Set it up once. Vinbot keeps the pace.',
     howDescription: 'It does not replace your judgement: it handles repetitive work according to the rules you set.',
@@ -1338,14 +1297,7 @@ const copy = {
     stepThreeText: 'Vinbot handles repetitive tasks while you prepare orders and source inventory.',
     guidesEyebrow: 'VINBOT GUIDES',
     guidesTitle: 'Set up Vinbot step by step.',
-    guidesDescription: 'Step-by-step explanations and video tutorials are available for selected features.',
-    videoUpcoming: 'Video coming soon',
-    guideExpand: 'See explanation',
-    guideWritten: 'Open written guide',
-    guideSteps: 'Setup steps',
-    guideTip: 'Tip',
-    guideVideo: 'Video tutorial',
-    zoomScreenshot: 'Enlarge screenshot',
+    guidesDescription: 'Browse all published guides, grouped by feature.',
     faqEyebrow: 'FREQUENTLY ASKED QUESTIONS',
     faqTitle: 'Everything clear before you start.',
     faqDescription: "Answers about plans, automation and managing your subscription.",
@@ -1823,7 +1775,6 @@ const copy = {
     monthly: '/mois',
     basedOn: 'Recommandation selon vos réponses',
     resultPlanLabel: 'FORMULE RECOMMANDÉE',
-    closeScreenshot: 'Fermer',
     howEyebrow: 'COMMENT ÇA MARCHE',
     howTitle: 'Vous configurez une fois. Vinbot garde le rythme.',
     howDescription: 'Il ne remplace pas votre jugement : il exécute le travail répétitif selon les règles que vous définissez.',
@@ -1835,14 +1786,7 @@ const copy = {
     stepThreeText: 'Vinbot gère les tâches répétitives pendant que vous préparez les commandes et sourcez des articles.',
     guidesEyebrow: 'GUIDES VINBOT',
     guidesTitle: 'Configurez Vinbot étape par étape.',
-    guidesDescription: 'Des explications étape par étape et des tutoriels vidéo sont disponibles pour certaines fonctionnalités.',
-    videoUpcoming: 'Vidéo prochainement',
-    guideExpand: 'Voir l’explication',
-    guideWritten: 'Ouvrir le guide écrit',
-    guideSteps: 'Étapes de configuration',
-    guideTip: 'Conseil',
-    guideVideo: 'Tutoriel vidéo',
-    zoomScreenshot: 'Agrandir la capture',
+    guidesDescription: 'Parcourez tous les guides publiés, classés par fonctionnalité.',
     faqEyebrow: 'QUESTIONS FRÉQUENTES',
     faqTitle: 'Tout est clair avant de commencer.',
     faqDescription: "Les réponses à vos questions sur les offres, l’automatisation et la gestion de votre abonnement.",
@@ -2033,8 +1977,6 @@ const copy = {
 
 const productContent = {
   "es": {
-    "heading": "Todo lo que puedes hacer con Vinbot",
-    "description": "Automatización, IA, catálogo y control de tu negocio en una sola plataforma.",
     "videoTitle": "Descubre cómo funciona Vinbot",
     "videoDescription": "Mira la presentación de todas las herramientas y cómo utilizarlas.",
     "trial": "Probar 7 días gratis",
@@ -2212,8 +2154,6 @@ const productContent = {
     ]
   },
   "ca": {
-    "heading": "Tot el que pots fer amb Vinbot",
-    "description": "Automatització, IA, catàleg i control del negoci en una sola plataforma.",
     "videoTitle": "Descobreix com funciona Vinbot",
     "videoDescription": "Mira la presentació de totes les eines i com utilitzar-les.",
     "trial": "Prova 7 dies gratis",
@@ -2391,8 +2331,6 @@ const productContent = {
     ]
   },
   "en": {
-    "heading": "Everything you can do with Vinbot",
-    "description": "Automation, AI, catalogue and business management in one workspace.",
     "videoTitle": "Discover how Vinbot works",
     "videoDescription": "Watch the product presentation and learn how to use the tools.",
     "trial": "Start your 7-day free trial",
@@ -2570,8 +2508,6 @@ const productContent = {
     ]
   },
   "fr": {
-    "heading": "Tout ce que Vinbot vous permet de faire",
-    "description": "Automatisation, IA, catalogue et pilotage de votre activité au même endroit.",
     "videoTitle": "Découvrez comment fonctionne Vinbot",
     "videoDescription": "Regardez la présentation des outils et de leur fonctionnement.",
     "trial": "Essayer 7 jours gratuitement",
@@ -2750,9 +2686,51 @@ const productContent = {
   }
 };
 const featureGuideIds=[["bot-negociador","ia-respuestas","ofertas-favoritos","seguimiento-chats","atencion-posventa"],["anuncios-ia","republicacion-automatica","republicacion-horas-punta","publicar-borradores","inventario","lotes-rentabilidad","fotos-nube"],["bandeja-chats","calendario-envios","avisos-personalizados"],["analiticas-objetivos","contabilidad","seguidores","asistente-integrado","multicuenta","mover-anuncios","satisfaccion-compradores"],["modo-privado","acceso-movil"]];
-const featureGuideCategories=["ventas-automatizacion","anuncios-inventario","chats-envios","gestion-negocio","control-privacidad"];
-const featureGuideLabels={"es":{"open":"Ver cómo funciona","all":"Ver todas las guías","search":"Buscar una guía","intro":"Cómo utilizar esta función","plan":"Disponibilidad","step":["Preparar","Configurar o revisar","Comprobar el resultado"],"note":"Guía funcional basada en el catálogo actual. Los nombres de los controles pueden variar según la versión de la aplicación."},"ca":{"open":"Veure com funciona","all":"Veure totes les guies","search":"Cerca una guia","intro":"Com utilitzar aquesta funció","plan":"Disponibilitat","step":["Preparar","Configurar o revisar","Comprovar el resultat"],"note":"Guia funcional basada en el catàleg actual. Els noms dels controls poden variar segons la versió de l’aplicació."},"en":{"open":"See how it works","all":"Browse all guides","search":"Search guides","intro":"How to use this feature","plan":"Availability","step":["Prepare","Configure or review","Check the result"],"note":"Feature guide based on the current catalogue. Control labels may vary by app version."},"fr":{"open":"Voir le fonctionnement","all":"Voir tous les guides","search":"Rechercher un guide","intro":"Comment utiliser cette fonction","plan":"Disponibilité","step":["Préparer","Configurer ou vérifier","Contrôler le résultat"],"note":"Guide fonctionnel basé sur le catalogue actuel. Les libellés des commandes peuvent varier selon la version."}};
-function renderProductFeatures(){const d=productContent[activeLocale],lab=featureGuideLabels[activeLocale],root=document.querySelector('#product-groups'),jump=document.querySelector('#product-jump');if(!root)return;if(jump){jump.setAttribute('aria-label',presentationCopy[activeLocale].nav);jump.replaceChildren(...d.groups.map((g,i)=>{const a=document.createElement('a');a.href='#product-group-'+i;a.textContent=g.title;return a;}));}root.replaceChildren(...d.groups.map((g,gi)=>{const section=document.createElement('section');section.className='product-group feature-group-new';section.id='product-group-'+gi;const head=document.createElement('div');head.className='product-group-heading';const heading=document.createElement('h2');heading.textContent=g.title;const count=document.createElement('span');count.className='feature-count';count.textContent=String(g.items.length).padStart(2,'0');head.append(heading,count);const grid=document.createElement('div');grid.className='product-grid feature-grid-new';g.items.forEach((item,ii)=>{const card=document.createElement('a');card.href=guideUrl(featureGuideIds[gi][ii]);card.className='product-feature feature-link';const symbol=document.createElement('span');symbol.className='product-symbol';symbol.append(makeIcon(item.icon));const title=document.createElement('h3');title.textContent=item.title;const description=document.createElement('p');description.textContent=item.description;card.append(symbol,title,description);const bottom=document.createElement('div');bottom.className='feature-card-bottom';if(item.plan){const plan=document.createElement('small');plan.className='product-plan';plan.textContent=item.plan;bottom.append(plan);}const more=document.createElement('span');more.className='feature-more';more.append(document.createTextNode(lab.open+' '),makeIcon('arrow-right'));bottom.append(more);card.append(bottom);grid.append(card);});section.append(head,grid);return section;}));}
+function renderProductFeatures() {
+  const d = productContent[activeLocale];
+  const root = document.querySelector('#product-groups');
+  const jump = document.querySelector('#product-jump');
+  if (!root) return;
+  if (jump) {
+    jump.setAttribute('aria-label', presentationCopy[activeLocale].nav);
+    jump.replaceChildren(...d.groups.map((group, index) => {
+      const link = document.createElement('a');
+      link.href = '#product-group-' + index;
+      link.textContent = group.title;
+      return link;
+    }));
+  }
+  root.replaceChildren(...d.groups.map((group, groupIndex) => {
+    const section = document.createElement('section');
+    section.className = 'product-group feature-group-new';
+    section.id = 'product-group-' + groupIndex;
+    const head = document.createElement('div');
+    head.className = 'product-group-heading';
+    const title = document.createElement('h2');
+    title.textContent = group.title;
+    const count = document.createElement('span');
+    count.className = 'feature-count';
+    count.textContent = String(group.items.length).padStart(2, '0');
+    head.append(title, count);
+    const grid = document.createElement('div');
+    grid.className = 'product-grid feature-grid-new';
+    group.items.forEach((item, itemIndex) => {
+      const card = document.createElement('a');
+      card.href = guideUrl(featureGuideIds[groupIndex][itemIndex]);
+      card.className = 'product-feature feature-link';
+      const symbol = document.createElement('span');
+      symbol.className = 'product-symbol';
+      symbol.append(makeIcon(item.icon));
+      const cardTitle = document.createElement('h3');
+      cardTitle.textContent = item.title;
+      card.append(symbol, cardTitle);
+      grid.append(card);
+    });
+    section.append(head, grid);
+    return section;
+  }));
+}
+
 const presentationCopy = {
   "es": {
     "kicker": "VINBOT EN ACCIÓN",
@@ -2838,15 +2816,24 @@ async function setUpPresentation() {
   video.addEventListener('error', showPreview);
   try {
     const response = await fetch('/content/presentation.json', {cache:'no-cache'});
-    if (!response.ok) return;
+    if (!response.ok) throw new Error(`Could not load presentation configuration (${response.status}).`);
     const config = await response.json();
-    const videoLocale = config.videos?.[activeLocale]?.src ? activeLocale : 'es';
+    const localizedEntry = config.videos?.[activeLocale];
+    const hasSource = entry => typeof entry?.src === 'string' && entry.src.trim().length > 0;
+    const videoLocale = hasSource(localizedEntry)
+      ? activeLocale
+      : 'es';
     const entry = config.videos?.[videoLocale];
-    if (!entry?.src) return;
-    const url = new URL(entry.src, location.origin);
-    if (url.origin !== location.origin) return; // Public preview only loads first-party video; external hosting needs a separate reviewed integration.
+    if (!hasSource(entry)) return;
+    const url = new URL(entry.src.trim(), location.origin);
+    if (url.origin !== location.origin) {
+      throw new Error('Only first-party presentation videos are supported.');
+    }
     const head = await fetch(url.href, {method:'HEAD'});
-    if (!head.ok || !/^video\//i.test(head.headers.get('content-type') || '')) return;
+    if (!head.ok || !/^video\//i.test(head.headers.get('content-type') || '')) {
+      console.warn('Vinbot presentation video is unavailable or has an invalid media type.');
+      return;
+    }
     video.src = url.href;
     video.poster = entry.poster && new URL(entry.poster, location.origin).origin === location.origin ? entry.poster : image.src;
     if (entry.captions && new URL(entry.captions, location.origin).origin === location.origin) {
@@ -2898,8 +2885,6 @@ function applyCopy(pageCopy) {
 
   document.querySelector('.menu-toggle')?.setAttribute('aria-label', pageCopy.menuOpen);
   document.querySelector('.language-trigger')?.setAttribute('aria-label', pageCopy.language);
-  document.querySelector('.screenshot-dialog-close')?.setAttribute('aria-label', pageCopy.closeScreenshot);
-  document.querySelector('.screenshot-dialog')?.setAttribute('aria-label', pageCopy.zoomScreenshot);
 }
 
 function renderLanguageSwitchers(pageCopy) {
@@ -2941,62 +2926,6 @@ function makeIcon(name) {
   icon.setAttribute('data-lucide', name);
   icon.setAttribute('aria-hidden', 'true');
   return icon;
-}
-
-function normaliseItems(landing) {
-  const catalogue = Array.isArray(landing.feature_catalog) ? landing.feature_catalog : [];
-  const blocks = Array.isArray(landing.feature_blocks) ? landing.feature_blocks : [];
-  const items = catalogue.map(entry => {
-    const catalogId = typeof entry.href === 'string' ? entry.href.slice(1) : '';
-    const profile = featureProfiles.find(item => item.catalogId === catalogId);
-    if (!profile) {
-      console.error(`Vinbot has no guide profile for "${catalogId}".`);
-      return null;
-    }
-    const block = blocks.find(item => item.id === profile.blockId);
-    if (!entry || !block) {
-      console.error(`Vinbot feature content is missing for "${profile.id}".`);
-      return {
-        ...profile,
-        title: entry.title || profile.id,
-        description: entry.description || '',
-        longDescription: entry.description || '',
-        points: [],
-        stepScreenshots: [],
-        closing: '',
-        videoUrl: '',
-      };
-    }
-    return {
-      ...profile,
-      title: entry.title,
-      description: entry.description || '',
-      longDescription: block.text || entry.description || '',
-      points: Array.isArray(block.points) ? block.points : [],
-      stepScreenshots: Array.isArray(block.step_screenshots) ? block.step_screenshots : [],
-      closing: block.closing || '',
-      videoUrl: profile.videoUrls?.[activeLocale] || block.video_url_by_locale?.[activeLocale] || block.video_url || '',
-    };
-  });
-  const validItems = items.filter(item => item !== null);
-  if (validItems.length !== featureProfiles.length) {
-    console.error(`Vinbot expected ${featureProfiles.length} guide cards but found ${validItems.length}.`);
-  }
-  return validItems;
-}
-
-function screenshotButton(src, alt, copy) {
-  const button = document.createElement('button');
-  button.type = 'button';
-  button.className = 'screenshot-button';
-  button.dataset.screenshot = '';
-  button.setAttribute('aria-label', `${copy.zoomScreenshot}: ${alt}`);
-  const image = document.createElement('img');
-  image.src = src;
-  image.alt = alt;
-  image.loading = 'lazy';
-  button.append(image);
-  return button;
 }
 
 function renderPricing(pageCopy, recommendedPlanId = selectedRecommendedPlan) {
@@ -3164,89 +3093,88 @@ function setUpBillingToggle(pageCopy) {
   });
 }
 
-function renderHeroOrbit(items) {
-  const orbit = document.querySelector('#hero-orbit');
-  if (!orbit) return;
-
-  orbit.replaceChildren(...items.map((item, index) => {
-    const feature = document.createElement('div');
-    feature.className = 'hero-orbit-feature';
-    feature.dataset.featureId = item.id;
-    const angle = (index / items.length) * Math.PI * 2 - Math.PI / 2;
-    feature.style.left = `${50 + Math.cos(angle) * 47}%`;
-    feature.style.top = `${50 + Math.sin(angle) * 47}%`;
-
-    const content = document.createElement('span');
-    content.className = 'hero-orbit-content';
-
-    const icon = document.createElement('span');
-    icon.className = 'hero-orbit-icon';
-    icon.append(makeIcon(item.icon));
-
-    const label = document.createElement('span');
-    label.className = 'hero-orbit-label';
-    label.textContent = item.title;
-
-    content.append(icon, label);
-    feature.append(content);
-    return feature;
-  }));
-}
-
 function guideUrl(category) {
   return '/guide/?category=' + encodeURIComponent(category) + '&lang=' + activeLocale;
 }
 
-function renderGuides(items,pageCopy){const root=document.querySelector('#guide-grid');if(!root)return;const d=productContent[activeLocale],lab=featureGuideLabels[activeLocale];root.replaceChildren(...d.groups.map((g,i)=>{const link=document.createElement('a');link.className='landing-guide-link';link.href=guideUrl(featureGuideCategories[i]);const icon=document.createElement('span');icon.className='product-symbol';icon.append(makeIcon(g.items[0].icon));const title=document.createElement('strong');title.textContent=g.title;const detail=document.createElement('span');detail.textContent=g.items.map(x=>x.title).join(' · ');const content=document.createElement('div');content.append(title,detail);link.append(icon,content,makeIcon('arrow-right'));return link;}));const all=document.createElement('a');all.className='button button-primary landing-guide-all';all.href='/guide/?lang='+activeLocale;all.append(document.createTextNode(lab.all+' '),makeIcon('arrow-right'));root.append(all);}
+const guideDirectoryCopy = {
+  es: { all: 'Explorar biblioteca de guías', error: 'No se pudieron cargar las guías.' },
+  ca: { all: 'Explorar la biblioteca de guies', error: 'No s’han pogut carregar les guies.' },
+  en: { all: 'Browse the guide library', error: 'The guides could not be loaded.' },
+  fr: { all: 'Parcourir la bibliothèque de guides', error: 'Impossible de charger les guides.' },
+};
 
-function addVideoConsent(container,frame,url) {
-  const d=({es:['Cargar vídeo externo','Al cargarlo, YouTube o Vimeo recibirá datos de conexión y podrá usar cookies.','Retirar permiso y ocultar vídeo'],ca:['Carrega el vídeo extern','En carregar-lo, YouTube o Vimeo rebrà dades de connexió i podrà utilitzar galetes.','Retira el permís i amaga el vídeo'],en:['Load external video','Loading this sends connection data to YouTube or Vimeo, which may use cookies.','Withdraw permission and hide video'],fr:['Charger la vidéo externe','Le chargement transmet des données de connexion à YouTube ou Vimeo, qui peuvent utiliser des cookies.','Retirer l’autorisation et masquer la vidéo']})[activeLocale];
-  const button=document.createElement('button');button.type='button';button.className='video-consent';button.textContent=d[0];
-  const note=document.createElement('p');note.className='video-privacy-notice';note.textContent=d[1];
-  let loaded=false;
-  const unload=()=>{frame.removeAttribute('src');frame.remove();loaded=false;button.textContent=d[0];note.hidden=false;};
-  button.addEventListener('click',()=>{if(loaded){unload();return;}frame.src=url.replace('www.youtube.com/embed/','www.youtube-nocookie.com/embed/');container.insertBefore(frame,button);loaded=true;button.textContent=d[2];note.hidden=true;});
-  document.addEventListener('vinbot:withdraw-media',unload);
-  container.append(note,button);
+function isCompleteGuideTranslation(article) {
+  const translation = article.locales?.[activeLocale];
+  return article.status === 'published'
+    && typeof translation?.title === 'string' && translation.title.trim()
+    && typeof translation?.summary === 'string' && translation.summary.trim()
+    && typeof translation?.introduction === 'string' && translation.introduction.trim()
+    && Array.isArray(translation.steps) && translation.steps.length > 0
+    && translation.steps.every(step => typeof step.title === 'string' && step.title.trim()
+      && typeof step.body === 'string' && step.body.trim());
 }
-function createGuideVideo(item, pageCopy) {
-  const section = document.createElement('section');
-  section.className = 'guide-video-slot';
-  section.setAttribute('aria-label', `${pageCopy.guideVideo}: ${item.title}`);
-  const heading = document.createElement('h4');
-  heading.textContent = pageCopy.guideVideo;
-  section.append(heading);
 
-  if (item.videoUrl) {
-    let videoUrl;
-    try {
-      const parsedUrl = new URL(item.videoUrl);
-      if (parsedUrl.protocol !== 'https:' || !['www.youtube-nocookie.com', 'www.youtube.com', 'player.vimeo.com'].includes(parsedUrl.hostname)) {
-        throw new Error('Unsupported video host');
-      }
-      videoUrl = parsedUrl.href;
-    } catch (error) {
-      console.error('Vinbot guide video URL must use a supported HTTPS video host.', error);
-    }
-    if (!videoUrl) {
-      const placeholder = document.createElement('p');
-      placeholder.textContent = pageCopy.videoUpcoming;
-      section.append(placeholder);
-      return section;
-    }
-    const frame = document.createElement('iframe');
-    // Source is set only by addVideoConsent after an explicit click.
-    frame.title = `${pageCopy.guideVideo}: ${item.title}`;
-    frame.loading = 'lazy';
-    frame.allowFullscreen = true;
-    frame.referrerPolicy = 'strict-origin-when-cross-origin';
-    addVideoConsent(section,frame,videoUrl);
-  } else {
-    const placeholder = document.createElement('p');
-    placeholder.textContent = pageCopy.videoUpcoming;
-    section.append(placeholder);
+function guideLibraryLink() {
+  const link = document.createElement('a');
+  link.className = 'guide-directory-library-link';
+  link.href = '/guide/?lang=' + activeLocale;
+  link.textContent = guideDirectoryCopy[activeLocale].all;
+  return link;
+}
+
+function renderGuides(guide) {
+  const root = document.querySelector('#guide-grid');
+  if (!root) return;
+  if (!Array.isArray(guide?.categories) || !Array.isArray(guide?.articles)) {
+    throw new Error('Guide directory data is missing categories or articles.');
   }
-  return section;
+
+  const published = guide.articles.filter(isCompleteGuideTranslation);
+  const globallyPublished = guide.articles.filter(article => article.status === 'published').length;
+  if (published.length !== globallyPublished) {
+    console.error(`Vinbot guide directory has ${published.length} complete ${activeLocale} translations for ${globallyPublished} published guides.`);
+  }
+
+  const groups = guide.categories.map(category => {
+    const articles = published.filter(article => article.category === category.id);
+    const categoryTitle = category.locales?.[activeLocale]?.title;
+    if (!articles.length) return null;
+    if (typeof categoryTitle !== 'string' || !categoryTitle.trim()) {
+      console.error(`Vinbot guide category "${category.id}" has no ${activeLocale} title.`);
+      return null;
+    }
+
+    const section = document.createElement('section');
+    section.className = 'guide-directory-category';
+    const heading = document.createElement('h3');
+    heading.textContent = categoryTitle;
+    const list = document.createElement('ul');
+    list.className = 'guide-directory-list';
+    articles.forEach(article => {
+      const item = document.createElement('li');
+      const link = document.createElement('a');
+      link.className = 'guide-directory-link';
+      link.href = guideUrl(article.slug);
+      link.textContent = article.locales[activeLocale].title;
+      item.append(link);
+      list.append(item);
+    });
+    section.append(heading, list);
+    return section;
+  }).filter(Boolean);
+
+  root.replaceChildren(...groups, guideLibraryLink());
+  window.lucide?.createIcons();
+}
+
+function renderGuideDirectoryError() {
+  const root = document.querySelector('#guide-grid');
+  if (!root) return;
+  const error = document.createElement('p');
+  error.className = 'guide-directory-error';
+  error.textContent = guideDirectoryCopy[activeLocale].error;
+  root.replaceChildren(error, guideLibraryLink());
 }
 
 function renderFaq(pageCopy) {
@@ -3367,24 +3295,6 @@ function setUpPlanner(pageCopy) {
   });
 }
 
-function setUpScreenshotDialog() {
-  const dialog = document.querySelector('#screenshot-dialog');
-  const image = dialog?.querySelector('img');
-  if (!dialog || !image) return;
-  document.addEventListener('click', event => {
-    const trigger = event.target.closest('[data-screenshot]');
-    if (!trigger) return;
-    const source = trigger.querySelector('img');
-    if (!source) return;
-    image.src = source.src;
-    image.alt = source.alt;
-    dialog.showModal();
-  });
-  dialog.addEventListener('click', event => {
-    if (event.target === dialog) dialog.close();
-  });
-}
-
 function setUpMenu(pageCopy) {
   const toggle = document.querySelector('#menu-toggle');
   const nav = document.querySelector('#main-navigation');
@@ -3417,22 +3327,15 @@ async function loadLanding() {
   setUpBillingToggle(pageCopy);
   renderPricing(pageCopy);
   renderComparison(pageCopy);
-  setUpScreenshotDialog();
   renderFaq(pageCopy);
 
   try {
-    const path = activeLocale === 'es' ? '/content/landing.json' : '/locales/' + activeLocale + '.json';
-    const response = await fetch(path, { cache: 'no-cache' });
-    if (!response.ok) throw new Error('Could not load content');
-    const landing = await response.json();
-    const items = normaliseItems(landing);
-    renderGuides(items, pageCopy);
-    renderHeroOrbit(items);
+    const response = await fetch('/content/guide.json', { cache: 'no-cache' });
+    if (!response.ok) throw new Error(`Could not load guide content (${response.status}).`);
+    renderGuides(await response.json());
   } catch (error) {
-    console.error('Vinbot content could not be loaded.', error);
-    const fallbackItems = featureProfiles.map(profile => ({ ...profile, title: profile.id, description: '', longDescription: '', points: [] }));
-    renderGuides(fallbackItems, pageCopy);
-    renderHeroOrbit(fallbackItems);
+    console.error('Vinbot guide directory could not be loaded.', error);
+    renderGuideDirectoryError();
   }
 
   try {

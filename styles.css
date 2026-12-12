@@ -1488,41 +1488,6 @@ h1::first-line { color: #0d2b51; }
   text-align: left;
 }
 
-.screenshot-dialog {
-  width: min(1120px, calc(100vw - 32px));
-  max-width: none;
-  max-height: calc(100vh - 32px);
-  padding: 14px;
-  overflow: auto;
-  border: 1px solid #dce8f4;
-  border-radius: 18px;
-  background: #fff;
-  box-shadow: 0 25px 80px rgba(9, 28, 53, .35);
-}
-
-.screenshot-dialog::backdrop { background: rgba(8, 25, 47, .78); }
-
-.screenshot-dialog form { display: flex; justify-content: flex-end; margin-bottom: 8px; }
-
-.screenshot-dialog-close {
-  min-height: 38px;
-  padding: 8px 13px;
-  border: 1px solid #dce8f4;
-  border-radius: 10px;
-  background: #f5f9fd;
-  color: #274b6b;
-  font-weight: 700;
-  cursor: pointer;
-}
-
-.screenshot-dialog img {
-  display: block;
-  width: 100%;
-  height: auto;
-  max-height: calc(100vh - 105px);
-  object-fit: contain;
-}
-
 .guide-link svg { width: 16px; }
 
 .faq-layout {

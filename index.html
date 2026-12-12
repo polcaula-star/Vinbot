@@ -19,23 +19,25 @@
         document.documentElement.lang = supported.includes(requested) ? requested : 'es';
       })();
     </script>
-    <link rel="icon" href="/assets/vinbot/brand/vinbot-star.svg" type="image/svg+xml" />
+    <link rel="icon" href="/assets/vinbot/brand/vinbot-star.webp" type="image/webp" />
 
 
 
-    <link rel="stylesheet" href="/styles.css?v=20261210-hero-video" />
+    <link rel="stylesheet" href="/styles.css?v=20261212-compact-catalog" />
     <script src="/assets/icons-local.js"></script>
-    <script src="/main.js?v=20261212-features" defer></script>
+    <script src="/main.js?v=20261212-compact-catalog" defer></script>
     <title>Vinbot | Automatiza tus ventas en Vinted</title>
-      <link rel="stylesheet" href="/assets/site-refresh.css?v=20261212" />
+    <link rel="stylesheet" href="/assets/site-refresh.css?v=20261212-compact-catalog" />
     <script defer src="/assets/privacy.js?v=1"></script>
-  </head>
+  <link rel="stylesheet" href="/assets/launch-compact.css?v=1" />
+<script defer src="/assets/launch-compact.js?v=1"></script>
+</head>
   <body>
     <a class="skip-link" href="#contenido" data-copy="skip">Saltar al contenido</a>
 
     <header class="site-header" id="site-header">
       <a class="brand" href="#inicio" aria-label="Vinbot, inicio">
-        <img src="/assets/vinbot/brand/vinbot-star.svg" alt="" width="40" height="40" />
+        <img src="/assets/vinbot/brand/vinbot-star.webp" alt="" width="40" height="40" />
         <span>Vinbot</span>
       </a>
 
@@ -88,7 +90,7 @@
           <section class="hero-presentation" id="presentacion" aria-labelledby="presentation-title">
             <div class="hero-presentation-head">
               <span class="hero-demo-label"><i data-lucide="monitor-play" aria-hidden="true"></i><span id="presentation-kicker">VINBOT EN ACCIÓN</span></span>
-              <span class="hero-demo-brand"><img src="/assets/vinbot/brand/vinbot-star.svg" alt="" width="24" height="24" /> Vinbot</span>
+              <span class="hero-demo-brand"><img src="/assets/vinbot/brand/vinbot-star.webp" alt="" width="24" height="24" /> Vinbot</span>
             </div>
             <h2 id="presentation-title">Descubre cómo funciona Vinbot</h2>
             <p class="presentation-description">Conoce las herramientas que te ayudan a gestionar tu tienda.</p>
@@ -107,8 +109,8 @@
 
       <section class="product-section surface-light" id="funcionalidades">
         <div class="container">
-          
-          <nav class="product-jump" id="product-jump" aria-label="Funciones"></nav><div id="product-groups"></div>
+          <nav class="product-jump" id="product-jump" aria-label="Funciones"></nav>
+          <div id="product-groups"></div>
         </div>
       </section>
 
@@ -229,14 +231,14 @@
       </section>
 
       <section class="guides-section surface-ice" id="guias">
-        <div class="container guides-layout">
+        <div class="container guides-layout guides-directory-layout">
           <div class="guides-intro">
             <p class="eyebrow"><span class="eyebrow-dot"></span><span data-copy="guidesEyebrow">GUÍAS VINBOT</span></p>
             <h2 data-copy="guidesTitle">Configura Vinbot paso a paso.</h2>
             <p data-copy="guidesDescription">Vídeos breves y explicaciones claras para activar cada función y aprovecharla al máximo.</p>
-            <img class="guides-mascot" src="/assets/vinbot/mascota/vinbot-guia-configuracio.png" alt="Mascota de Vinbot mostrando cómo configurar una guía" />
+            <img class="guides-mascot" src="/assets/vinbot/mascota/vinbot-guia-configuracio.webp" alt="" />
           </div>
-          <div class="guide-grid" id="guide-grid" aria-live="polite"></div>
+          <div class="guide-grid guide-directory" id="guide-grid" aria-live="polite"></div>
         </div>
       </section>
 
@@ -246,7 +248,7 @@
             <p class="eyebrow"><span class="eyebrow-dot"></span><span data-copy="faqEyebrow">PREGUNTAS FRECUENTES</span></p>
             <h2 data-copy="faqTitle">Todo claro antes de empezar.</h2>
             <p data-copy="faqDescription">Si algo no aparece aquí, la guía y el acceso inicial están preparados para acompañarte paso a paso.</p>
-            <img class="faq-mascot" src="/assets/vinbot/mascota/vinbot-missatges.png" alt="Mascota de Vinbot con mensajes de ayuda" />
+            <img class="faq-mascot" src="/assets/vinbot/mascota/vinbot-missatges.webp" alt="" />
           </div>
           <div class="faq-list" id="faq-list"></div>
         </div>
@@ -265,7 +267,7 @@
             </div>
             <p class="final-note" data-copy="finalNote">El acceso, los planes y el pago se gestionan directamente desde Vinbot.</p>
           </div>
-          <img class="final-mascot" src="/assets/vinbot/mascota/vinbot-inventari.png" alt="Mascota de Vinbot mostrando la aplicación" />
+          <img class="final-mascot" src="/assets/vinbot/mascota/vinbot-inventari.webp" alt="" />
         </div>
       </section>
     </main>
@@ -273,7 +275,7 @@
     <footer class="site-footer">
       <div class="container footer-grid">
         <div class="footer-brand">
-          <a class="brand brand--footer" href="#inicio"><img src="/assets/vinbot/brand/vinbot-star.svg" alt="" width="40" height="40" /><span>Vinbot</span></a>
+          <a class="brand brand--footer" href="#inicio"><img src="/assets/vinbot/brand/vinbot-star.webp" alt="" width="40" height="40" /><span>Vinbot</span></a>
           <p data-copy="footerTagline">Tu asistente de automatización para Vinted.</p>
           <p class="footer-notice" data-copy="footerNotice">Vinbot es una herramienta independiente y no está afiliada a Vinted.</p>
         </div>
@@ -285,9 +287,5 @@
     <div class="mobile-cta">
       <a class="button button-primary" href="https://start.vinbot.app/" data-copy="mobileCta">Probar 7 días gratis</a>
     </div>
-    <dialog class="screenshot-dialog" id="screenshot-dialog" aria-label="Captura de pantalla ampliada">
-      <form method="dialog"><button class="screenshot-dialog-close" aria-label="Cerrar captura" data-copy="closeScreenshot">Cerrar</button></form>
-      <img alt="" />
-    </dialog>
   </body>
 </html>

@@ -290,8 +290,8 @@
       ],
       "closing": "Thank buyers and configure shipping and delivery updates.",
       "cta": "Start your 7-day free trial",
-      "image": "/assets/vinbot/mascota/vinbot-missatges.png",
-      "image_alt": "Vinbot mascot for the automatic messages guide",
+      "image": "/assets/RESPOSTA MG IA.png",
+      "image_alt": "Vinbot automatic messages settings",
       "side": "left"
     },
     {
@@ -377,8 +377,8 @@
       "category": "MESSAGES",
       "title": "Keep buyers informed at every stage of the purchase.",
       "description": "Activate event updates and customise messages for purchases, shipping, reservations, issues, returns, offers and ratings.",
-      "image": "/assets/vinbot/mascota/vinbot-missatges.png",
-      "image_alt": "Vinbot automatic messages keep buyers informed"
+      "image": "/assets/RESPOSTA MG IA.png",
+      "image_alt": "Vinbot automatic messages settings"
     },
     {
       "category": "NEGOTIATION",

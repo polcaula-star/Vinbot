@@ -309,8 +309,8 @@
       ],
       "closing": "Agradece la compra y configura mensajes de envío y entrega.",
       "cta": "Probar 7 días gratis",
-      "image": "/assets/vinbot/mascota/vinbot-missatges.png",
-      "image_alt": "Mascota de Vinbot para la guía de mensajes automáticos",
+      "image": "/assets/RESPOSTA MG IA.png",
+      "image_alt": "Configuración de mensajes automáticos de Vinbot",
       "side": "left"
     },
     {
@@ -396,8 +396,8 @@
       "category": "MENSAJES",
       "title": "Informa a tus compradores en cada etapa de la compra.",
       "description": "Activa avisos de eventos y personaliza los mensajes de compra, envío, reservas, incidencias, devoluciones, ofertas y valoraciones.",
-      "image": "/assets/vinbot/mascota/vinbot-missatges.png",
-      "image_alt": "Mensajes automáticos de Vinbot para mantener informados a los compradores"
+      "image": "/assets/RESPOSTA MG IA.png",
+      "image_alt": "Configuración de mensajes automáticos de Vinbot"
     },
     {
       "category": "NEGOCIACIÓN",

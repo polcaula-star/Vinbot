@@ -290,8 +290,8 @@
       ],
       "closing": "Agraeix la compra i configura missatges d’enviament i lliurament.",
       "cta": "Prova 7 dies gratis",
-      "image": "/assets/vinbot/mascota/vinbot-missatges.png",
-      "image_alt": "Mascota de Vinbot per a la guia de missatges automàtics",
+      "image": "/assets/RESPOSTA MG IA.png",
+      "image_alt": "Configuració de missatges automàtics de Vinbot",
       "side": "left"
     },
     {
@@ -377,8 +377,8 @@
       "category": "MISSATGES",
       "title": "Informa els compradors en cada etapa de la compra.",
       "description": "Activa avisos d’esdeveniments i personalitza els missatges de compra, enviament, reserves, incidències, devolucions, ofertes i valoracions.",
-      "image": "/assets/vinbot/mascota/vinbot-missatges.png",
-      "image_alt": "Missatges automàtics de Vinbot per mantenir informats els compradors"
+      "image": "/assets/RESPOSTA MG IA.png",
+      "image_alt": "Configuració de missatges automàtics de Vinbot"
     },
     {
       "category": "NEGOCIACIÓ",
