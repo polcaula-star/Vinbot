@@ -4,9 +4,9 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="theme-color" content="#102b55" />
-    <meta name="description" content="Automatiza tus ventas en Vinted con Vinbot. Gestiona tus anuncios, utiliza herramientas de inteligencia artificial y ahorra tiempo." />
-    <meta property="og:title" content="Vinbot | Automatiza tus ventas en Vinted" />
-    <meta property="og:description" content="Automatiza tus ventas en Vinted con Vinbot. Gestiona tus anuncios, utiliza herramientas de inteligencia artificial y ahorra tiempo." />
+    <meta name="description" content="Automatiza ofertas y republicaciones, crea anuncios con IA y gestiona tu tienda de Vinted desde un solo lugar." />
+    <meta property="og:title" content="Vinbot | Vende en Vinted con menos trabajo" />
+    <meta property="og:description" content="Automatiza ofertas y republicaciones, crea anuncios con IA y gestiona tu tienda de Vinted desde un solo lugar." />
     <meta property="og:type" content="website" />
     <script>
       (() => {
@@ -23,18 +23,19 @@
 
 
 
+    <script src="/assets/theme.js?v=1"></script>
     <link rel="stylesheet" href="/styles.css?v=20261212-compact-catalog" />
     <script defer src="/assets/icons-local.js?v=3"></script>
     <script defer src="/assets/catalog-prices.js?v=1"></script>
-    <script defer src="/assets/help-data.js?v=5"></script>
-    <script src="/main.js?v=20261212-visual-design" defer></script>
-    <title>Vinbot | Automatiza tus ventas en Vinted</title>
+    <script defer src="/assets/help-data.js?v=6"></script>
+    <script src="/main.js?v=20261212-theme-nav" defer></script>
+    <title>Vinbot | Vende en Vinted con menos trabajo</title>
     <link rel="stylesheet" href="/assets/site-refresh.css?v=20261212-brand" />
-    <script defer src="/assets/privacy.js?v=2"></script>
+    <script defer src="/assets/privacy.js?v=3"></script>
 
       <link rel="stylesheet" href="/assets/storefront.css?v=13" />
   <script defer src="/assets/conversion-events.js?v=3"></script>
-<link rel="stylesheet" href="/assets/personality.css?v=3"><script defer src="/assets/legal-data.js?v=1"></script><script defer src="/assets/vinbot-helper.js?v=6"></script><link rel="stylesheet" href="/assets/visual-design.css?v=1"></head>
+<link rel="stylesheet" href="/assets/personality.css?v=3"><script defer src="/assets/legal-data.js?v=1"></script><script defer src="/assets/vinbot-helper.js?v=6"></script><link rel="stylesheet" href="/assets/visual-design.css?v=6"><link rel="stylesheet" href="/assets/theme.css?v=1"></head>
   <body>
     <a class="skip-link" href="#contenido" data-copy="skip">Saltar al contenido</a>
 
@@ -78,14 +79,15 @@
           <a class="button button-primary button-small" href="https://start.vinbot.app/" data-conversion-source="header" data-storefront="trialAction">Probar gratis</a>
         </div>
       </nav>
+      <button type="button" class="theme-toggle" data-theme-toggle aria-label="Activar modo nocturno" aria-pressed="false" hidden><svg class="theme-moon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.9 13A9 9 0 0 1 11 3.1a9 9 0 1 0 9.9 9.9Z"/></svg><svg class="theme-sun" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></svg></button>
     </header>
 
     <main id="contenido">
       <section class="hero surface-ice" id="inicio">
         <div class="container hero-layout">
           <div class="hero-copy"><p class="vb-hero-kicker" data-visual="5">Tu tienda, en un solo lugar</p>
-            <div class="storefront-hero-title-row"><img class="storefront-hero-mascot" src="/assets/vinbot/mascota/vinbot-hero-salutacio.webp" alt="" width="210" height="280" fetchpriority="high" /><h1 data-storefront="headline">Tu negocio de Vinted, al siguiente nivel.</h1></div>
-            <p class="hero-description" data-storefront="sub">Automatiza negociaciones, crea anuncios con IA, organiza tus envíos y controla tu actividad desde una única plataforma.</p>
+            <div class="storefront-hero-title-row"><img class="storefront-hero-mascot" src="/assets/vinbot/mascota/vinbot-hero-salutacio.webp" alt="" width="210" height="280" fetchpriority="high" /><h1 data-storefront="headline">Vende en Vinted con menos trabajo.</h1></div>
+            <p class="hero-description" data-storefront="sub">Automatiza ofertas y republicaciones, crea anuncios con IA y gestiona tu tienda desde un solo lugar.</p>
             <div class="hero-actions">
               <a class="button button-primary" href="https://start.vinbot.app/" data-conversion-source="hero" data-copy="heroPrimary">Probar 7 días gratis <i data-lucide="arrow-right" aria-hidden="true"></i></a>
               <a class="button button-secondary" href="#presentacion" data-conversion="video">Ver vídeo de presentación</a>
@@ -115,8 +117,9 @@
 
       <section class="product-section surface-light" id="funcionalidades">
         <div class="container">
-          <h2 class="storefront-heading" data-storefront="features">Funcionalidades</h2>
-          <div class="vb-showcase" id="feature-showcase" hidden></div><details class="vb-full-catalog" id="full-catalog" open><summary data-visual="1">Ver todas las funcionalidades</summary><div class="vb-full-catalog-body"><div class="feature-filters" id="feature-filters" role="group"></div><div id="product-groups"></div></div></details>
+          <h2 class="storefront-heading" data-storefront="featuresTitle">Todo lo que puedes hacer con Vinbot</h2>
+          <p class="storefront-feature-intro" data-storefront="featuresIntro">Elige una herramienta para descubrir cómo funciona.</p>
+          <div class="feature-filters" id="feature-filters" role="group"></div><div id="product-groups"></div>
         </div>
       </section>
 
@@ -126,7 +129,7 @@
         <div class="container">
           <div class="section-heading">
             
-            <h2 data-storefront="pricing">El plan adecuado para cada forma de vender.</h2>
+            <h2 data-storefront="pricingTitle">Elige el plan que se adapta a tu tienda</h2>
             
           </div>
           <p class="storefront-trial-line" id="pricing-trial-line">Pruébalo 7 días gratis · Sin tarjeta · 0 € hoy</p>
