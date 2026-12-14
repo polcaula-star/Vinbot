@@ -44,11 +44,39 @@ function screenshotButton(image, copy) {
   return button;
 }
 
+function nativeVideoUrl(source) {
+  try {
+    if(typeof source!=='string'||!source.trim())return null;
+    const u=new URL(source,location.origin);
+    if(u.username||u.password||!u.pathname.toLowerCase().endsWith('.mp4'))return null;
+    return u.origin===location.origin||(u.protocol==='https:'&&u.hostname==='videos.vinbot.app'&&!u.port)?u.href:null;
+  } catch { return null; }
+}
+
+function tutorialSource(article) {
+  return nativeVideoUrl(window.vinbotMedia?.tutorials?.[article.slug]?.[locale]);
+}
+
 function createVideoSlot(article, title, copy, { hero = false } = {}) {
   const slot = make(hero ? 'figure' : 'section', hero
     ? 'article-figure article-video-slot article-hero-video'
     : 'article-video-slot');
   if (!hero) slot.append(make('h2', '', text(copy, 'video_heading')));
+  const tutorial=tutorialSource(article);
+  if(tutorial){
+    slot.id='guide-video';
+    const media=make('div','docs-video-media');
+    const video=document.createElement('video');
+    video.controls=true;video.playsInline=true;video.preload='none';video.lang=locale;
+    video.setAttribute('aria-label', title);
+    video.src=tutorial;
+    video.addEventListener('error',()=>{
+      media.replaceChildren(make('p','docs-video-error',copy.presentation_clip_error||copy.video_upcoming));
+      const fallback=createPresentationClip(article,copy);
+      if(fallback)slot.append(fallback);
+    },{once:true});
+    media.append(video);slot.append(media);return slot;
+  }
   const videoUrlForLocale = article.video_url_by_locale?.[locale] || article.video_url;
   if (videoUrlForLocale) {
     let videoUrl;
@@ -279,13 +307,14 @@ function createPresentationClip(article,copy){
  const t=window.guideData.documentation.visual[locale],wrap=make('section','article-video-slot article-presentation-clip docs-video-card');
  const fmt=n=>Math.floor(n/60)+':'+String(n%60).padStart(2,'0');
  const head=make('div','docs-video-head');const title=make('h2','',copy.presentation_clip_heading);title.prepend(docsIcon('film'));head.append(title,make('span','clip-time',fmt(clip.start)+' – '+fmt(clip.end)));wrap.append(head);
- const media=make('div','docs-video-media');const video=document.createElement('video');video.controls=true;video.playsInline=true;video.preload='metadata';video.setAttribute('aria-label',copy.presentation_clip_heading);video.lang='es';video.src='/assets/vinbot/presentation/vinbot-es.mp4#t='+clip.start+','+clip.end;
+ const media=make('div','docs-video-media');const video=document.createElement('video');video.controls=true;video.playsInline=true;video.preload='metadata';video.setAttribute('aria-label',copy.presentation_clip_heading);video.lang='es';const local='/assets/vinbot/presentation/vinbot-es.mp4';const source=nativeVideoUrl(window.vinbotMedia?.videos?.es?.src)||new URL(local,location.origin).href;const fragment=u=>u.split('#')[0]+'#t='+clip.start+','+clip.end;video.src=fragment(source);
  const overlay=make('button','docs-video-play');overlay.type='button';overlay.setAttribute('aria-label',copy.presentation_clip_play);overlay.append(make('span','docs-play-triangle','▶'),make('span','docs-play-caption',t.play));
  let ready=false;
  video.addEventListener('loadedmetadata',()=>{if(!ready){ready=true;try{video.currentTime=clip.start;}catch{}}});
  video.addEventListener('play',()=>{overlay.hidden=true;if(video.currentTime>=clip.end||video.currentTime<clip.start-.2)video.currentTime=clip.start;});
  video.addEventListener('timeupdate',()=>{if(video.currentTime>=clip.end&&!video.paused){video.pause();}});
- video.addEventListener('error',()=>{overlay.hidden=true;const error=make('p','docs-video-error',copy.presentation_clip_error);media.replaceChildren(error);},{once:true});
+ let fallbackTried=source===new URL(local,location.origin).href;
+ video.addEventListener('error',()=>{if(!fallbackTried){fallbackTried=true;ready=false;video.src=fragment(new URL(local,location.origin).href);return;}overlay.hidden=true;const error=make('p','docs-video-error',copy.presentation_clip_error);media.replaceChildren(error);});
  overlay.addEventListener('click',()=>{if(video.currentTime>=clip.end||video.currentTime<clip.start)video.currentTime=clip.start;video.play().catch(()=>{overlay.hidden=true;});});
  media.append(video,overlay);wrap.append(media,make('p','video-privacy-notice',copy.presentation_clip_caption));return wrap;
 }
@@ -305,7 +334,7 @@ function docsMediaHeader(article,guide,copy){
  const header=make('div','docs-article-meta');const icon=make('span','docs-article-icon');icon.append(docsIcon(group?.icon||'package'));
  const category=make('span','docs-article-group',group?.titles[locale]||'');header.append(icon,category);
  const steps=make('span','docs-meta-item');steps.append(docsIcon('list-checks'),document.createTextNode(article.locales[locale].steps.length+' '+t.steps.toLocaleLowerCase(locale)));header.append(steps);
- if(article.presentation_clip){const watch=make('a','docs-meta-video',t.watch);watch.href='#guide-video';watch.prepend(docsIcon('film'));header.append(watch);}
+ if(article.presentation_clip||tutorialSource(article)){const watch=make('a','docs-meta-video',t.watch);watch.href='#guide-video';watch.prepend(docsIcon('film'));header.append(watch);}
  return header;
 }
 function renderArticle(guide, article, copy) {
@@ -343,7 +372,8 @@ function renderArticle(guide, article, copy) {
   if (article.reading_time_minutes) {
     header.append(make('p', 'article-reading-time', `${article.reading_time_minutes} ${copy.reading_time_suffix}`));
   }
-  const hasVideo = Boolean(article.video_url_by_locale?.[locale] || article.video_url);
+  const nativeTutorial=tutorialSource(article);
+  const hasVideo = Boolean(nativeTutorial || article.video_url_by_locale?.[locale] || article.video_url);
   const usesHeroVideo = article.slug === 'mensajes-automaticos-eventos' && hasVideo;
   wrapper.append(crumbs, header);
   if(article.slug==='empezar-con-vinbot'){const banner=make('div','docs-start-banner');const txt=make('div','');txt.append(make('strong','',articleCopy.summary));const link=make('a','access-button',guide.documentation.visual[locale].open);link.href='https://start.vinbot.app/';txt.append(link);const mascot=document.createElement('img');mascot.src='/assets/vinbot/mascota/vinbot-guia-configuracio.webp';mascot.alt='';mascot.width=160;mascot.height=160;banner.append(txt,mascot);wrapper.append(banner);}
@@ -364,8 +394,9 @@ function renderArticle(guide, article, copy) {
   introduction.id = 'guide-introduction';
   body.append(introduction);
   if (hasVideo && !usesHeroVideo) body.append(createVideoSlot(article, articleCopy.title, copy));
-  const clip = createPresentationClip(article, copy);
-  if (clip) { clip.id='guide-video'; body.append(clip);const li=make('li','');const a=make('a','',guide.documentation.labels[locale].video);a.href='#guide-video';li.append(a);tocList.append(li); }
+  const clip = nativeTutorial?null:createPresentationClip(article, copy);
+  if (clip) { clip.id='guide-video'; body.append(clip); }
+  if(clip||nativeTutorial){const li=make('li','');const a=make('a','',guide.documentation.labels[locale].video);a.href='#guide-video';li.append(a);tocList.append(li);}
   const screenshots = [...(articleCopy.screenshots || [])];
   const localizedImage = article.image_by_locale?.[locale];
   if (localizedImage && articleCopy.image_alt) screenshots.unshift({ src: localizedImage, alt: articleCopy.image_alt });
@@ -504,6 +535,7 @@ async function startGuide() {
     const response = await fetch('/content/guide.json', { cache: 'no-cache' });
     if (!response.ok) throw new Error('Guide data could not be loaded');
     const guide = await response.json();
+    window.vinbotMedia=await fetch('/content/presentation.json',{cache:'no-cache'}).then(r=>r.ok?r.json():{}).catch(()=>({}));
     window.guideData = guide;
     const copy = guide.interface[locale];
     const currentHome = guide.home[locale];
