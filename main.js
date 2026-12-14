@@ -2781,7 +2781,8 @@ async function setUpPresentation() {
   placeholder.hidden=true;image.alt=t.alt;
   const caption=document.getElementById('presentation-image-caption');if(caption)caption.hidden=true;
   const localUrl=source=>{if(typeof source!=='string'||!source.trim())return null;const u=new URL(source,location.origin);return u.origin===location.origin?u.href:null;};
-  const mediaExists=async(source,mime)=>{try{const url=localUrl(source);if(!url)return null;const r=await fetch(url,{method:'HEAD',cache:'no-cache'});return r.ok&&(r.headers.get('content-type')||'').toLowerCase().startsWith(mime)?url:null;}catch{return null;}};
+  const videoUrl=source=>{try{if(typeof source!=='string'||!source.trim())return null;const u=new URL(source,location.origin);if(u.username||u.password||!u.pathname.toLowerCase().endsWith('.mp4'))return null;return u.origin===location.origin||(u.protocol==='https:'&&u.hostname==='videos.vinbot.app'&&!u.port)?u.href:null;}catch{return null;}};
+  const mediaExists=async(source,mime)=>{try{const url=mime==='video/'?videoUrl(source):localUrl(source);if(!url)return null;const r=await fetch(url,{method:'HEAD',cache:'no-cache',credentials:'omit'});return r.ok&&(r.headers.get('content-type')||'').toLowerCase().startsWith(mime)?url:null;}catch{return null;}};
   const videoLink=document.querySelector('.hero-actions [data-conversion="video"]');
   const showPreview=()=>{video.hidden=true;preview.hidden=false;note.textContent=t.missing;note.hidden=false;if(videoLink){videoLink.href='#funcionalidades';videoLink.textContent=d.explore;}};
   video.addEventListener('error',showPreview);
@@ -2790,7 +2791,8 @@ async function setUpPresentation() {
     let entry={src:'/assets/vinbot/presentation/vinbot-'+activeLocale+'.mp4',poster:conventionalPoster,captions:''};
     const config=await fetch('/content/presentation.json',{cache:'no-cache'});
     if(config.ok){const data=await config.json();entry={...entry,...data.videos?.[activeLocale]};}
-    const [poster,source]=await Promise.all([mediaExists(entry.poster||conventionalPoster,'image/'),mediaExists(entry.src,'video/')]);
+    const localSource='/assets/vinbot/presentation/vinbot-'+activeLocale+'.mp4';
+    const [poster,source]=await Promise.all([mediaExists(entry.poster||conventionalPoster,'image/'),mediaExists(entry.src,'video/').then(found=>found||(entry.src!==localSource?mediaExists(localSource,'video/'):null))]);
     if(poster){image.src=poster;video.poster=poster;}else{video.poster=image.src;}
     if(!source){showPreview();return;}
     video.src=source;
