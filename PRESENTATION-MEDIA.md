@@ -1,12 +1,21 @@
-# Presentation media
+# Vinbot: Full HD video deployment
 
-Each locale uses its own `assets/vinbot/presentation/vinbot-{es,ca,en,fr}.mp4` and `poster-{es,ca,en,fr}.webp`. Do not play a video in a different language silently. If a localized video is absent, show the localized poster and a translated availability notice. Upload the media ZIP into the repository root and commit its extracted files; the Spanish MP4 already exists. The English MP4 is available in the supplied media ZIP; Catalan and French MP4 originals still need to be supplied. The normal homepage shows genuine published reviews only; the fictional preview remains opt-in in Codespaces with `reviews-preview=1` and stays labeled.
+The 15 selected masters were recovered and prepared on 2026-12-14, all 1920×1080 H.264/AAC MP4. Their video and audio stream hashes match the sources: no re-encoding. See `content/media-inventory.json` for the precise mapping, source filenames, durations and SHA-256 hashes. TUT06 is absent and TUT10 is empty in TUT04.zip; do not invent their media.
 
-## External video hosting (Cloudflare R2)
-The website accepts original MP4 files at HTTPS host `videos.vinbot.app` or the current same-origin media paths. No external URL is enabled until an uploaded file is verified. Existing localized posters, captions and the existing Spanish MP4 remain in place; do not remove them before migration is tested.
+## Hosting without another account
+Prefer the existing Vinbot hosting if its owner authorizes access and it can serve approximately 1.95 GB of media plus playback bandwidth. Serve the prepared directory on either the existing `vinbot.app` origin under a dedicated media path, or a first-party `videos.vinbot.app` HTTPS subdomain. It can be an existing Nginx/Apache/static host; no Cloudflare R2 account is required. Do not copy the large binaries into this source repository or use GitHub raw links as a production CDN.
 
-1. In the Cloudflare dashboard create an R2 Standard bucket, e.g. `vinbot-videos`. Enable its custom domain `videos.vinbot.app` only after confirming domain ownership and that all videos are approved for public access. Keep source files without additional compression; use H.264/AAC MP4 for browser compatibility.
-2. Upload original files with descriptive stable object keys and metadata `Content-Type: video/mp4`. Configure R2 CORS for the website's actual origins (including `https://vinbot.app` and any preview origin used for tests), methods GET and HEAD, and allow Range if needed. Verify status 200 for HEAD and 206 for byte-range requests, correct MIME type, and browser playback. Never place credentials or signed private URLs in this repository.
-3. Edit `content/presentation.json`: replace the appropriate `videos.<locale>.src` only with the verified uploaded URL. Dedicated tutorials belong in `tutorials.<article-slug>.<locale>`, with the value a verified MP4 URL on the approved host. Example shape (illustrative, not a live URL): `{"tutorials":{"<article-slug>":{"es":"<verified HTTPS MP4 URL>"}}}`.
-4. Each dedicated tutorial plays natively in its matching locale. A failed tutorial falls back to the existing Spanish chapter where present, labeled as Spanish. The presentation retains its existing locale-specific fallback. YouTube/Vimeo consent behavior is unchanged.
-5. Check every tutorial in desktop and mobile browsers: play, seek, fullscreen, correct language, readable UI, and graceful failure. Confirm actual content, confidentiality and cost before enabling public R2 access. Do not merge or deploy until verified.
+The prepared directory contains `presentation/vinbot-<locale>.mp4` (seven languages) and `tutorials/<article-slug>/es.mp4` (eight Spanish tutorials). Upload the directory contents to the selected host using its existing authorized deployment mechanism. Configure HTTPS, correct `video/mp4` MIME, byte-range requests, caching, and if cross-origin, CORS for the actual site origins (GET, HEAD). Never place credentials in GitHub or the chat. The upload must be confirmed by the hosting owner and all media checked for confidential information before public delivery.
+
+## Verify and activate
+Run from the web repository:
+```sh
+python3 scripts/activate-media.py --base-url '<actual HTTPS media directory>' --media-dir '<local prepared directory>' --full-hash
+python3 scripts/activate-media.py --base-url '<actual HTTPS media directory>' --media-dir '<local prepared directory>' --write
+```
+The first command verifies the local and remote checksums and range support; the second writes the verified URLs to `content/presentation.json`. The current local video, posters and fallback behavior remain in place until URLs are confirmed.
+
+Test all languages and all eight guide articles on mobile and desktop: playback, seeking, fullscreen, content legibility, actual language and correct article. Confirm no duplicate player is shown in a guide with a dedicated tutorial. Verify the Spanish master against the current approved visuals; the recovered newer candidate was selected from two matching-audio files. Keep the existing YouTube/Vimeo consent behavior. Do not silently substitute Spanish audio for a missing translated tutorial.
+
+## Status
+Source inventory and player code prepared; media upload, HTTPS origin validation and actual browser playback are pending. Draft PR only. Do not deploy before checks pass.
