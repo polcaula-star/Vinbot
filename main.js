@@ -77,7 +77,7 @@ const copy = {
     billingPeriodLabel: 'Periodo de facturación',
     annual: '/año',
     pricePerAccount: "1 cuenta de Vinted incluida.",
-    enterpriseAccountNote: "3 cuentas de Vinted incluidas. Cada cuenta extra: 19,99 €/mes.",
+    enterpriseAccountNote: "5 cuentas de Vinted incluidas. Cada cuenta extra: 19,99 €/mes.",
     comingSoon: 'Próximamente',
     comparisonTitle: 'Compara todas las funcionalidades',
     comparisonRegionLabel: 'Tabla comparativa de planes',
@@ -85,7 +85,7 @@ const copy = {
     included: 'Incluida',
     notIncluded: 'No incluida',
     vatIncluded: 'IVA incluido',
-    comparisonAccountLabel: "3 cuentas de Vinted incluidas. Cada cuenta extra: 19,99 €/mes.",
+    comparisonAccountLabel: "5 cuentas de Vinted incluidas. Cada cuenta extra: 19,99 €/mes.",
     comparisonGroups: [
       {
         "title": "Gestión del negocio",
@@ -118,8 +118,8 @@ const copy = {
             "label": "Cuentas incluidas",
             "values": [
               "1",
-              "1",
-              "3"
+              "2",
+              "5"
             ]
           },
           {
@@ -452,10 +452,10 @@ const copy = {
             "label": "Todo lo de Pro"
           },
           {
-            "label": "Cuentas incluidas: 3"
+            "label": "Cuentas incluidas: 5"
           },
           {
-            "label": "3 cuentas de Vinted incluidas. Cada cuenta extra: 19,99 €/mes."
+            "label": "5 cuentas de Vinted incluidas. Cada cuenta extra: 19,99 €/mes."
           },
           {
             "label": "Gestión multicuenta"
@@ -475,7 +475,7 @@ const copy = {
         ]
       }
     ],
-    recommendation: {"basic":{"why":"Lo esencial para automatizar tu tienda."},"pro":{"why":"IA, ofertas automáticas y analíticas para gestionar tus ventas."},"enterprise":{"why":"3 cuentas de Vinted incluidas. Cada cuenta extra: 19,99 €/mes."}},
+    recommendation: {"basic":{"why":"Lo esencial para automatizar tu tienda."},"pro":{"why":"IA, ofertas automáticas y analíticas para gestionar tus ventas."},"enterprise":{"why":"5 cuentas de Vinted incluidas. Cada cuenta extra: 19,99 €/mes."}},
     faqs: [
       [
         "¿Qué es Vinbot?",
@@ -487,11 +487,11 @@ const copy = {
       ],
       [
         "¿Qué diferencias hay entre los planes?",
-        "Básico: 150 anuncios, 30 con IA/mes. Pro: anuncios ilimitados, IA para compradores y analíticas. 3 cuentas de Vinted incluidas. Cada cuenta extra: 19,99 €/mes."
+        "Básico: 150 anuncios, 30 con IA/mes. Pro: anuncios ilimitados, IA para compradores y analíticas. 5 cuentas de Vinted incluidas. Cada cuenta extra: 19,99 €/mes."
       ],
       [
         "¿Qué plan permite gestionar varias cuentas?",
-        "3 cuentas de Vinted incluidas. Cada cuenta extra: 19,99 €/mes."
+        "5 cuentas de Vinted incluidas. Cada cuenta extra: 19,99 €/mes."
       ],
       [
         "¿Está incluida la republicación automática?",
@@ -566,7 +566,7 @@ const copy = {
     billingPeriodLabel: 'Període de facturació',
     annual: '/any',
     pricePerAccount: "1 compte de Vinted inclòs.",
-    enterpriseAccountNote: "3 comptes de Vinted inclosos. Cada compte extra: 19,99 €/mes.",
+    enterpriseAccountNote: "5 comptes de Vinted inclosos. Cada compte extra: 19,99 €/mes.",
     comingSoon: 'Pròximament',
     comparisonTitle: 'Compara totes les funcionalitats',
     comparisonRegionLabel: 'Taula comparativa de plans',
@@ -574,7 +574,7 @@ const copy = {
     included: 'Inclosa',
     notIncluded: 'No inclosa',
     vatIncluded: 'IVA inclòs',
-    comparisonAccountLabel: "3 comptes de Vinted inclosos. Cada compte extra: 19,99 €/mes.",
+    comparisonAccountLabel: "5 comptes de Vinted inclosos. Cada compte extra: 19,99 €/mes.",
     comparisonGroups: [
       {
         "title": "Gestió del negoci",
@@ -607,8 +607,8 @@ const copy = {
             "label": "Comptes inclosos",
             "values": [
               "1",
-              "1",
-              "3"
+              "2",
+              "5"
             ]
           },
           {
@@ -941,10 +941,10 @@ const copy = {
             "label": "Tot el de Pro"
           },
           {
-            "label": "Comptes inclosos: 3"
+            "label": "Comptes inclosos: 5"
           },
           {
-            "label": "3 comptes de Vinted inclosos. Cada compte extra: 19,99 €/mes."
+            "label": "5 comptes de Vinted inclosos. Cada compte extra: 19,99 €/mes."
           },
           {
             "label": "Gestió multicomptes"
@@ -964,7 +964,7 @@ const copy = {
         ]
       }
     ],
-    recommendation: {"basic":{"why":"L’essencial per automatitzar la teva botiga."},"pro":{"why":"IA, ofertes automàtiques i analítiques per gestionar les vendes."},"enterprise":{"why":"3 comptes de Vinted inclosos. Cada compte extra: 19,99 €/mes."}},
+    recommendation: {"basic":{"why":"L’essencial per automatitzar la teva botiga."},"pro":{"why":"IA, ofertes automàtiques i analítiques per gestionar les vendes."},"enterprise":{"why":"5 comptes de Vinted inclosos. Cada compte extra: 19,99 €/mes."}},
     faqs: [
       [
         "Què és Vinbot?",
@@ -976,11 +976,11 @@ const copy = {
       ],
       [
         "Quines diferències hi ha entre els plans?",
-        "Bàsic: 150 anuncis, 30 amb IA/mes. Pro: anuncis il·limitats, IA per a compradors i analítiques. 3 comptes de Vinted inclosos. Cada compte extra: 19,99 €/mes."
+        "Bàsic: 150 anuncis, 30 amb IA/mes. Pro: anuncis il·limitats, IA per a compradors i analítiques. 5 comptes de Vinted inclosos. Cada compte extra: 19,99 €/mes."
       ],
       [
         "Quin pla permet diversos comptes?",
-        "3 comptes de Vinted inclosos. Cada compte extra: 19,99 €/mes."
+        "5 comptes de Vinted inclosos. Cada compte extra: 19,99 €/mes."
       ],
       [
         "La republicació automàtica està inclosa?",
@@ -1055,7 +1055,7 @@ const copy = {
     billingPeriodLabel: 'Billing period',
     annual: '/year',
     pricePerAccount: "1 Vinted account included.",
-    enterpriseAccountNote: "3 Vinted accounts included. Each extra account: €19.99/month.",
+    enterpriseAccountNote: "5 Vinted accounts included. Each extra account: €19.99/month.",
     comingSoon: 'Coming soon',
     comparisonTitle: 'Compare all features',
     comparisonRegionLabel: 'Plan comparison table',
@@ -1063,7 +1063,7 @@ const copy = {
     included: 'Included',
     notIncluded: 'Not included',
     vatIncluded: 'VAT included',
-    comparisonAccountLabel: "3 Vinted accounts included. Each extra account: €19.99/month.",
+    comparisonAccountLabel: "5 Vinted accounts included. Each extra account: €19.99/month.",
     comparisonGroups: [
       {
         "title": "Business management",
@@ -1096,8 +1096,8 @@ const copy = {
             "label": "Included accounts",
             "values": [
               "1",
-              "1",
-              "3"
+              "2",
+              "5"
             ]
           },
           {
@@ -1430,10 +1430,10 @@ const copy = {
             "label": "Everything in Pro"
           },
           {
-            "label": "Included accounts: 3"
+            "label": "Included accounts: 5"
           },
           {
-            "label": "3 Vinted accounts included. Each extra account: €19.99/month."
+            "label": "5 Vinted accounts included. Each extra account: €19.99/month."
           },
           {
             "label": "Multi-account management"
@@ -1453,7 +1453,7 @@ const copy = {
         ]
       }
     ],
-    recommendation: {"basic":{"why":"The essentials to automate your shop."},"pro":{"why":"AI, automatic offers and analytics to manage your sales."},"enterprise":{"why":"3 Vinted accounts included. Each extra account: €19.99/month."}},
+    recommendation: {"basic":{"why":"The essentials to automate your shop."},"pro":{"why":"AI, automatic offers and analytics to manage your sales."},"enterprise":{"why":"5 Vinted accounts included. Each extra account: €19.99/month."}},
     faqs: [
       [
         "What is Vinbot?",
@@ -1465,11 +1465,11 @@ const copy = {
       ],
       [
         "What is the difference between plans?",
-        "Basic: 150 listings, 30 AI listings/month. Pro: unlimited listings, buyer AI and analytics. 3 Vinted accounts included. Each extra account: €19.99/month."
+        "Basic: 150 listings, 30 AI listings/month. Pro: unlimited listings, buyer AI and analytics. 5 Vinted accounts included. Each extra account: €19.99/month."
       ],
       [
         "Which plan supports multiple accounts?",
-        "3 Vinted accounts included. Each extra account: €19.99/month."
+        "5 Vinted accounts included. Each extra account: €19.99/month."
       ],
       [
         "Is automatic relisting included?",
@@ -1544,7 +1544,7 @@ const copy = {
     billingPeriodLabel: 'Période de facturation',
     annual: '/an',
     pricePerAccount: "1 compte Vinted inclus.",
-    enterpriseAccountNote: "3 comptes Vinted inclus. Chaque compte supplémentaire : 19,99 €/mois.",
+    enterpriseAccountNote: "5 comptes Vinted inclus. Chaque compte supplémentaire : 19,99 €/mois.",
     comingSoon: 'Prochainement',
     comparisonTitle: 'Comparer toutes les fonctionnalités',
     comparisonRegionLabel: 'Tableau comparatif des formules',
@@ -1552,7 +1552,7 @@ const copy = {
     included: 'Incluse',
     notIncluded: 'Non incluse',
     vatIncluded: 'TVA incluse',
-    comparisonAccountLabel: "3 comptes Vinted inclus. Chaque compte supplémentaire : 19,99 €/mois.",
+    comparisonAccountLabel: "5 comptes Vinted inclus. Chaque compte supplémentaire : 19,99 €/mois.",
     comparisonGroups: [
       {
         "title": "Gestion de l’activité",
@@ -1585,8 +1585,8 @@ const copy = {
             "label": "Comptes inclus",
             "values": [
               "1",
-              "1",
-              "3"
+              "2",
+              "5"
             ]
           },
           {
@@ -1919,10 +1919,10 @@ const copy = {
             "label": "Tout Pro"
           },
           {
-            "label": "Comptes inclus: 3"
+            "label": "Comptes inclus: 5"
           },
           {
-            "label": "3 comptes Vinted inclus. Chaque compte supplémentaire : 19,99 €/mois."
+            "label": "5 comptes Vinted inclus. Chaque compte supplémentaire : 19,99 €/mois."
           },
           {
             "label": "Gestion multicomptes"
@@ -1942,7 +1942,7 @@ const copy = {
         ]
       }
     ],
-    recommendation: {"basic":{"why":"L’essentiel pour automatiser votre boutique."},"pro":{"why":"IA, offres automatiques et analyses pour piloter vos ventes."},"enterprise":{"why":"3 comptes Vinted inclus. Chaque compte supplémentaire : 19,99 €/mois."}},
+    recommendation: {"basic":{"why":"L’essentiel pour automatiser votre boutique."},"pro":{"why":"IA, offres automatiques et analyses pour piloter vos ventes."},"enterprise":{"why":"5 comptes Vinted inclus. Chaque compte supplémentaire : 19,99 €/mois."}},
     faqs: [
       [
         "Qu’est-ce que Vinbot ?",
@@ -1954,11 +1954,11 @@ const copy = {
       ],
       [
         "Quelles différences entre les formules ?",
-        "Basique : 150 annonces, 30 avec IA/mois. Pro : annonces illimitées, IA acheteurs et analyses. 3 comptes Vinted inclus. Chaque compte supplémentaire : 19,99 €/mois."
+        "Basique : 150 annonces, 30 avec IA/mois. Pro : annonces illimitées, IA acheteurs et analyses. 5 comptes Vinted inclus. Chaque compte supplémentaire : 19,99 €/mois."
       ],
       [
         "Quelle formule permet plusieurs comptes ?",
-        "3 comptes Vinted inclus. Chaque compte supplémentaire : 19,99 €/mois."
+        "5 comptes Vinted inclus. Chaque compte supplémentaire : 19,99 €/mois."
       ],
       [
         "La republication automatique est-elle incluse ?",
@@ -2117,7 +2117,7 @@ const productContent = {
           },
           {
             "title": "Gestión multicuenta",
-            "description": "Tres cuentas incluidas y una bandeja unificada en Enterprise.",
+            "description": "Cinco cuentas incluidas y una bandeja unificada en Enterprise.",
             "icon": "layers-3",
             "plan": "Enterprise"
           },
@@ -2294,7 +2294,7 @@ const productContent = {
           },
           {
             "title": "Gestió multicomptes",
-            "description": "Tres comptes inclosos i una safata unificada a Enterprise.",
+            "description": "Cinc comptes inclosos i una safata unificada a Enterprise.",
             "icon": "layers-3",
             "plan": "Enterprise"
           },
@@ -2471,7 +2471,7 @@ const productContent = {
           },
           {
             "title": "Multi-account management",
-            "description": "Three accounts included and a unified inbox with Enterprise.",
+            "description": "Five accounts included and a unified inbox with Enterprise.",
             "icon": "layers-3",
             "plan": "Enterprise"
           },
@@ -2648,7 +2648,7 @@ const productContent = {
           },
           {
             "title": "Gestion multicomptes",
-            "description": "Trois comptes inclus et boîte de réception unifiée avec Enterprise.",
+            "description": "Cinq comptes inclus et boîte de réception unifiée avec Enterprise.",
             "icon": "layers-3",
             "plan": "Enterprise"
           },
@@ -2923,7 +2923,7 @@ function renderPricing(pageCopy, recommendedPlanId = selectedRecommendedPlan) {
     taxNote.textContent = pageCopy.vatIncluded;
     const priceNote = document.createElement('p');
     priceNote.className = 'pricing-account-note';
-    priceNote.textContent = plan.id === 'enterprise' ? pageCopy.enterpriseAccountNote : pageCopy.pricePerAccount;
+    priceNote.textContent = plan.id === 'enterprise' ? pageCopy.enterpriseAccountNote : plan.id === 'pro' ? ({es:'2 cuentas de Vinted incluidas.',ca:'2 comptes de Vinted inclosos.',en:'2 Vinted accounts included.',fr:'2 comptes Vinted inclus.',de:'2 Vinted-Konten enthalten.',it:'2 account Vinted inclusi.',pt:'2 contas Vinted incluídas.'}[activeLocale] || '2 Vinted accounts included.') : pageCopy.pricePerAccount;
     const features = document.createElement('ul');
     features.className = 'pricing-features';
     const highlights=plan.id==='basic'?[0,1,2,3,7,8]:plan.id==='pro'?[0,1,3,4,9,14,15,17,18]:[0,1,3,4,5,6,7];
@@ -3311,7 +3311,7 @@ async function renderStorefrontReviews(){
   }catch(e){console.warn('Vinbot reviews unavailable',e);}
 }
 
-const extraLocales={"de":{"headline":"Verkaufe auf Vinted. Automatisiere den Rest.","sub":"Spare Zeit bei wiederkehrenden Aufgaben mit den KI-, Verkaufs- und Inventar-Tools von Vinbot.","features":"Funktionen","pricing":"Preise","reviews":"Was Verkäufer über Vinbot sagen","reviewDesc":"Erfahrungen unserer Verkäufer-Community.","reviewEmpty":"Du nutzt Vinbot bereits? Teile deine Erfahrung.","reviewCTA":"Bewertung teilen","faq":"Häufig gestellte Fragen","guides":"Anleitungen & Tipps","guideDesc":"Anleitungen zum Einrichten von Vinbot (derzeit auf Englisch).","all":"Alle Anleitungen auf Englisch","trialAction":"Kostenlos testen","note":"Ohne Karte · 7 Tage gratis","more":"Funktionen entdecken","reviewNav":"Bewertungen","reviewSubject":"Meine Erfahrung mit Vinbot","trial":"7 Tage kostenlos testen","trialLine":"7 Tage kostenlos · Ohne Karte · Heute 0 €","trialShort":"Ohne Karte · Heute 0 €","login":"Anmelden","language":"Sprache ändern","skip":"Zum Inhalt","open":"Menü öffnen","close":"Menü schließen","monthly":"Monatlich","annual":"Jährlich (20 % Rabatt)","month":"/Monat","year":"/Jahr","vat":"Inkl. MwSt.","popular":"Am beliebtesten","recommended":"Empfohlen","comparison":"Alle Funktionen vergleichen","feature":"Funktion","included":"Enthalten","excluded":"Nicht enthalten","coming":"Demnächst","account":"1 Vinted-Konto enthalten.","extra":"3 Vinted-Konten enthalten. Jedes weitere Konto: 19,99 €/Monat.","priceNote":"Verwalte dein Abonnement direkt in Vinbot.","beta":"Käuferzufriedenheit (Beta) – geschätzter NPS.","product":"Produkt","access":"Zugang","legal":"Rechtliches (Englisch)","privacy":"Datenschutz (Englisch)","terms":"Bedingungen (Englisch)","contact":"Kontakt","tagline":"Dein Automatisierungsassistent für Vinted.","independent":"Vinbot ist unabhängig und nicht mit Vinted verbunden.","video":"Vinbot in Aktion","missing":"Das deutsche Video ist noch nicht verfügbar.","pause":"Bewertungen pausieren","resume":"Bewertungen fortsetzen","motion":"Automatisch scrollende Bewertungen","empty":"Noch keine veröffentlichten Bewertungen.","guideError":"Anleitungen konnten nicht geladen werden.","groups":["Verkauf und Automatisierung","Anzeigen und Inventar","Chats, Bestellungen und Versand","Geschäftsverwaltung","Kontrolle und Datenschutz"],"tiles":"Verhandlungsbot|KI-Antworten für Käufer|Angebote an Favoriten|Nachfassen bei Chats|Nachrichten nach dem Verkauf|KI-Anzeigen aus Fotos|Automatische Neueinstellung|Neueinstellung zu Stoßzeiten|Entwürfe veröffentlichen|Inventar|Einkaufspakete und Rentabilität|Cloud-Fotobibliothek|Chats und Angebote|Versandkalender|Individuelle Benachrichtigungen|Analysen und Ziele|Buchhaltung|Follower|Integrierter Assistent|Mehrkontenverwaltung|Anzeigen zwischen Konten verschieben|Käuferzufriedenheit (Beta)|Privatmodus|Mobiler Zugriff","planDesc":["Das Wesentliche zur Automatisierung deines Shops.","KI, automatische Angebote und Analysen für deinen Verkauf.","Alle Pro-Funktionen und zentrale Mehrkontenverwaltung."],"basicLabels":"Aktive Anzeigen: 150|KI-Anzeigen pro Monat: 30|Verhandlungsbot|Automatische Neueinstellung|Chats und Angebote|Versandkalender|Individuelle Benachrichtigungen|Assistenten-Antworten pro Tag: 3|Support: E-Mail","proLabels":"Aktive Anzeigen: unbegrenzt|KI-Anzeigen pro Monat: unbegrenzt|Verhandlungsbot|KI-Antworten für Käufer|Angebote an Favoriten|Nachfassen bei Chats|Automatische Neueinstellung|Neueinstellung zu Stoßzeiten|Entwürfe veröffentlichen|Einkaufspakete und Rentabilität|Cloud-Fotobibliothek|Chats und Angebote|Versandkalender|Individuelle Benachrichtigungen|Analysen und Ziele|Buchhaltung|Follower|Assistenten-Antworten pro Tag: 10|Support: bevorzugte E-Mail","enterpriseLabels":"Alles aus Pro|Enthaltene Konten: 3|3 Vinted-Konten enthalten. Jedes weitere Konto: 19,99 €/Monat.|Mehrkontenverwaltung|Anzeigen zwischen Konten verschieben|Käuferzufriedenheit (Beta)|Assistenten-Antworten pro Tag: 30|Support: bevorzugt mit Anruf","rowLabels":"Aktive Anzeigen|KI-Anzeigen pro Monat|Assistenten-Antworten pro Tag|Enthaltene Konten|Zusatzkonto|Support|Verhandlungsbot|KI-Antworten für Käufer|Angebote an Favoriten|Nachfassen bei Chats|Automatische Neueinstellung|Neueinstellung zu Stoßzeiten|Entwürfe veröffentlichen|Einkaufspakete und Rentabilität|Cloud-Fotobibliothek|Chats und Angebote|Versandkalender|Individuelle Benachrichtigungen|Analysen und Ziele|Buchhaltung|Follower|Mehrkontenverwaltung|Anzeigen zwischen Konten verschieben|Käuferzufriedenheit (Beta)","values":["Unbegrenzt","19,99 €/Monat","E-Mail","Bevorzugte E-Mail","Bevorzugt mit Anruf"],"faqs":[["Was ist Vinbot?","Automatisierung, KI, Inventar und Geschäftsverwaltung an einem Ort."],["Was beinhaltet der kostenlose Test?","7 Tage kostenlos, ohne Karte und ohne automatische Abbuchung nach Ablauf."],["Wie unterscheiden sich die Tarife?","Basic: 150 Anzeigen und 30 KI-Anzeigen pro Monat. Pro: unbegrenzte Anzeigen, KI-Antworten und Analysen. Enterprise: 3 Konten."],["Welcher Tarif unterstützt mehrere Konten?","Enterprise enthält 3 Konten. Jedes weitere kostet 19,99 €/Monat."],["Ist die automatische Neueinstellung enthalten?","Ja, in allen Tarifen. Pro und Enterprise bieten auch Stoßzeiten."],["Ist Vinbot mit Vinted verbunden?","Nein. Vinbot ist unabhängig. Beachte die Bedingungen von Vinted."],["Wie kündige ich?","Verwalte die Kündigung in deinem Vinbot-Konto und beachte die geltenden Bedingungen."]]},"it":{"headline":"Vendi su Vinted. Automatizza il resto.","sub":"Dedica meno tempo alle attività ripetitive con gli strumenti di IA, vendita e inventario di Vinbot.","features":"Funzionalità","pricing":"Prezzi","reviews":"Le opinioni su Vinbot","reviewDesc":"Le esperienze della nostra community di venditori.","reviewEmpty":"Usi già Vinbot? Raccontaci la tua esperienza.","reviewCTA":"Condividi la tua opinione","faq":"Domande frequenti","guides":"Guide e consigli","guideDesc":"Impara a configurare Vinbot (guide attualmente in inglese).","all":"Tutte le guide in inglese","trialAction":"Prova gratis","note":"Senza carta · 7 giorni gratis","more":"Scopri le funzionalità","reviewNav":"Recensioni","reviewSubject":"La mia esperienza con Vinbot","trial":"Prova gratis per 7 giorni","trialLine":"7 giorni gratis · Senza carta · 0 € oggi","trialShort":"Senza carta · 0 € oggi","login":"Accedi","language":"Cambia lingua","skip":"Vai al contenuto","open":"Apri menu","close":"Chiudi menu","monthly":"Mensile","annual":"Annuale (sconto 20%)","month":"/mese","year":"/anno","vat":"IVA inclusa","popular":"Più popolare","recommended":"Consigliato","comparison":"Confronta tutte le funzionalità","feature":"Funzionalità","included":"Incluso","excluded":"Non incluso","coming":"In arrivo","account":"1 account Vinted incluso.","extra":"3 account Vinted inclusi. Ogni account aggiuntivo: 19,99 €/mese.","priceNote":"Gestisci l’abbonamento direttamente in Vinbot.","beta":"Soddisfazione acquirenti (beta) – NPS stimato.","product":"Prodotto","access":"Accesso","legal":"Informazioni legali (inglese)","privacy":"Privacy (inglese)","terms":"Condizioni (inglese)","contact":"Contatti","tagline":"Il tuo assistente per automatizzare Vinted.","independent":"Vinbot è indipendente e non è affiliato a Vinted.","video":"Vinbot in azione","missing":"Il video in italiano non è ancora disponibile.","pause":"Metti in pausa le recensioni","resume":"Riprendi le recensioni","motion":"Recensioni a scorrimento continuo","empty":"Non ci sono ancora recensioni pubblicate.","guideError":"Impossibile caricare le guide.","groups":["Vendite e automazione","Annunci e inventario","Chat, ordini e spedizioni","Gestione dell’attività","Controllo e privacy"],"tiles":"Bot di negoziazione|Risposte IA agli acquirenti|Offerte ai preferiti|Follow-up delle chat|Messaggi post-vendita|Annunci IA da foto|Ripubblicazione automatica|Ripubblicazione nelle ore di punta|Pubblicazione bozze|Inventario|Lotti e redditività|Foto nel cloud|Chat e offerte|Calendario spedizioni|Avvisi personalizzati|Analisi e obiettivi|Contabilità|Follower|Assistente integrato|Gestione multi-account|Trasferimento annunci tra account|Soddisfazione acquirenti (beta)|Modalità privata|Accesso da mobile","planDesc":["L’essenziale per automatizzare il tuo negozio.","IA, offerte automatiche e analisi per le tue vendite.","Tutto Pro e gestione centralizzata di più account."],"basicLabels":"Annunci attivi: 150|Annunci IA al mese: 30|Bot di negoziazione|Ripubblicazione automatica|Chat e offerte|Calendario spedizioni|Avvisi personalizzati|Risposte assistente al giorno: 3|Supporto: email","proLabels":"Annunci attivi: illimitati|Annunci IA al mese: illimitati|Bot di negoziazione|Risposte IA agli acquirenti|Offerte ai preferiti|Follow-up delle chat|Ripubblicazione automatica|Ripubblicazione nelle ore di punta|Pubblicazione bozze|Lotti e redditività|Foto nel cloud|Chat e offerte|Calendario spedizioni|Avvisi personalizzati|Analisi e obiettivi|Contabilità|Follower|Risposte assistente al giorno: 10|Supporto: email prioritaria","enterpriseLabels":"Tutto Pro|Account inclusi: 3|3 account Vinted inclusi. Ogni account aggiuntivo: 19,99 €/mese.|Gestione multi-account|Trasferimento annunci tra account|Soddisfazione acquirenti (beta)|Risposte assistente al giorno: 30|Supporto: prioritario con chiamata","rowLabels":"Annunci attivi|Annunci IA al mese|Risposte assistente al giorno|Account inclusi|Account aggiuntivo|Supporto|Bot di negoziazione|Risposte IA agli acquirenti|Offerte ai preferiti|Follow-up delle chat|Ripubblicazione automatica|Ripubblicazione nelle ore di punta|Pubblicazione bozze|Lotti e redditività|Foto nel cloud|Chat e offerte|Calendario spedizioni|Avvisi personalizzati|Analisi e obiettivi|Contabilità|Follower|Gestione multi-account|Trasferimento annunci tra account|Soddisfazione acquirenti (beta)","values":["Illimitati","19,99 €/mese","Email","Email prioritaria","Prioritario con chiamata"],"faqs":[["Cos’è Vinbot?","Automazione, IA, catalogo e gestione dell’attività in un unico spazio."],["Cosa include la prova gratuita?","7 giorni gratuiti, senza carta e senza addebito automatico al termine."],["Quali sono le differenze tra i piani?","Basic: 150 annunci e 30 annunci IA al mese. Pro: annunci illimitati, IA e analisi. Enterprise: 3 account."],["Quale piano supporta più account?","Enterprise include 3 account. Ogni account aggiuntivo costa 19,99 €/mese."],["La ripubblicazione automatica è inclusa?","Sì, in tutti i piani. Pro ed Enterprise includono anche le ore di punta."],["Vinbot è affiliato a Vinted?","No. Vinbot è indipendente. Rispetta le condizioni di Vinted."],["Come posso disdire?","Gestisci la disdetta dal tuo account Vinbot e consulta le condizioni applicabili."]]},"pt":{"headline":"Vende na Vinted. Automatiza o resto.","sub":"Dedica menos tempo a tarefas repetitivas com as ferramentas de IA, vendas e inventário da Vinbot.","features":"Funcionalidades","pricing":"Preços","reviews":"Opiniões sobre a Vinbot","reviewDesc":"Experiências da nossa comunidade de vendedores.","reviewEmpty":"Já utilizas a Vinbot? Partilha a tua experiência.","reviewCTA":"Partilhar a minha opinião","faq":"Perguntas frequentes","guides":"Guias e dicas","guideDesc":"Aprende a configurar a Vinbot (guias atualmente em inglês).","all":"Ver todos os guias em inglês","trialAction":"Experimentar grátis","note":"Sem cartão · 7 dias grátis","more":"Explorar funcionalidades","reviewNav":"Opiniões","reviewSubject":"A minha experiência com a Vinbot","trial":"Experimentar 7 dias grátis","trialLine":"7 dias grátis · Sem cartão · 0 € hoje","trialShort":"Sem cartão · 0 € hoje","login":"Iniciar sessão","language":"Alterar idioma","skip":"Saltar para o conteúdo","open":"Abrir menu","close":"Fechar menu","monthly":"Mensal","annual":"Anual (20% de desconto)","month":"/mês","year":"/ano","vat":"IVA incluído","popular":"Mais popular","recommended":"Recomendado","comparison":"Comparar todas as funcionalidades","feature":"Funcionalidade","included":"Incluído","excluded":"Não incluído","coming":"Em breve","account":"1 conta Vinted incluída.","extra":"3 contas Vinted incluídas. Cada conta adicional: 19,99 €/mês.","priceNote":"Gere a subscrição diretamente na Vinbot.","beta":"Satisfação dos compradores (beta) – NPS estimado.","product":"Produto","access":"Acesso","legal":"Informação legal (inglês)","privacy":"Privacidade (inglês)","terms":"Condições (inglês)","contact":"Contacto","tagline":"O teu assistente de automatização para a Vinted.","independent":"A Vinbot é independente e não está afiliada à Vinted.","video":"Vinbot em ação","missing":"O vídeo em português ainda não está disponível.","pause":"Pausar opiniões","resume":"Retomar opiniões","motion":"Opiniões em movimento contínuo","empty":"Ainda não há opiniões publicadas.","guideError":"Não foi possível carregar os guias.","groups":["Vendas e automatização","Anúncios e inventário","Conversas, encomendas e envios","Gestão do negócio","Controlo e privacidade"],"tiles":"Bot negociador|Respostas IA a compradores|Ofertas a favoritos|Seguimento de conversas|Mensagens pós-venda|Anúncios IA a partir de fotos|Republicação automática|Republicação em horas de ponta|Publicar rascunhos|Inventário|Lotes e rentabilidade|Fotos na nuvem|Conversas e ofertas|Calendário de envios|Alertas personalizados|Análises e objetivos|Contabilidade|Seguidores|Assistente integrado|Gestão multicontas|Transferir anúncios entre contas|Satisfação dos compradores (beta)|Modo privado|Acesso móvel","planDesc":["O essencial para automatizar a tua loja.","IA, ofertas automáticas e análises para gerir vendas.","Tudo do Pro e gestão centralizada de várias contas."],"basicLabels":"Anúncios ativos: 150|Anúncios IA por mês: 30|Bot negociador|Republicação automática|Conversas e ofertas|Calendário de envios|Alertas personalizados|Respostas do assistente por dia: 3|Apoio: email","proLabels":"Anúncios ativos: ilimitados|Anúncios IA por mês: ilimitados|Bot negociador|Respostas IA a compradores|Ofertas a favoritos|Seguimento de conversas|Republicação automática|Republicação em horas de ponta|Publicar rascunhos|Lotes e rentabilidade|Fotos na nuvem|Conversas e ofertas|Calendário de envios|Alertas personalizados|Análises e objetivos|Contabilidade|Seguidores|Respostas do assistente por dia: 10|Apoio: email prioritário","enterpriseLabels":"Tudo do Pro|Contas incluídas: 3|3 contas Vinted incluídas. Cada conta adicional: 19,99 €/mês.|Gestão multicontas|Transferir anúncios entre contas|Satisfação dos compradores (beta)|Respostas do assistente por dia: 30|Apoio: prioritário com chamada","rowLabels":"Anúncios ativos|Anúncios IA por mês|Respostas do assistente por dia|Contas incluídas|Conta adicional|Apoio|Bot negociador|Respostas IA a compradores|Ofertas a favoritos|Seguimento de conversas|Republicação automática|Republicação em horas de ponta|Publicar rascunhos|Lotes e rentabilidade|Fotos na nuvem|Conversas e ofertas|Calendário de envios|Alertas personalizados|Análises e objetivos|Contabilidade|Seguidores|Gestão multicontas|Transferir anúncios entre contas|Satisfação dos compradores (beta)","values":["Ilimitados","19,99 €/mês","Email","Email prioritário","Prioritário com chamada"],"faqs":[["O que é a Vinbot?","Automatização, IA, catálogo e gestão do negócio num único espaço."],["O que inclui a prova gratuita?","7 dias grátis, sem cartão e sem cobrança automática no final."],["Qual é a diferença entre planos?","Basic: 150 anúncios e 30 anúncios IA por mês. Pro: anúncios ilimitados, IA e análises. Enterprise: 3 contas."],["Qual plano permite várias contas?","Enterprise inclui 3 contas. Cada conta adicional custa 19,99 €/mês."],["A republicação automática está incluída?","Sim, em todos os planos. Pro e Enterprise incluem também horas de ponta."],["A Vinbot é afiliada à Vinted?","Não. A Vinbot é independente. Respeita as condições da Vinted."],["Como posso cancelar?","Gere o cancelamento na tua conta Vinbot e consulta as condições aplicáveis."]]}};
+const extraLocales={"de":{"headline":"Verkaufe auf Vinted. Automatisiere den Rest.","sub":"Spare Zeit bei wiederkehrenden Aufgaben mit den KI-, Verkaufs- und Inventar-Tools von Vinbot.","features":"Funktionen","pricing":"Preise","reviews":"Was Verkäufer über Vinbot sagen","reviewDesc":"Erfahrungen unserer Verkäufer-Community.","reviewEmpty":"Du nutzt Vinbot bereits? Teile deine Erfahrung.","reviewCTA":"Bewertung teilen","faq":"Häufig gestellte Fragen","guides":"Anleitungen & Tipps","guideDesc":"Anleitungen zum Einrichten von Vinbot (derzeit auf Englisch).","all":"Alle Anleitungen auf Englisch","trialAction":"Kostenlos testen","note":"Ohne Karte · 7 Tage gratis","more":"Funktionen entdecken","reviewNav":"Bewertungen","reviewSubject":"Meine Erfahrung mit Vinbot","trial":"7 Tage kostenlos testen","trialLine":"7 Tage kostenlos · Ohne Karte · Heute 0 €","trialShort":"Ohne Karte · Heute 0 €","login":"Anmelden","language":"Sprache ändern","skip":"Zum Inhalt","open":"Menü öffnen","close":"Menü schließen","monthly":"Monatlich","annual":"Jährlich (20 % Rabatt)","month":"/Monat","year":"/Jahr","vat":"Inkl. MwSt.","popular":"Am beliebtesten","recommended":"Empfohlen","comparison":"Alle Funktionen vergleichen","feature":"Funktion","included":"Enthalten","excluded":"Nicht enthalten","coming":"Demnächst","account":"1 Vinted-Konto enthalten.","extra":"5 Vinted-Konten enthalten. Jedes weitere Konto: 19,99 €/Monat.","priceNote":"Verwalte dein Abonnement direkt in Vinbot.","beta":"Käuferzufriedenheit (Beta) – geschätzter NPS.","product":"Produkt","access":"Zugang","legal":"Rechtliches (Englisch)","privacy":"Datenschutz (Englisch)","terms":"Bedingungen (Englisch)","contact":"Kontakt","tagline":"Dein Automatisierungsassistent für Vinted.","independent":"Vinbot ist unabhängig und nicht mit Vinted verbunden.","video":"Vinbot in Aktion","missing":"Das deutsche Video ist noch nicht verfügbar.","pause":"Bewertungen pausieren","resume":"Bewertungen fortsetzen","motion":"Automatisch scrollende Bewertungen","empty":"Noch keine veröffentlichten Bewertungen.","guideError":"Anleitungen konnten nicht geladen werden.","groups":["Verkauf und Automatisierung","Anzeigen und Inventar","Chats, Bestellungen und Versand","Geschäftsverwaltung","Kontrolle und Datenschutz"],"tiles":"Verhandlungsbot|KI-Antworten für Käufer|Angebote an Favoriten|Nachfassen bei Chats|Nachrichten nach dem Verkauf|KI-Anzeigen aus Fotos|Automatische Neueinstellung|Neueinstellung zu Stoßzeiten|Entwürfe veröffentlichen|Inventar|Einkaufspakete und Rentabilität|Cloud-Fotobibliothek|Chats und Angebote|Versandkalender|Individuelle Benachrichtigungen|Analysen und Ziele|Buchhaltung|Follower|Integrierter Assistent|Mehrkontenverwaltung|Anzeigen zwischen Konten verschieben|Käuferzufriedenheit (Beta)|Privatmodus|Mobiler Zugriff","planDesc":["Das Wesentliche zur Automatisierung deines Shops.","KI, automatische Angebote und Analysen für deinen Verkauf.","Alle Pro-Funktionen und zentrale Mehrkontenverwaltung."],"basicLabels":"Aktive Anzeigen: 150|KI-Anzeigen pro Monat: 30|Verhandlungsbot|Automatische Neueinstellung|Chats und Angebote|Versandkalender|Individuelle Benachrichtigungen|Assistenten-Antworten pro Tag: 3|Support: E-Mail","proLabels":"Aktive Anzeigen: unbegrenzt|KI-Anzeigen pro Monat: unbegrenzt|Verhandlungsbot|KI-Antworten für Käufer|Angebote an Favoriten|Nachfassen bei Chats|Automatische Neueinstellung|Neueinstellung zu Stoßzeiten|Entwürfe veröffentlichen|Einkaufspakete und Rentabilität|Cloud-Fotobibliothek|Chats und Angebote|Versandkalender|Individuelle Benachrichtigungen|Analysen und Ziele|Buchhaltung|Follower|Assistenten-Antworten pro Tag: 10|Support: bevorzugte E-Mail","enterpriseLabels":"Alles aus Pro|Enthaltene Konten: 5|5 Vinted-Konten enthalten. Jedes weitere Konto: 19,99 €/Monat.|Mehrkontenverwaltung|Anzeigen zwischen Konten verschieben|Käuferzufriedenheit (Beta)|Assistenten-Antworten pro Tag: 30|Support: bevorzugt mit Anruf","rowLabels":"Aktive Anzeigen|KI-Anzeigen pro Monat|Assistenten-Antworten pro Tag|Enthaltene Konten|Zusatzkonto|Support|Verhandlungsbot|KI-Antworten für Käufer|Angebote an Favoriten|Nachfassen bei Chats|Automatische Neueinstellung|Neueinstellung zu Stoßzeiten|Entwürfe veröffentlichen|Einkaufspakete und Rentabilität|Cloud-Fotobibliothek|Chats und Angebote|Versandkalender|Individuelle Benachrichtigungen|Analysen und Ziele|Buchhaltung|Follower|Mehrkontenverwaltung|Anzeigen zwischen Konten verschieben|Käuferzufriedenheit (Beta)","values":["Unbegrenzt","19,99 €/Monat","E-Mail","Bevorzugte E-Mail","Bevorzugt mit Anruf"],"faqs":[["Was ist Vinbot?","Automatisierung, KI, Inventar und Geschäftsverwaltung an einem Ort."],["Was beinhaltet der kostenlose Test?","7 Tage kostenlos, ohne Karte und ohne automatische Abbuchung nach Ablauf."],["Wie unterscheiden sich die Tarife?","Basic: 150 Anzeigen und 30 KI-Anzeigen pro Monat. Pro: unbegrenzte Anzeigen, KI-Antworten und Analysen. Enterprise: 5 Konten."],["Welcher Tarif unterstützt mehrere Konten?","Enterprise enthält 5 Konten. Jedes weitere kostet 19,99 €/Monat."],["Ist die automatische Neueinstellung enthalten?","Ja, in allen Tarifen. Pro und Enterprise bieten auch Stoßzeiten."],["Ist Vinbot mit Vinted verbunden?","Nein. Vinbot ist unabhängig. Beachte die Bedingungen von Vinted."],["Wie kündige ich?","Verwalte die Kündigung in deinem Vinbot-Konto und beachte die geltenden Bedingungen."]]},"it":{"headline":"Vendi su Vinted. Automatizza il resto.","sub":"Dedica meno tempo alle attività ripetitive con gli strumenti di IA, vendita e inventario di Vinbot.","features":"Funzionalità","pricing":"Prezzi","reviews":"Le opinioni su Vinbot","reviewDesc":"Le esperienze della nostra community di venditori.","reviewEmpty":"Usi già Vinbot? Raccontaci la tua esperienza.","reviewCTA":"Condividi la tua opinione","faq":"Domande frequenti","guides":"Guide e consigli","guideDesc":"Impara a configurare Vinbot (guide attualmente in inglese).","all":"Tutte le guide in inglese","trialAction":"Prova gratis","note":"Senza carta · 7 giorni gratis","more":"Scopri le funzionalità","reviewNav":"Recensioni","reviewSubject":"La mia esperienza con Vinbot","trial":"Prova gratis per 7 giorni","trialLine":"7 giorni gratis · Senza carta · 0 € oggi","trialShort":"Senza carta · 0 € oggi","login":"Accedi","language":"Cambia lingua","skip":"Vai al contenuto","open":"Apri menu","close":"Chiudi menu","monthly":"Mensile","annual":"Annuale (sconto 20%)","month":"/mese","year":"/anno","vat":"IVA inclusa","popular":"Più popolare","recommended":"Consigliato","comparison":"Confronta tutte le funzionalità","feature":"Funzionalità","included":"Incluso","excluded":"Non incluso","coming":"In arrivo","account":"1 account Vinted incluso.","extra":"5 account Vinted inclusi. Ogni account aggiuntivo: 19,99 €/mese.","priceNote":"Gestisci l’abbonamento direttamente in Vinbot.","beta":"Soddisfazione acquirenti (beta) – NPS stimato.","product":"Prodotto","access":"Accesso","legal":"Informazioni legali (inglese)","privacy":"Privacy (inglese)","terms":"Condizioni (inglese)","contact":"Contatti","tagline":"Il tuo assistente per automatizzare Vinted.","independent":"Vinbot è indipendente e non è affiliato a Vinted.","video":"Vinbot in azione","missing":"Il video in italiano non è ancora disponibile.","pause":"Metti in pausa le recensioni","resume":"Riprendi le recensioni","motion":"Recensioni a scorrimento continuo","empty":"Non ci sono ancora recensioni pubblicate.","guideError":"Impossibile caricare le guide.","groups":["Vendite e automazione","Annunci e inventario","Chat, ordini e spedizioni","Gestione dell’attività","Controllo e privacy"],"tiles":"Bot di negoziazione|Risposte IA agli acquirenti|Offerte ai preferiti|Follow-up delle chat|Messaggi post-vendita|Annunci IA da foto|Ripubblicazione automatica|Ripubblicazione nelle ore di punta|Pubblicazione bozze|Inventario|Lotti e redditività|Foto nel cloud|Chat e offerte|Calendario spedizioni|Avvisi personalizzati|Analisi e obiettivi|Contabilità|Follower|Assistente integrato|Gestione multi-account|Trasferimento annunci tra account|Soddisfazione acquirenti (beta)|Modalità privata|Accesso da mobile","planDesc":["L’essenziale per automatizzare il tuo negozio.","IA, offerte automatiche e analisi per le tue vendite.","Tutto Pro e gestione centralizzata di più account."],"basicLabels":"Annunci attivi: 150|Annunci IA al mese: 30|Bot di negoziazione|Ripubblicazione automatica|Chat e offerte|Calendario spedizioni|Avvisi personalizzati|Risposte assistente al giorno: 3|Supporto: email","proLabels":"Annunci attivi: illimitati|Annunci IA al mese: illimitati|Bot di negoziazione|Risposte IA agli acquirenti|Offerte ai preferiti|Follow-up delle chat|Ripubblicazione automatica|Ripubblicazione nelle ore di punta|Pubblicazione bozze|Lotti e redditività|Foto nel cloud|Chat e offerte|Calendario spedizioni|Avvisi personalizzati|Analisi e obiettivi|Contabilità|Follower|Risposte assistente al giorno: 10|Supporto: email prioritaria","enterpriseLabels":"Tutto Pro|Account inclusi: 5|5 account Vinted inclusi. Ogni account aggiuntivo: 19,99 €/mese.|Gestione multi-account|Trasferimento annunci tra account|Soddisfazione acquirenti (beta)|Risposte assistente al giorno: 30|Supporto: prioritario con chiamata","rowLabels":"Annunci attivi|Annunci IA al mese|Risposte assistente al giorno|Account inclusi|Account aggiuntivo|Supporto|Bot di negoziazione|Risposte IA agli acquirenti|Offerte ai preferiti|Follow-up delle chat|Ripubblicazione automatica|Ripubblicazione nelle ore di punta|Pubblicazione bozze|Lotti e redditività|Foto nel cloud|Chat e offerte|Calendario spedizioni|Avvisi personalizzati|Analisi e obiettivi|Contabilità|Follower|Gestione multi-account|Trasferimento annunci tra account|Soddisfazione acquirenti (beta)","values":["Illimitati","19,99 €/mese","Email","Email prioritaria","Prioritario con chiamata"],"faqs":[["Cos’è Vinbot?","Automazione, IA, catalogo e gestione dell’attività in un unico spazio."],["Cosa include la prova gratuita?","7 giorni gratuiti, senza carta e senza addebito automatico al termine."],["Quali sono le differenze tra i piani?","Basic: 150 annunci e 30 annunci IA al mese. Pro: annunci illimitati, IA e analisi. Enterprise: 5 account."],["Quale piano supporta più account?","Enterprise include 5 account. Ogni account aggiuntivo costa 19,99 €/mese."],["La ripubblicazione automatica è inclusa?","Sì, in tutti i piani. Pro ed Enterprise includono anche le ore di punta."],["Vinbot è affiliato a Vinted?","No. Vinbot è indipendente. Rispetta le condizioni di Vinted."],["Come posso disdire?","Gestisci la disdetta dal tuo account Vinbot e consulta le condizioni applicabili."]]},"pt":{"headline":"Vende na Vinted. Automatiza o resto.","sub":"Dedica menos tempo a tarefas repetitivas com as ferramentas de IA, vendas e inventário da Vinbot.","features":"Funcionalidades","pricing":"Preços","reviews":"Opiniões sobre a Vinbot","reviewDesc":"Experiências da nossa comunidade de vendedores.","reviewEmpty":"Já utilizas a Vinbot? Partilha a tua experiência.","reviewCTA":"Partilhar a minha opinião","faq":"Perguntas frequentes","guides":"Guias e dicas","guideDesc":"Aprende a configurar a Vinbot (guias atualmente em inglês).","all":"Ver todos os guias em inglês","trialAction":"Experimentar grátis","note":"Sem cartão · 7 dias grátis","more":"Explorar funcionalidades","reviewNav":"Opiniões","reviewSubject":"A minha experiência com a Vinbot","trial":"Experimentar 7 dias grátis","trialLine":"7 dias grátis · Sem cartão · 0 € hoje","trialShort":"Sem cartão · 0 € hoje","login":"Iniciar sessão","language":"Alterar idioma","skip":"Saltar para o conteúdo","open":"Abrir menu","close":"Fechar menu","monthly":"Mensal","annual":"Anual (20% de desconto)","month":"/mês","year":"/ano","vat":"IVA incluído","popular":"Mais popular","recommended":"Recomendado","comparison":"Comparar todas as funcionalidades","feature":"Funcionalidade","included":"Incluído","excluded":"Não incluído","coming":"Em breve","account":"1 conta Vinted incluída.","extra":"5 contas Vinted incluídas. Cada conta adicional: 19,99 €/mês.","priceNote":"Gere a subscrição diretamente na Vinbot.","beta":"Satisfação dos compradores (beta) – NPS estimado.","product":"Produto","access":"Acesso","legal":"Informação legal (inglês)","privacy":"Privacidade (inglês)","terms":"Condições (inglês)","contact":"Contacto","tagline":"O teu assistente de automatização para a Vinted.","independent":"A Vinbot é independente e não está afiliada à Vinted.","video":"Vinbot em ação","missing":"O vídeo em português ainda não está disponível.","pause":"Pausar opiniões","resume":"Retomar opiniões","motion":"Opiniões em movimento contínuo","empty":"Ainda não há opiniões publicadas.","guideError":"Não foi possível carregar os guias.","groups":["Vendas e automatização","Anúncios e inventário","Conversas, encomendas e envios","Gestão do negócio","Controlo e privacidade"],"tiles":"Bot negociador|Respostas IA a compradores|Ofertas a favoritos|Seguimento de conversas|Mensagens pós-venda|Anúncios IA a partir de fotos|Republicação automática|Republicação em horas de ponta|Publicar rascunhos|Inventário|Lotes e rentabilidade|Fotos na nuvem|Conversas e ofertas|Calendário de envios|Alertas personalizados|Análises e objetivos|Contabilidade|Seguidores|Assistente integrado|Gestão multicontas|Transferir anúncios entre contas|Satisfação dos compradores (beta)|Modo privado|Acesso móvel","planDesc":["O essencial para automatizar a tua loja.","IA, ofertas automáticas e análises para gerir vendas.","Tudo do Pro e gestão centralizada de várias contas."],"basicLabels":"Anúncios ativos: 150|Anúncios IA por mês: 30|Bot negociador|Republicação automática|Conversas e ofertas|Calendário de envios|Alertas personalizados|Respostas do assistente por dia: 3|Apoio: email","proLabels":"Anúncios ativos: ilimitados|Anúncios IA por mês: ilimitados|Bot negociador|Respostas IA a compradores|Ofertas a favoritos|Seguimento de conversas|Republicação automática|Republicação em horas de ponta|Publicar rascunhos|Lotes e rentabilidade|Fotos na nuvem|Conversas e ofertas|Calendário de envios|Alertas personalizados|Análises e objetivos|Contabilidade|Seguidores|Respostas do assistente por dia: 10|Apoio: email prioritário","enterpriseLabels":"Tudo do Pro|Contas incluídas: 5|5 contas Vinted incluídas. Cada conta adicional: 19,99 €/mês.|Gestão multicontas|Transferir anúncios entre contas|Satisfação dos compradores (beta)|Respostas do assistente por dia: 30|Apoio: prioritário com chamada","rowLabels":"Anúncios ativos|Anúncios IA por mês|Respostas do assistente por dia|Contas incluídas|Conta adicional|Apoio|Bot negociador|Respostas IA a compradores|Ofertas a favoritos|Seguimento de conversas|Republicação automática|Republicação em horas de ponta|Publicar rascunhos|Lotes e rentabilidade|Fotos na nuvem|Conversas e ofertas|Calendário de envios|Alertas personalizados|Análises e objetivos|Contabilidade|Seguidores|Gestão multicontas|Transferir anúncios entre contas|Satisfação dos compradores (beta)","values":["Ilimitados","19,99 €/mês","Email","Email prioritário","Prioritário com chamada"],"faqs":[["O que é a Vinbot?","Automatização, IA, catálogo e gestão do negócio num único espaço."],["O que inclui a prova gratuita?","7 dias grátis, sem cartão e sem cobrança automática no final."],["Qual é a diferença entre planos?","Basic: 150 anúncios e 30 anúncios IA por mês. Pro: anúncios ilimitados, IA e análises. Enterprise: 5 contas."],["Qual plano permite várias contas?","Enterprise inclui 5 contas. Cada conta adicional custa 19,99 €/mês."],["A republicação automática está incluída?","Sim, em todos os planos. Pro e Enterprise incluem também horas de ponta."],["A Vinbot é afiliada à Vinted?","Não. A Vinbot é independente. Respeita as condições da Vinted."],["Como posso cancelar?","Gere o cancelamento na tua conta Vinbot e consulta as condições aplicáveis."]]}};
 for(const [locale,d] of Object.entries(extraLocales)){
   const en=copy.en;
   const labels=[d.basicLabels,d.proLabels,d.enterpriseLabels].map(x=>x.split('|'));
@@ -3354,7 +3354,7 @@ function setupCampaignLanding(){
 }
 
 const planMatchCopy={"es":["Encuentra tu plan","Elige según tu tienda, sin necesidad de registrarte.","Cuentas de Vinted autorizadas","Una","Dos o más","Anuncios activos","Hasta 150","Más de 150","¿Qué necesitas?","Funciones esenciales y hasta 30 anuncios con IA al mes","IA avanzada, más anuncios con IA o analíticas","Ver mi plan","Plan recomendado","Ver detalles del plan","La recomendación se basa en los límites del catálogo, no cambia tu suscripción.","Sigue a tu ritmo","Crea tu cuenta","Regístrate e inicia los 7 días gratis.","Configura Vinbot","Sigue la guía de primeros pasos.","Prueba una función","Comprueba el resultado en tu propia tienda.","Empezar gratis","Ver guía de inicio","Sin tarjeta · 0 € hoy","¿Quieres empezar con ayuda?","Consulta la documentación antes de activar tus herramientas."],"ca":["Troba el teu pla","Tria segons la teva botiga, sense haver-te de registrar.","Comptes de Vinted autoritzats","Un","Dos o més","Anuncis actius","Fins a 150","Més de 150","Què necessites?","Funcions essencials i fins a 30 anuncis amb IA al mes","IA avançada, més anuncis amb IA o analítiques","Veure el meu pla","Pla recomanat","Veure detalls del pla","La recomanació es basa en els límits del catàleg i no modifica la subscripció.","Comença al teu ritme","Crea el teu compte","Registra't i inicia els 7 dies gratuïts.","Configura Vinbot","Segueix la guia de primers passos.","Prova una funció","Comprova el resultat a la teva botiga.","Comença gratis","Veure guia d’inici","Sense targeta · 0 € avui","Vols començar amb ajuda?","Consulta la documentació abans d’activar les eines."],"en":["Find your plan","Choose for your shop without signing up.","Authorised Vinted accounts","One","Two or more","Active listings","Up to 150","More than 150","What do you need?","Essentials and up to 30 AI listings per month","Advanced AI, more AI listings or analytics","Find my plan","Suggested plan","View plan details","The suggestion is based on catalogue limits and does not change your subscription.","Start at your own pace","Create your account","Sign up and start the 7-day free trial.","Set up Vinbot","Follow the getting started guide.","Try one feature","Check the results in your own shop.","Start free","View getting started guide","No card · €0 today","Need help getting started?","Read the documentation before enabling tools."],"fr":["Trouvez votre formule","Choisissez selon votre boutique, sans inscription.","Comptes Vinted autorisés","Un","Deux ou plus","Annonces actives","Jusqu’à 150","Plus de 150","De quoi avez-vous besoin ?","Fonctions essentielles et jusqu’à 30 annonces IA par mois","IA avancée, davantage d’annonces IA ou statistiques","Trouver ma formule","Formule conseillée","Voir les détails","La recommandation repose sur les limites du catalogue et ne modifie pas votre abonnement.","Commencez à votre rythme","Créez votre compte","Inscrivez-vous et démarrez l’essai de 7 jours.","Configurez Vinbot","Suivez le guide de démarrage.","Essayez une fonction","Vérifiez les résultats dans votre boutique.","Commencer gratuitement","Voir le guide de démarrage","Sans carte · 0 € aujourd’hui","Besoin d’aide pour démarrer ?","Consultez la documentation avant d’activer les outils."],"de":["Finde deinen Tarif","Wähle passend zu deinem Shop, ohne Registrierung.","Autorisierte Vinted-Konten","Eines","Zwei oder mehr","Aktive Anzeigen","Bis 150","Mehr als 150","Was brauchst du?","Grundfunktionen und bis zu 30 KI-Anzeigen pro Monat","Erweiterte KI, mehr KI-Anzeigen oder Analysen","Meinen Tarif finden","Empfohlener Tarif","Tarifdetails ansehen","Die Empfehlung basiert auf den Tarifgrenzen und ändert kein Abonnement.","Starte in deinem Tempo","Konto erstellen","Registriere dich für 7 kostenlose Tage.","Vinbot einrichten","Folge der Einführung (Englisch).","Eine Funktion testen","Prüfe die Ergebnisse in deinem Shop.","Kostenlos starten","Einführung ansehen (EN)","Ohne Karte · Heute 0 €","Brauchst du Hilfe beim Start?","Lies die Dokumentation vor der Aktivierung."],"it":["Trova il tuo piano","Scegli in base al tuo negozio, senza registrarti.","Account Vinted autorizzati","Uno","Due o più","Annunci attivi","Fino a 150","Più di 150","Di cosa hai bisogno?","Funzioni essenziali e fino a 30 annunci IA al mese","IA avanzata, più annunci IA o analisi","Trova il mio piano","Piano consigliato","Vedi dettagli del piano","Il suggerimento si basa sui limiti del catalogo e non modifica l’abbonamento.","Inizia al tuo ritmo","Crea il tuo account","Registrati e inizia i 7 giorni gratuiti.","Configura Vinbot","Segui la guida introduttiva (in inglese).","Prova una funzione","Verifica i risultati nel tuo negozio.","Inizia gratis","Vedi la guida (EN)","Senza carta · 0 € oggi","Ti serve aiuto per iniziare?","Consulta la documentazione prima di attivare gli strumenti."],"pt":["Encontra o teu plano","Escolhe conforme a tua loja, sem registo.","Contas Vinted autorizadas","Uma","Duas ou mais","Anúncios ativos","Até 150","Mais de 150","De que precisas?","Funções essenciais e até 30 anúncios IA por mês","IA avançada, mais anúncios IA ou análises","Encontrar o meu plano","Plano sugerido","Ver detalhes do plano","A sugestão baseia-se nos limites do catálogo e não altera a subscrição.","Começa ao teu ritmo","Cria a tua conta","Regista-te e inicia os 7 dias grátis.","Configura a Vinbot","Segue o guia de introdução (em inglês).","Experimenta uma função","Verifica os resultados na tua loja.","Começa grátis","Ver guia (EN)","Sem cartão · 0 € hoje","Precisas de ajuda para começar?","Consulta a documentação antes de ativar as ferramentas."]};
-function pickPlan(accounts,volume,needs){return accounts==='multiple'?'enterprise':volume==='large'||needs==='advanced'?'pro':'basic';}
+function pickPlan(accounts,volume,needs){return accounts==='multiple'?'enterprise':accounts==='two'||volume==='large'||needs==='advanced'?'pro':'basic';}
 function drawPlanMatch(pageCopy,planId){
  const result=document.querySelector('#plan-match-result');if(!result||!planId)return;const plan=pageCopy.plans.find(p=>p.id===planId);if(!plan)return;
  const t=planMatchCopy[activeLocale],make=(tag,cls,txt)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(txt)e.textContent=txt;return e;};
@@ -3363,7 +3363,7 @@ function drawPlanMatch(pageCopy,planId){
  const details=make('button','button button-secondary',t[13]);details.type='button';details.addEventListener('click',()=>{const target=document.querySelector('.pricing-card[data-plan-id="'+planId+'"]');if(target){target.setAttribute('tabindex','-1');target.focus({preventScroll:true});target.scrollIntoView({behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'center'});}});actions.append(trial,details);result.replaceChildren(info,actions);result.hidden=false;
 }
 function setupPlanMatch(pageCopy){
- const t=planMatchCopy[activeLocale];document.querySelectorAll('[data-match]').forEach(e=>{e.textContent=t[Number(e.dataset.match)]||e.textContent;});
+ const t=planMatchCopy[activeLocale];document.querySelectorAll('[data-match]').forEach(e=>{e.textContent=t[Number(e.dataset.match)]||e.textContent;});const ac=document.getElementById('match-accounts');if(ac){const labels={es:['Dos','Tres o más'],ca:['Dos','Tres o més'],en:['Two','Three or more'],fr:['Deux','Trois ou plus'],de:['Zwei','Drei oder mehr'],it:['Due','Tre o più'],pt:['Duas','Três ou mais']}[activeLocale]||['Two','Three or more'];ac.querySelector('[value="two"]').textContent=labels[0];ac.querySelector('[value="multiple"]').textContent=labels[1];}
  document.querySelectorAll('[data-start-guide]').forEach(a=>a.href=guideUrl('empezar-con-vinbot'));
  const form=document.querySelector('#plan-match-form');if(!form)return;const get=id=>document.getElementById(id).value;
  form.addEventListener('submit',e=>{e.preventDefault();const id=pickPlan(get('match-accounts'),get('match-volume'),get('match-needs'));renderPricing(pageCopy,id);drawPlanMatch(pageCopy,id);document.dispatchEvent(new CustomEvent('vinbot:conversion-intent',{detail:{event:'plan_recommendation',locale:activeLocale,plan:id}}));window.lucide?.createIcons();});
