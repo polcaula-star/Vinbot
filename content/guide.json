@@ -4915,8 +4915,8 @@
       "locales": {
         "es": {
           "title": "Gestión multicuenta",
-          "summary": "Tres cuentas incluidas y una bandeja unificada en Enterprise.",
-          "introduction": "Tres cuentas incluidas y una bandeja unificada en Enterprise. Disponibilidad: Enterprise.",
+          "summary": "Cinco cuentas incluidas y una bandeja unificada en Enterprise.",
+          "introduction": "Cinco cuentas incluidas y una bandeja unificada en Enterprise. Disponibilidad: Enterprise.",
           "steps": [
             {
               "title": "Preparar",
@@ -4932,7 +4932,7 @@
             },
             {
               "title": "Ejemplo práctico",
-              "body": "La presentación muestra una bandeja unificada con etiquetas de cuenta, como principal, vintage y deporte. Enterprise incluye tres cuentas y el catálogo indica 19,99 €/mes por cada adicional."
+              "body": "La presentación muestra una bandeja unificada con etiquetas de cuenta, como principal, vintage y deporte. Enterprise incluye cinco cuentas y el catálogo indica 19,99 €/mes por cada adicional."
             },
             {
               "title": "Comprueba el resultado",
@@ -4945,8 +4945,8 @@
         },
         "ca": {
           "title": "Gestió multicomptes",
-          "summary": "Tres comptes inclosos i una safata unificada a Enterprise.",
-          "introduction": "Tres comptes inclosos i una safata unificada a Enterprise. Disponibilitat: Enterprise.",
+          "summary": "Cinc comptes inclosos i una safata unificada a Enterprise.",
+          "introduction": "Cinc comptes inclosos i una safata unificada a Enterprise. Disponibilitat: Enterprise.",
           "steps": [
             {
               "title": "Preparar",
@@ -4962,7 +4962,7 @@
             },
             {
               "title": "Exemple pràctic",
-              "body": "La presentació mostra una safata unificada amb etiquetes de compte, com principal, vintage i esport. Enterprise inclou tres comptes i el catàleg indica 19,99 €/mes per cada addicional."
+              "body": "La presentació mostra una safata unificada amb etiquetes de compte, com principal, vintage i esport. Enterprise inclou cinc comptes i el catàleg indica 19,99 €/mes per cada addicional."
             },
             {
               "title": "Comprova el resultat",
@@ -4975,8 +4975,8 @@
         },
         "en": {
           "title": "Multi-account management",
-          "summary": "Three accounts included and a unified inbox with Enterprise.",
-          "introduction": "Three accounts included and a unified inbox with Enterprise. Availability: Enterprise.",
+          "summary": "Five accounts included and a unified inbox with Enterprise.",
+          "introduction": "Five accounts included and a unified inbox with Enterprise. Availability: Enterprise.",
           "steps": [
             {
               "title": "Prepare",
@@ -4992,7 +4992,7 @@
             },
             {
               "title": "Practical example",
-              "body": "The presentation shows a unified inbox with account labels such as main, vintage and sport. Enterprise includes three accounts; the catalogue lists €19.99/month per extra account."
+              "body": "The presentation shows a unified inbox with account labels such as main, vintage and sport. Enterprise includes five accounts; the catalogue lists €19.99/month per extra account."
             },
             {
               "title": "Check the result",
@@ -5005,8 +5005,8 @@
         },
         "fr": {
           "title": "Gestion multicomptes",
-          "summary": "Trois comptes inclus et boîte de réception unifiée avec Enterprise.",
-          "introduction": "Trois comptes inclus et boîte de réception unifiée avec Enterprise. Disponibilité: Enterprise.",
+          "summary": "Cinq comptes inclus et boîte de réception unifiée avec Enterprise.",
+          "introduction": "Cinq comptes inclus et boîte de réception unifiée avec Enterprise. Disponibilité: Enterprise.",
           "steps": [
             {
               "title": "Préparer",
@@ -5022,7 +5022,7 @@
             },
             {
               "title": "Exemple pratique",
-              "body": "La présentation montre une boîte unifiée avec des étiquettes de compte, comme principal, vintage et sport. Enterprise inclut trois comptes ; le catalogue indique 19,99 €/mois par compte supplémentaire."
+              "body": "La présentation montre une boîte unifiée avec des étiquettes de compte, comme principal, vintage et sport. Enterprise inclut cinq comptes ; le catalogue indique 19,99 €/mois par compte supplémentaire."
             },
             {
               "title": "Contrôlez le résultat",
