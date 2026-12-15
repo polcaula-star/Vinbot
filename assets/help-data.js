@@ -11,11 +11,11 @@ window.VinbotHelpData={
       ],
       [
         "¿Qué diferencias hay entre los planes?",
-        "Básico: 150 anuncios activos y 30 con IA/mes. Pro: anuncios ilimitados, IA para compradores y analíticas. Enterprise incluye 3 cuentas autorizadas. Cada cuenta adicional cuesta 19,99 €/mes."
+        "Básico: 150 anuncios activos y 30 con IA/mes. Pro: anuncios ilimitados, IA para compradores y analíticas. Enterprise incluye 5 cuentas autorizadas. Cada cuenta adicional cuesta 19,99 €/mes."
       ],
       [
         "¿Qué plan permite gestionar varias cuentas?",
-        "Enterprise incluye 3 cuentas autorizadas. Cada cuenta adicional cuesta 19,99 €/mes."
+        "Enterprise incluye 5 cuentas autorizadas. Cada cuenta adicional cuesta 19,99 €/mes."
       ],
       [
         "¿Está incluida la republicación automática?",
@@ -41,11 +41,11 @@ window.VinbotHelpData={
       ],
       [
         "Quines diferències hi ha entre els plans?",
-        "Bàsic: 150 anuncis actius i 30 amb IA/mes. Pro: anuncis il·limitats, IA per a compradors i analítiques. Enterprise inclou 3 comptes autoritzats. Cada compte addicional costa 19,99 €/mes."
+        "Bàsic: 150 anuncis actius i 30 amb IA/mes. Pro: anuncis il·limitats, IA per a compradors i analítiques. Enterprise inclou 5 comptes autoritzats. Cada compte addicional costa 19,99 €/mes."
       ],
       [
         "Quin pla permet diversos comptes?",
-        "Enterprise inclou 3 comptes autoritzats. Cada compte addicional costa 19,99 €/mes."
+        "Enterprise inclou 5 comptes autoritzats. Cada compte addicional costa 19,99 €/mes."
       ],
       [
         "La republicació automàtica està inclosa?",
@@ -71,11 +71,11 @@ window.VinbotHelpData={
       ],
       [
         "What is the difference between plans?",
-        "Basic: 150 active listings, 30 AI listings/month. Pro: unlimited listings, buyer AI and analytics. Enterprise includes 3 authorised accounts. Each additional account costs €19.99/month."
+        "Basic: 150 active listings, 30 AI listings/month. Pro: unlimited listings, buyer AI and analytics. Enterprise includes 5 authorised accounts. Each additional account costs €19.99/month."
       ],
       [
         "Which plan supports multiple accounts?",
-        "Enterprise includes 3 authorised accounts. Each additional account costs €19.99/month."
+        "Enterprise includes 5 authorised accounts. Each additional account costs €19.99/month."
       ],
       [
         "Is automatic relisting included?",
@@ -101,11 +101,11 @@ window.VinbotHelpData={
       ],
       [
         "Quelles différences entre les formules ?",
-        "Basique : 150 annonces actives, 30 avec IA/mois. Pro : annonces illimitées, IA acheteurs et analyses. Enterprise inclut 3 comptes autorisés. Chaque compte supplémentaire coûte 19,99 €/mois."
+        "Basique : 150 annonces actives, 30 avec IA/mois. Pro : annonces illimitées, IA acheteurs et analyses. Enterprise inclut 5 comptes autorisés. Chaque compte supplémentaire coûte 19,99 €/mois."
       ],
       [
         "Quelle formule permet plusieurs comptes ?",
-        "Enterprise inclut 3 comptes autorisés. Chaque compte supplémentaire coûte 19,99 €/mois."
+        "Enterprise inclut 5 comptes autorisés. Chaque compte supplémentaire coûte 19,99 €/mois."
       ],
       [
         "La republication automatique est-elle incluse ?",
@@ -131,11 +131,11 @@ window.VinbotHelpData={
       ],
       [
         "Wie unterscheiden sich die Tarife?",
-        "Basic: 150 Anzeigen und 30 KI-Anzeigen pro Monat. Pro: unbegrenzte Anzeigen, KI-Antworten und Analysen. Enterprise enthält 3 autorisierte Konten. Jedes weitere kostet 19,99 €/Monat."
+        "Basic: 150 Anzeigen und 30 KI-Anzeigen pro Monat. Pro: unbegrenzte Anzeigen, KI-Antworten und Analysen. Enterprise enthält 5 autorisierte Konten. Jedes weitere kostet 19,99 €/Monat."
       ],
       [
         "Welcher Tarif unterstützt mehrere Konten?",
-        "Enterprise enthält 3 autorisierte Konten. Jedes weitere kostet 19,99 €/Monat."
+        "Enterprise enthält 5 autorisierte Konten. Jedes weitere kostet 19,99 €/Monat."
       ],
       [
         "Ist die automatische Neueinstellung enthalten?",
@@ -161,11 +161,11 @@ window.VinbotHelpData={
       ],
       [
         "Quali sono le differenze tra i piani?",
-        "Basic: 150 annunci attivi e 30 annunci IA al mese. Pro: annunci illimitati, IA e analisi. Enterprise include 3 account autorizzati. Ogni account aggiuntivo costa 19,99 €/mese."
+        "Basic: 150 annunci attivi e 30 annunci IA al mese. Pro: annunci illimitati, IA e analisi. Enterprise include 5 account autorizzati. Ogni account aggiuntivo costa 19,99 €/mese."
       ],
       [
         "Quale piano supporta più account?",
-        "Enterprise include 3 account autorizzati. Ogni account aggiuntivo costa 19,99 €/mese."
+        "Enterprise include 5 account autorizzati. Ogni account aggiuntivo costa 19,99 €/mese."
       ],
       [
         "La ripubblicazione automatica è inclusa?",
@@ -191,11 +191,11 @@ window.VinbotHelpData={
       ],
       [
         "Qual é a diferença entre planos?",
-        "Basic: 150 anúncios ativos e 30 anúncios IA por mês. Pro: anúncios ilimitados, IA e análises. Enterprise inclui 3 contas autorizadas. Cada conta adicional custa 19,99 €/mês."
+        "Basic: 150 anúncios ativos e 30 anúncios IA por mês. Pro: anúncios ilimitados, IA e análises. Enterprise inclui 5 contas autorizadas. Cada conta adicional custa 19,99 €/mês."
       ],
       [
         "Qual plano permite várias contas?",
-        "Enterprise inclui 3 contas autorizadas. Cada conta adicional custa 19,99 €/mês."
+        "Enterprise inclui 5 contas autorizadas. Cada conta adicional custa 19,99 €/mês."
       ],
       [
         "A republicação automática está incluída?",
@@ -320,10 +320,10 @@ window.VinbotHelpData={
             "label": "Todo lo de Pro"
           },
           {
-            "label": "Cuentas incluidas: 3"
+            "label": "Cuentas incluidas: 5"
           },
           {
-            "label": "3 cuentas de Vinted incluidas. Cada cuenta extra: 19,99 €/mes."
+            "label": "5 cuentas de Vinted incluidas. Cada cuenta extra: 19,99 €/mes."
           },
           {
             "label": "Gestión multicuenta"
@@ -451,10 +451,10 @@ window.VinbotHelpData={
             "label": "Tot el de Pro"
           },
           {
-            "label": "Comptes inclosos: 3"
+            "label": "Comptes inclosos: 5"
           },
           {
-            "label": "3 comptes de Vinted inclosos. Cada compte extra: 19,99 €/mes."
+            "label": "5 comptes de Vinted inclosos. Cada compte extra: 19,99 €/mes."
           },
           {
             "label": "Gestió multicomptes"
@@ -582,10 +582,10 @@ window.VinbotHelpData={
             "label": "Everything in Pro"
           },
           {
-            "label": "Included accounts: 3"
+            "label": "Included accounts: 5"
           },
           {
-            "label": "3 Vinted accounts included. Each extra account: €19.99/month."
+            "label": "5 Vinted accounts included. Each extra account: €19.99/month."
           },
           {
             "label": "Multi-account management"
@@ -713,10 +713,10 @@ window.VinbotHelpData={
             "label": "Tout Pro"
           },
           {
-            "label": "Comptes inclus: 3"
+            "label": "Comptes inclus: 5"
           },
           {
-            "label": "3 comptes Vinted inclus. Chaque compte supplémentaire : 19,99 €/mois."
+            "label": "5 comptes Vinted inclus. Chaque compte supplémentaire : 19,99 €/mois."
           },
           {
             "label": "Gestion multicomptes"
@@ -844,10 +844,10 @@ window.VinbotHelpData={
             "label": "Alles aus Pro"
           },
           {
-            "label": "Enthaltene Konten: 3"
+            "label": "Enthaltene Konten: 5"
           },
           {
-            "label": "3 Vinted-Konten enthalten. Jedes weitere Konto: 19,99 €/Monat."
+            "label": "5 Vinted-Konten enthalten. Jedes weitere Konto: 19,99 €/Monat."
           },
           {
             "label": "Mehrkontenverwaltung"
@@ -975,10 +975,10 @@ window.VinbotHelpData={
             "label": "Tutto Pro"
           },
           {
-            "label": "Account inclusi: 3"
+            "label": "Account inclusi: 5"
           },
           {
-            "label": "3 account Vinted inclusi. Ogni account aggiuntivo: 19,99 €/mese."
+            "label": "5 account Vinted inclusi. Ogni account aggiuntivo: 19,99 €/mese."
           },
           {
             "label": "Gestione multi-account"
@@ -1106,10 +1106,10 @@ window.VinbotHelpData={
             "label": "Tudo do Pro"
           },
           {
-            "label": "Contas incluídas: 3"
+            "label": "Contas incluídas: 5"
           },
           {
-            "label": "3 contas Vinted incluídas. Cada conta adicional: 19,99 €/mês."
+            "label": "5 contas Vinted incluídas. Cada conta adicional: 19,99 €/mês."
           },
           {
             "label": "Gestão multicontas"
@@ -1159,7 +1159,7 @@ window.VinbotHelpData={
       "year": "/año",
       "english": "Guía en inglés",
       "trialAnswer": "Puedes probar Vinbot durante 7 días sin tarjeta y sin cargo automático al finalizar la prueba.",
-      "extra": "Enterprise incluye 3 cuentas autorizadas. Cada cuenta adicional cuesta 19,99 €/mes.",
+      "extra": "Enterprise incluye 5 cuentas autorizadas. Cada cuenta adicional cuesta 19,99 €/mes.",
       "keywords": [
         "gratis prueba trial tarjeta gratuito",
         "precio precios plan planes coste cuesta pagar tarifa suscripcion",
@@ -1251,7 +1251,7 @@ window.VinbotHelpData={
       "year": "/any",
       "english": "Guia en anglès",
       "trialAnswer": "Pots provar Vinbot durant 7 dies sense targeta i sense cobrament automàtic al final de la prova.",
-      "extra": "Enterprise inclou 3 comptes autoritzats. Cada compte addicional costa 19,99 €/mes.",
+      "extra": "Enterprise inclou 5 comptes autoritzats. Cada compte addicional costa 19,99 €/mes.",
       "keywords": [
         "gratis gratuïta prova provar targeta",
         "preu preus pla plans cost costa pagar tarifa subscripcio",
@@ -1343,7 +1343,7 @@ window.VinbotHelpData={
       "year": "/year",
       "english": "English guide",
       "trialAnswer": "Try Vinbot for 7 days without a card or an automatic charge at the end of the trial.",
-      "extra": "Enterprise includes 3 authorised accounts. Each additional account costs €19.99/month.",
+      "extra": "Enterprise includes 5 authorised accounts. Each additional account costs €19.99/month.",
       "keywords": [
         "free trial card seven",
         "price pricing plan plans cost pay subscription",
@@ -1435,7 +1435,7 @@ window.VinbotHelpData={
       "year": "/an",
       "english": "Guide en anglais",
       "trialAnswer": "Essayez Vinbot pendant 7 jours sans carte ni prélèvement automatique à la fin de l’essai.",
-      "extra": "Enterprise inclut 3 comptes autorisés. Chaque compte supplémentaire coûte 19,99 €/mois.",
+      "extra": "Enterprise inclut 5 comptes autorisés. Chaque compte supplémentaire coûte 19,99 €/mois.",
       "keywords": [
         "gratuit essai carte",
         "prix tarif tarifs formule abonnement cout payer",
@@ -1527,7 +1527,7 @@ window.VinbotHelpData={
       "year": "/Jahr",
       "english": "Anleitung auf Englisch",
       "trialAnswer": "Teste Vinbot 7 Tage ohne Karte und ohne automatische Abbuchung nach Ablauf.",
-      "extra": "Enterprise enthält 3 autorisierte Konten. Jedes weitere kostet 19,99 €/Monat.",
+      "extra": "Enterprise enthält 5 autorisierte Konten. Jedes weitere kostet 19,99 €/Monat.",
       "keywords": [
         "kostenlos test karte probe",
         "preis preise tarif tarife kosten abo zahlen",
@@ -1619,7 +1619,7 @@ window.VinbotHelpData={
       "year": "/anno",
       "english": "Guida in inglese",
       "trialAnswer": "Prova Vinbot per 7 giorni senza carta e senza addebito automatico al termine.",
-      "extra": "Enterprise include 3 account autorizzati. Ogni account aggiuntivo costa 19,99 €/mese.",
+      "extra": "Enterprise include 5 account autorizzati. Ogni account aggiuntivo costa 19,99 €/mese.",
       "keywords": [
         "gratis gratuita prova carta",
         "prezzo prezzi piano piani costo abbonamento pagare",
@@ -1711,7 +1711,7 @@ window.VinbotHelpData={
       "year": "/ano",
       "english": "Guia em inglês",
       "trialAnswer": "Experimenta a Vinbot durante 7 dias sem cartão nem cobrança automática no final.",
-      "extra": "Enterprise inclui 3 contas autorizadas. Cada conta adicional custa 19,99 €/mês.",
+      "extra": "Enterprise inclui 5 contas autorizadas. Cada conta adicional custa 19,99 €/mês.",
       "keywords": [
         "gratis gratuito teste cartao",
         "preco precos plano planos custo pagar subscricao",
@@ -1914,7 +1914,7 @@ window.VinbotHelpData={
         },
         {
           "title": "Gestión multicuenta",
-          "description": "Tres cuentas incluidas y una bandeja unificada en Enterprise.",
+          "description": "Cinco cuentas incluidas y una bandeja unificada en Enterprise.",
           "icon": "layers-3",
           "plan": "Enterprise",
           "slug": "multicuenta"
@@ -2088,7 +2088,7 @@ window.VinbotHelpData={
         },
         {
           "title": "Gestió multicomptes",
-          "description": "Tres comptes inclosos i una safata unificada a Enterprise.",
+          "description": "Cinc comptes inclosos i una safata unificada a Enterprise.",
           "icon": "layers-3",
           "plan": "Enterprise",
           "slug": "multicuenta"
@@ -2262,7 +2262,7 @@ window.VinbotHelpData={
         },
         {
           "title": "Multi-account management",
-          "description": "Three accounts included and a unified inbox with Enterprise.",
+          "description": "Five accounts included and a unified inbox with Enterprise.",
           "icon": "layers-3",
           "plan": "Enterprise",
           "slug": "multicuenta"
@@ -2436,7 +2436,7 @@ window.VinbotHelpData={
         },
         {
           "title": "Gestion multicomptes",
-          "description": "Trois comptes inclus et boîte de réception unifiée avec Enterprise.",
+          "description": "Cinq comptes inclus et boîte de réception unifiée avec Enterprise.",
           "icon": "layers-3",
           "plan": "Enterprise",
           "slug": "multicuenta"
@@ -2610,7 +2610,7 @@ window.VinbotHelpData={
         },
         {
           "title": "Mehrkontenverwaltung",
-          "description": "Three accounts included and a unified inbox with Enterprise.",
+          "description": "Five accounts included and a unified inbox with Enterprise.",
           "icon": "layers-3",
           "plan": "Enterprise",
           "slug": "multicuenta"
@@ -2784,7 +2784,7 @@ window.VinbotHelpData={
         },
         {
           "title": "Gestione multi-account",
-          "description": "Three accounts included and a unified inbox with Enterprise.",
+          "description": "Five accounts included and a unified inbox with Enterprise.",
           "icon": "layers-3",
           "plan": "Enterprise",
           "slug": "multicuenta"
@@ -2958,7 +2958,7 @@ window.VinbotHelpData={
         },
         {
           "title": "Gestão multicontas",
-          "description": "Three accounts included and a unified inbox with Enterprise.",
+          "description": "Five accounts included and a unified inbox with Enterprise.",
           "icon": "layers-3",
           "plan": "Enterprise",
           "slug": "multicuenta"
