@@ -5,7 +5,7 @@
       "guide_label": "Guía",
       "language_switch": "Cambiar idioma",
       "home_label": "Inicio",
-      "access_label": "Probar 7 días gratis",
+      "access_label": "Probar 3 días gratis",
       "mobile_cta": "Empieza con Vinbot",
       "category_heading": "Categorías",
       "category_select": "Seleccionar categoría",
@@ -30,7 +30,7 @@
       "tip_heading": "Consejo",
       "notice_heading": "Aviso",
       "cta_title": "¿Quieres verlo en tu propia operativa?",
-      "cta_button": "Probar 7 días gratis",
+      "cta_button": "Probar 3 días gratis",
       "not_found_title": "Esta guía no está disponible",
       "not_found_text": "El artículo todavía no está publicado en este idioma.",
       "error_text": "No se ha podido cargar la guía. Vuelve a intentarlo más tarde.",
@@ -45,7 +45,7 @@
       "guide_label": "Guia",
       "language_switch": "Canviar idioma",
       "home_label": "Inici",
-      "access_label": "Prova 7 dies gratis",
+      "access_label": "Prova 3 dies gratis",
       "mobile_cta": "Comença amb Vinbot",
       "category_heading": "Categories",
       "category_select": "Selecciona una categoria",
@@ -70,7 +70,7 @@
       "tip_heading": "Consell",
       "notice_heading": "Avís",
       "cta_title": "Vols veure-ho en la teva pròpia operativa?",
-      "cta_button": "Prova 7 dies gratis",
+      "cta_button": "Prova 3 dies gratis",
       "not_found_title": "Aquesta guia no està disponible",
       "not_found_text": "L’article encara no està publicat en aquest idioma.",
       "error_text": "No s’ha pogut carregar la guia. Torna-ho a provar més tard.",
@@ -85,7 +85,7 @@
       "guide_label": "Guide",
       "language_switch": "Change language",
       "home_label": "Home",
-      "access_label": "Start your 7-day free trial",
+      "access_label": "Start your 3-day free trial",
       "mobile_cta": "Get started with Vinbot",
       "category_heading": "Categories",
       "category_select": "Choose a category",
@@ -110,7 +110,7 @@
       "tip_heading": "Tip",
       "notice_heading": "Notice",
       "cta_title": "Want to see it in your own workflow?",
-      "cta_button": "Start your 7-day free trial",
+      "cta_button": "Start your 3-day free trial",
       "not_found_title": "This guide is unavailable",
       "not_found_text": "This article has not been published in this language yet.",
       "error_text": "The guide could not be loaded. Please try again later.",
@@ -125,7 +125,7 @@
       "guide_label": "Guide",
       "language_switch": "Changer de langue",
       "home_label": "Accueil",
-      "access_label": "Essayer 7 jours gratuitement",
+      "access_label": "Essayer 3 jours gratuitement",
       "mobile_cta": "Commencer avec Vinbot",
       "category_heading": "Catégories",
       "category_select": "Choisir une catégorie",
@@ -150,7 +150,7 @@
       "tip_heading": "Conseil",
       "notice_heading": "À savoir",
       "cta_title": "Envie de le voir dans votre propre activité ?",
-      "cta_button": "Essayer 7 jours gratuitement",
+      "cta_button": "Essayer 3 jours gratuitement",
       "not_found_title": "Ce guide n’est pas disponible",
       "not_found_text": "Cet article n’est pas encore publié dans cette langue.",
       "error_text": "Le guide n’a pas pu être chargé. Veuillez réessayer plus tard.",
@@ -559,7 +559,7 @@
       "locales": {
         "es": {
           "title": "Primeros pasos con Vinbot",
-          "summary": "Crea tu cuenta, activa la prueba de 7 días y prepara tu primera automatización.",
+          "summary": "Crea tu cuenta, activa la prueba de 3 días y prepara tu primera automatización.",
           "introduction": "Empieza por conectar tu operativa a Vinbot y comprobar una función antes de ampliar el uso. No necesitas contratar un plan de pago para iniciar la prueba anunciada.",
           "steps": [
             {
@@ -571,7 +571,7 @@
               }
             },
             {
-              "title": "Activa los 7 días gratuitos",
+              "title": "Activa los 3 días gratuitos",
               "body": "Inicia la prueba desde tu cuenta e introduce una tarjeta bancaria para activarla. Revisa las condiciones de la suscripción antes de confirmar."
             },
             {
@@ -598,7 +598,7 @@
         },
         "ca": {
           "title": "Primers passos amb Vinbot",
-          "summary": "Crea el compte, activa la prova de 7 dies i prepara la primera automatització.",
+          "summary": "Crea el compte, activa la prova de 3 dies i prepara la primera automatització.",
           "introduction": "Comença connectant l’operativa a Vinbot i comprovant una funció abans d’ampliar l’ús. No cal contractar un pla de pagament per iniciar la prova anunciada.",
           "steps": [
             {
@@ -610,7 +610,7 @@
               }
             },
             {
-              "title": "Activa els 7 dies gratuïts",
+              "title": "Activa els 3 dies gratuïts",
               "body": "Inicia la prova des del compte i introdueix una targeta bancària per activar-la. Revisa les condicions de la subscripció abans de confirmar."
             },
             {
@@ -637,7 +637,7 @@
         },
         "en": {
           "title": "Getting started with Vinbot",
-          "summary": "Create your account, start the 7-day trial and set up your first automation.",
+          "summary": "Create your account, start the 3-day trial and set up your first automation.",
           "introduction": "Connect your workflow to Vinbot and check one feature before expanding your usage. You do not need a paid plan to start the advertised trial.",
           "steps": [
             {
@@ -649,7 +649,7 @@
               }
             },
             {
-              "title": "Start your free 7 days",
+              "title": "Start your free 3 days",
               "body": "Start the trial from your account and enter a payment card to activate it. Review the subscription terms before confirming."
             },
             {
@@ -676,7 +676,7 @@
         },
         "fr": {
           "title": "Premiers pas avec Vinbot",
-          "summary": "Créez votre compte, activez l’essai de 7 jours et préparez votre première automatisation.",
+          "summary": "Créez votre compte, activez l’essai de 3 jours et préparez votre première automatisation.",
           "introduction": "Connectez votre activité à Vinbot et vérifiez une fonction avant d’élargir l’utilisation. Aucune formule payante n’est nécessaire pour commencer l’essai annoncé.",
           "steps": [
             {
@@ -688,7 +688,7 @@
               }
             },
             {
-              "title": "Activez les 7 jours gratuits",
+              "title": "Activez les 3 jours gratuits",
               "body": "Démarrez l’essai depuis votre compte et saisissez une carte bancaire pour l’activer. Vérifiez les conditions de l’abonnement avant de confirmer."
             },
             {
@@ -1892,7 +1892,7 @@
           "steps": [
             {
               "title": "Preparar",
-              "body": "La prueba anunciada dura siete días y requiere una tarjeta bancaria para activarla. Consulta los planes en la web: Básico, Pro y Enterprise tienen límites y funciones diferentes."
+              "body": "La prueba anunciada dura tres días y requiere una tarjeta bancaria para activarla. Consulta los planes en la web: Básico, Pro y Enterprise tienen límites y funciones diferentes."
             },
             {
               "title": "Configurar o revisar",
@@ -1914,7 +1914,7 @@
           "steps": [
             {
               "title": "Preparar",
-              "body": "La prova anunciada dura set dies i requereix una targeta bancària per activar-la. Consulta Bàsic, Pro i Enterprise: tenen límits i funcions diferents."
+              "body": "La prova anunciada dura tres dies i requereix una targeta bancària per activar-la. Consulta Bàsic, Pro i Enterprise: tenen límits i funcions diferents."
             },
             {
               "title": "Configurar o revisar",
@@ -1936,7 +1936,7 @@
           "steps": [
             {
               "title": "Prepare",
-              "body": "The advertised trial lasts seven days and requires a payment card for activation. Check Basic, Pro and Enterprise on the website; features and limits differ."
+              "body": "The advertised trial lasts three days and requires a payment card for activation. Check Basic, Pro and Enterprise on the website; features and limits differ."
             },
             {
               "title": "Configure or review",
@@ -1958,7 +1958,7 @@
           "steps": [
             {
               "title": "Préparer",
-              "body": "L’essai annoncé dure sept jours et nécessite une carte bancaire pour être activé. Consultez Basic, Pro et Enterprise : fonctions et limites diffèrent."
+              "body": "L’essai annoncé dure trois jours et nécessite une carte bancaire pour être activé. Consultez Basic, Pro et Enterprise : fonctions et limites diffèrent."
             },
             {
               "title": "Configurer ou vérifier",

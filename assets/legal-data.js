@@ -16,7 +16,7 @@ window.VinbotLegalData={
       ],
       "terms": [
         "Condiciones de uso y contratación",
-        "Prueba gratuita de siete días; para activarla es necesario introducir una tarjeta bancaria. Consulta las condiciones de la suscripción antes de confirmar. Las suscripciones de pago se renuevan automáticamente; puedes cancelar la renovación desde tu cuenta. Como regla comercial no se ofrecen devoluciones proporcionales por periodos iniciados, sin perjuicio de los derechos legales de desistimiento y reembolso.",
+        "Prueba gratuita de tres días; para activarla es necesario introducir una tarjeta bancaria. Consulta las condiciones de la suscripción antes de confirmar. Las suscripciones de pago se renuevan automáticamente; puedes cancelar la renovación desde tu cuenta. Como regla comercial no se ofrecen devoluciones proporcionales por periodos iniciados, sin perjuicio de los derechos legales de desistimiento y reembolso.",
         "La web es informativa. Los planes se contratan en la aplicación; deben mostrarse allí el precio total, impuestos, periodicidad, renovación, cancelación, prueba, reembolsos y derecho de desistimiento aplicable antes del pago.",
         "Las automatizaciones dependen de reglas definidas por el usuario y de servicios externos. No se garantiza un volumen de ventas ni ausencia de restricciones de Vinted. Respeta las condiciones de las plataformas y los derechos de terceros. Los derechos imperativos de consumidores no se limitan.",
         "Pendiente de verificar: flujo de contratación, condiciones de servicio, cancelación, desistimiento, soporte, responsabilidades, jurisdicción y tratamiento de incidencias."
@@ -54,7 +54,7 @@ window.VinbotLegalData={
       ],
       "terms": [
         "Condicions d’ús i contractació",
-        "Prova gratuïta de set dies; per activar-la cal introduir una targeta bancària. Consulta les condicions de la subscripció abans de confirmar. Les subscripcions de pagament es renoven automàticament; pots cancel·lar la renovació des del compte. Com a regla comercial no s'ofereixen devolucions proporcionals de períodes iniciats, sens perjudici dels drets legals de desistiment i reemborsament.",
+        "Prova gratuïta de tres dies; per activar-la cal introduir una targeta bancària. Consulta les condicions de la subscripció abans de confirmar. Les subscripcions de pagament es renoven automàticament; pots cancel·lar la renovació des del compte. Com a regla comercial no s'ofereixen devolucions proporcionals de períodes iniciats, sens perjudici dels drets legals de desistiment i reemborsament.",
         "La contractació es fa a l’aplicació i ha d’informar del preu total, impostos, periodicitat, renovació, cancel·lació, prova, reemborsaments i desistiment aplicable abans del pagament.",
         "Les automatitzacions depenen de les regles i de serveis externs. No es garanteixen vendes ni absència de restriccions. Respecta les condicions de Vinted i els drets de tercers. Es preserven els drets imperatius dels consumidors.",
         "Pendent de validar el procés contractual, suport, responsabilitats i jurisdicció."
@@ -91,7 +91,7 @@ window.VinbotLegalData={
       ],
       "terms": [
         "Terms of use and subscriptions",
-        "Seven-day free trial; a payment card is required to activate it. Review the subscription terms before confirming. Paid subscriptions renew automatically; you can cancel renewal from your account. As a commercial rule, partial refunds for periods already started are not offered, without prejudice to statutory withdrawal and refund rights.",
+        "Three-day free trial; a payment card is required to activate it. Review the subscription terms before confirming. Paid subscriptions renew automatically; you can cancel renewal from your account. As a commercial rule, partial refunds for periods already started are not offered, without prejudice to statutory withdrawal and refund rights.",
         "Subscriptions are purchased in the app, where total price, taxes, billing, renewal, cancellation, trial, refunds and applicable withdrawal rights must be disclosed before payment.",
         "Automation depends on your rules and external services. Sales and freedom from platform restrictions are not guaranteed. Respect third-party terms and rights; mandatory consumer rights are preserved.",
         "Contract flow, support, liability and jurisdiction require review."
@@ -128,7 +128,7 @@ window.VinbotLegalData={
       ],
       "terms": [
         "Conditions d’utilisation et d’abonnement",
-        "Essai gratuit de sept jours ; une carte bancaire est nécessaire pour l’activer. Consultez les conditions de l’abonnement avant de confirmer. Les abonnements payants se renouvellent automatiquement ; vous pouvez annuler le renouvellement depuis votre compte. Les périodes entamées ne sont en principe pas remboursées au prorata, sans préjudice des droits légaux de rétractation et de remboursement.",
+        "Essai gratuit de trois jours ; une carte bancaire est nécessaire pour l’activer. Consultez les conditions de l’abonnement avant de confirmer. Les abonnements payants se renouvellent automatiquement ; vous pouvez annuler le renouvellement depuis votre compte. Les périodes entamées ne sont en principe pas remboursées au prorata, sans préjudice des droits légaux de rétractation et de remboursement.",
         "La souscription a lieu dans l’application, qui doit présenter le prix total, taxes, facturation, renouvellement, annulation, essai, remboursements et droit de rétractation applicable avant paiement.",
         "L’automatisation dépend de vos règles et de services externes. Les ventes et l’absence de restrictions ne sont pas garanties. Respectez les droits et conditions des tiers ; les droits impératifs des consommateurs sont préservés.",
         "Vérifier le parcours contractuel, l’assistance, la responsabilité et la juridiction."

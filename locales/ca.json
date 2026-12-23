@@ -28,7 +28,7 @@
     "eyebrow": "AUTOMATITZACIÓ PER A VENEDORS ACTIUS A VINTED",
     "title": "El teu negoci de Vinted, al següent nivell.",
     "description": "Automatitza negociacions, crea anuncis amb IA, organitza els enviaments i controla l’activitat des d’una sola plataforma.",
-    "primary_label": "Prova 7 dies gratis",
+    "primary_label": "Prova 3 dies gratis",
     "secondary_label": "Explorar funcions",
     "primary_url": "https://start.vinbot.app/",
     "secondary_url": "#guias",
@@ -252,7 +252,7 @@
         "Completa Sobre el teu negoci si vols que la IA utilitzi aquesta informació a les descripcions i paraules clau; revisa i ajusta l’esborrany abans de publicar-lo."
       ],
       "closing": "Substitueix les dades d’exemple per les de la teva botiga o deixa buits els camps opcionals. Comprova sempre el text generat abans de publicar.",
-      "cta": "Prova 7 dies gratis",
+      "cta": "Prova 3 dies gratis",
       "image": "/assets/Esborranys%20IA.png",
       "image_alt": "Esborranys amb IA per preparar publicacions",
       "side": "left"
@@ -269,7 +269,7 @@
         "Cerca o filtra els productes i marca els que vulguis renovar; Seleccionar tots i Cap afecten la selecció d’articles."
       ],
       "closing": "Només es renoven els articles marcats i dels comptes activats. El límit diari s’aplica per compte; tria una freqüència i un límit prudents.",
-      "cta": "Prova 7 dies gratis",
+      "cta": "Prova 3 dies gratis",
       "image": "/assets/AUTORENOVACI%C3%93%20IA.png",
       "image_alt": "Eina de renovació d’articles",
       "side": "right"
@@ -289,7 +289,7 @@
         "Configura el missatge automàtic que s'envia quan un comprador et comparteix un producte."
       ],
       "closing": "Agraeix la compra i configura missatges d’enviament i lliurament.",
-      "cta": "Prova 7 dies gratis",
+      "cta": "Prova 3 dies gratis",
       "image": "/assets/RESPOSTA MG IA.png",
       "image_alt": "Configuració de missatges automàtics de Vinbot",
       "side": "left"
@@ -301,7 +301,7 @@
       "text": "Envia missatges o ofertes a interessats, inclosa una proposta per diversos articles.",
       "points": [],
       "closing": "Pro i Enterprise",
-      "cta": "Prova 7 dies gratis",
+      "cta": "Prova 3 dies gratis",
       "image": "/assets/RESPOSTA%20MG%20IA.png",
       "image_alt": "Ofertes a favorits",
       "side": "left"
@@ -318,7 +318,7 @@
         "Revisa els canvis en l’activitat de les converses i negociacions noves."
       ],
       "closing": "Els canvis de configuració s’apliquen immediatament a les converses i negociacions noves.",
-      "cta": "Prova 7 dies gratis",
+      "cta": "Prova 3 dies gratis",
       "image": "/assets/BOT%20NEGOCIADOR%20IA.png",
       "image_alt": "Bot negociador de Vinbot",
       "side": "right"
@@ -335,7 +335,7 @@
         "Activa Enviar un missatge amb cada oferta només si vols que el bot també escrigui al comprador quan envia una oferta."
       ],
       "closing": "Defineix primer els límits: quan configures un màxim percentual i un altre en euros, s’aplica el més restrictiu. Els canvis afecten les negociacions noves.",
-      "cta": "Prova 7 dies gratis",
+      "cta": "Prova 3 dies gratis",
       "image": "/assets/NEGOCIACI%C3%93%20IA.png",
       "image_alt": "Estratègia de negociació a Vinbot",
       "side": "left"
@@ -352,7 +352,7 @@
         "Utilitza l'editor de lots per registrar i modificar les compres i revisar-ne la rendibilitat."
       ],
       "closing": "La captura conté articles de demostració. Al teu compte, revisa les dades i el compte de l’article abans de sincronitzar o republicar.",
-      "cta": "Prova 7 dies gratis",
+      "cta": "Prova 3 dies gratis",
       "image": "/assets/inventario-vinbot-demo-ca.png",
       "image_alt": "Inventari de Vinbot en una vista clara i ordenada",
       "side": "left"

@@ -3,10 +3,10 @@
   'use strict';
   const lang = ['es','ca','en','fr'].includes(document.documentElement.lang) ? document.documentElement.lang : 'es';
   const labels = {
-    es:{features:'Funcionalidades',start:'Primeros pasos',all:'Ver todas las guías',trial:'Probar 7 días gratis',note:'Vídeo en español',guides:'Guías de Vinbot'},
-    ca:{features:'Funcionalitats',start:'Primers passos',all:'Veure totes les guies',trial:'Prova 7 dies gratis',note:'Vídeo en castellà',guides:'Guies de Vinbot'},
-    en:{features:'Features',start:'Getting started',all:'Browse all guides',trial:'Try 7 days free',note:'Video in Spanish',guides:'Vinbot guides'},
-    fr:{features:'Fonctionnalités',start:'Premiers pas',all:'Voir tous les guides',trial:'Essayer 7 jours gratuitement',note:'Vidéo en espagnol',guides:'Guides Vinbot'}
+    es:{features:'Funcionalidades',start:'Primeros pasos',all:'Ver todas las guías',trial:'Probar 3 días gratis',note:'Vídeo en español',guides:'Guías de Vinbot'},
+    ca:{features:'Funcionalitats',start:'Primers passos',all:'Veure totes les guies',trial:'Prova 3 dies gratis',note:'Vídeo en castellà',guides:'Guies de Vinbot'},
+    en:{features:'Features',start:'Getting started',all:'Browse all guides',trial:'Try 3 days free',note:'Video in Spanish',guides:'Vinbot guides'},
+    fr:{features:'Fonctionnalités',start:'Premiers pas',all:'Voir tous les guides',trial:'Essayer 3 jours gratuitement',note:'Vidéo en espagnol',guides:'Guides Vinbot'}
   }[lang];
   const groups=['ventas-automatizacion','anuncios-inventario','chats-envios','gestion-negocio','control-privacidad'];
   const element=(tag,cls,txt)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(txt)e.textContent=txt;return e;};

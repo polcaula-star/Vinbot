@@ -28,7 +28,7 @@
     "eyebrow": "AUTOMATISATION POUR LES VENDEURS ACTIFS VINTED",
     "title": "Faites passer votre activité Vinted au niveau supérieur.",
     "description": "Automatisez vos négociations, créez des annonces avec l’IA, organisez vos envois et gérez votre activité au même endroit.",
-    "primary_label": "Essayer 7 jours gratuitement",
+    "primary_label": "Essayer 3 jours gratuitement",
     "secondary_label": "Explorer les fonctionnalités",
     "primary_url": "https://start.vinbot.app/",
     "secondary_url": "#guias",
@@ -252,7 +252,7 @@
         "Renseignez À propos de votre activité si vous souhaitez que l’IA utilise ces informations dans les descriptions et mots-clés ; vérifiez et modifiez le brouillon avant publication."
       ],
       "closing": "Remplacez les exemples par les informations de votre boutique ou laissez les champs facultatifs vides. Vérifiez toujours le texte généré avant publication.",
-      "cta": "Essayer 7 jours gratuitement",
+      "cta": "Essayer 3 jours gratuitement",
       "image": "/assets/BROUILLONS%20IA.png",
       "image_alt": "Brouillons IA pour préparer des annonces",
       "side": "left"
@@ -269,7 +269,7 @@
         "Recherchez ou filtrez les produits et sélectionnez ceux à renouveler ; Tout sélectionner et Aucun s’appliquent à la sélection des articles."
       ],
       "closing": "Seuls les articles sélectionnés des comptes activés sont renouvelés. La limite quotidienne s’applique par compte ; choisissez une fréquence et une limite prudentes.",
-      "cta": "Essayer 7 jours gratuitement",
+      "cta": "Essayer 3 jours gratuitement",
       "image": "/assets/RENOUVELLEMENT%20IA.png",
       "image_alt": "Renouvellement d’articles dans Vinbot",
       "side": "right"
@@ -289,7 +289,7 @@
         "Configurez le message automatique envoyé lorsqu'un acheteur partage un produit avec vous."
       ],
       "closing": "Remerciez l’acheteur et configurez les messages d’envoi et de livraison.",
-      "cta": "Essayer 7 jours gratuitement",
+      "cta": "Essayer 3 jours gratuitement",
       "image": "/assets/RESPOSTA MG IA.png",
       "image_alt": "Paramètres des messages automatiques Vinbot",
       "side": "left"
@@ -301,7 +301,7 @@
       "text": "Envoie des messages ou offres aux acheteurs intéressés, y compris des offres groupées.",
       "points": [],
       "closing": "Pro et Enterprise",
-      "cta": "Essayer 7 jours gratuitement",
+      "cta": "Essayer 3 jours gratuitement",
       "image": "/assets/LIKES%20FR%20IA.png",
       "image_alt": "Offres aux favoris",
       "side": "left"
@@ -318,7 +318,7 @@
         "Consultez l’activité des nouvelles conversations et négociations."
       ],
       "closing": "Les changements de configuration s’appliquent immédiatement aux nouvelles conversations et négociations.",
-      "cta": "Essayer 7 jours gratuitement",
+      "cta": "Essayer 3 jours gratuitement",
       "image": "/assets/BOT%20NEGOCIATEUR%20IA.png",
       "image_alt": "Bot négociateur Vinbot",
       "side": "right"
@@ -335,7 +335,7 @@
         "Activez Envoyer un message avec chaque offre uniquement si vous souhaitez que le bot écrive aussi à l’acheteur lors de l’envoi d’une offre."
       ],
       "closing": "Définissez d’abord les limites : si vous configurez un maximum en pourcentage et en euros, la limite la plus stricte s’applique. Les changements concernent les nouvelles négociations.",
-      "cta": "Essayer 7 jours gratuitement",
+      "cta": "Essayer 3 jours gratuitement",
       "image": "/assets/STRATEGIE%20FR%20IA.png",
       "image_alt": "Stratégie de négociation dans Vinbot",
       "side": "left"
@@ -352,7 +352,7 @@
         "Utilisez l'éditeur de lots pour enregistrer, modifier et analyser la rentabilité de vos achats."
       ],
       "closing": "La capture contient des articles de démonstration. Dans votre compte, vérifiez les informations et le compte de l’article avant de synchroniser ou republier.",
-      "cta": "Essayer 7 jours gratuitement",
+      "cta": "Essayer 3 jours gratuitement",
       "image": "/assets/inventario-vinbot-demo-fr.png",
       "image_alt": "Vue d’inventaire Vinbot claire et organisée",
       "side": "left"

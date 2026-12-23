@@ -7,7 +7,7 @@ window.VinbotHelpData={
       ],
       [
         "¿Qué incluye la prueba gratuita?",
-        "Puedes probar Vinbot durante 7 días. Para activar la prueba necesitas introducir una tarjeta bancaria. Consulta las condiciones de la suscripción antes de confirmarla."
+        "Puedes probar Vinbot durante 3 días. Para activar la prueba necesitas introducir una tarjeta bancaria. Puedes cancelar la suscripción después de la prueba; consulta sus condiciones antes de confirmarla."
       ],
       [
         "¿Qué diferencias hay entre los planes?",
@@ -37,7 +37,7 @@ window.VinbotHelpData={
       ],
       [
         "Què inclou la prova gratuïta?",
-        "Pots provar Vinbot durant 7 dies. Per activar la prova cal introduir una targeta bancària. Consulta les condicions de la subscripció abans de confirmar-la."
+        "Pots provar Vinbot durant 3 dies. Per activar la prova cal introduir una targeta bancària. Pots cancel·lar la subscripció després de la prova; consulta’n les condicions abans de confirmar-la."
       ],
       [
         "Quines diferències hi ha entre els plans?",
@@ -67,7 +67,7 @@ window.VinbotHelpData={
       ],
       [
         "What does the free trial include?",
-        "Try Vinbot for 7 days. A payment card is required to activate the trial. Review the subscription terms before confirming."
+        "Try Vinbot for 3 days. A payment card is required to activate the trial. You can cancel your subscription after the trial; review the terms before confirming."
       ],
       [
         "What is the difference between plans?",
@@ -97,7 +97,7 @@ window.VinbotHelpData={
       ],
       [
         "Que comprend l’essai gratuit ?",
-        "Essayez Vinbot pendant 7 jours. Une carte bancaire est nécessaire pour activer l’essai. Consultez les conditions de l’abonnement avant de confirmer."
+        "Essayez Vinbot pendant 3 jours. Une carte bancaire est nécessaire pour activer l’essai. Vous pouvez résilier l’abonnement après l’essai ; consultez les conditions avant de confirmer."
       ],
       [
         "Quelles différences entre les formules ?",
@@ -127,7 +127,7 @@ window.VinbotHelpData={
       ],
       [
         "Was beinhaltet der kostenlose Test?",
-        "Teste Vinbot 7 Tage. Zum Aktivieren des Testzeitraums ist eine Zahlungskarte erforderlich. Prüfe vor der Bestätigung die Abo-Bedingungen."
+        "Teste Vinbot 3 Tage. Zum Aktivieren des Testzeitraums ist eine Zahlungskarte erforderlich. Du kannst dein Abonnement nach dem Test kündigen; prüfe vor der Bestätigung die Bedingungen."
       ],
       [
         "Wie unterscheiden sich die Tarife?",
@@ -157,7 +157,7 @@ window.VinbotHelpData={
       ],
       [
         "Cosa include la prova gratuita?",
-        "Prova Vinbot per 7 giorni. Per attivare la prova è necessaria una carta di pagamento. Consulta le condizioni dell’abbonamento prima di confermare."
+        "Prova Vinbot per 3 giorni. Per attivare la prova è necessaria una carta di pagamento. Puoi annullare l’abbonamento dopo la prova; consulta le condizioni prima di confermare."
       ],
       [
         "Quali sono le differenze tra i piani?",
@@ -187,7 +187,7 @@ window.VinbotHelpData={
       ],
       [
         "O que inclui a prova gratuita?",
-        "Experimenta a Vinbot durante 7 dias. Para ativar o período de teste é necessário um cartão de pagamento. Consulta as condições da subscrição antes de confirmar."
+        "Experimenta a Vinbot durante 3 dias. Para ativar o período de teste é necessário um cartão de pagamento. Podes cancelar a subscrição após o período de teste; consulta as condições antes de confirmar."
       ],
       [
         "Qual é a diferença entre planos?",
@@ -1150,7 +1150,7 @@ window.VinbotHelpData={
       "guide": "Ver guía",
       "library": "Todas las guías",
       "choose": "Encontrar mi plan",
-      "go": "Probar 7 días gratis",
+      "go": "Probar 3 días gratis",
       "more": "Ver programa de afiliados",
       "fallback": "No he encontrado una respuesta suficientemente clara. Puedes consultar las guías o escribir al equipo de Vinbot.",
       "privacy": "No introduzcas datos personales, contraseñas ni códigos. La búsqueda funciona en tu navegador.",
@@ -1158,7 +1158,7 @@ window.VinbotHelpData={
       "month": "/mes",
       "year": "/año",
       "english": "Guía en inglés",
-      "trialAnswer": "Puedes probar Vinbot durante 7 días. Para activar la prueba necesitas introducir una tarjeta bancaria. Consulta las condiciones de la suscripción antes de confirmarla.",
+      "trialAnswer": "Puedes probar Vinbot durante 3 días. Para activar la prueba necesitas introducir una tarjeta bancaria. Puedes cancelar la suscripción después de la prueba; consulta sus condiciones antes de confirmarla.",
       "extra": "Enterprise incluye 5 cuentas autorizadas. Cada cuenta adicional cuesta 19,99 €/mes.",
       "keywords": [
         "gratis prueba trial tarjeta gratuito",
@@ -1242,7 +1242,7 @@ window.VinbotHelpData={
       "guide": "Veure guia",
       "library": "Totes les guies",
       "choose": "Trobar el meu pla",
-      "go": "Prova 7 dies gratis",
+      "go": "Prova 3 dies gratis",
       "more": "Veure el programa d’afiliats",
       "fallback": "No he trobat una resposta prou clara. Pots consultar les guies o escriure a l’equip de Vinbot.",
       "privacy": "No introdueixis dades personals, contrasenyes ni codis. La cerca funciona al teu navegador.",
@@ -1250,7 +1250,7 @@ window.VinbotHelpData={
       "month": "/mes",
       "year": "/any",
       "english": "Guia en anglès",
-      "trialAnswer": "Pots provar Vinbot durant 7 dies. Per activar la prova cal introduir una targeta bancària. Consulta les condicions de la subscripció abans de confirmar-la.",
+      "trialAnswer": "Pots provar Vinbot durant 3 dies. Per activar la prova cal introduir una targeta bancària. Pots cancel·lar la subscripció després de la prova; consulta’n les condicions abans de confirmar-la.",
       "extra": "Enterprise inclou 5 comptes autoritzats. Cada compte addicional costa 19,99 €/mes.",
       "keywords": [
         "gratis gratuïta prova provar targeta",
@@ -1334,7 +1334,7 @@ window.VinbotHelpData={
       "guide": "Read guide",
       "library": "All guides",
       "choose": "Find my plan",
-      "go": "Try 7 days free",
+      "go": "Try 3 days free",
       "more": "View affiliate program",
       "fallback": "I couldn't find a sufficiently clear answer. Browse the guides or contact the Vinbot team.",
       "privacy": "Do not enter personal details, passwords or codes. Search runs in your browser.",
@@ -1342,7 +1342,7 @@ window.VinbotHelpData={
       "month": "/month",
       "year": "/year",
       "english": "English guide",
-      "trialAnswer": "Try Vinbot for 7 days. A payment card is required to activate the trial. Review the subscription terms before confirming.",
+      "trialAnswer": "Try Vinbot for 3 days. A payment card is required to activate the trial. You can cancel your subscription after the trial; review the terms before confirming.",
       "extra": "Enterprise includes 5 authorised accounts. Each additional account costs €19.99/month.",
       "keywords": [
         "free trial card seven",
@@ -1426,7 +1426,7 @@ window.VinbotHelpData={
       "guide": "Lire le guide",
       "library": "Tous les guides",
       "choose": "Trouver ma formule",
-      "go": "Essayer 7 jours gratuitement",
+      "go": "Essayer 3 jours gratuitement",
       "more": "Voir le programme d’affiliation",
       "fallback": "Je n’ai pas trouvé de réponse suffisamment claire. Consultez les guides ou contactez l’équipe Vinbot.",
       "privacy": "Ne saisissez pas de données personnelles, mots de passe ni codes. La recherche se fait dans votre navigateur.",
@@ -1434,7 +1434,7 @@ window.VinbotHelpData={
       "month": "/mois",
       "year": "/an",
       "english": "Guide en anglais",
-      "trialAnswer": "Essayez Vinbot pendant 7 jours. Une carte bancaire est nécessaire pour activer l’essai. Consultez les conditions de l’abonnement avant de confirmer.",
+      "trialAnswer": "Essayez Vinbot pendant 3 jours. Une carte bancaire est nécessaire pour activer l’essai. Vous pouvez résilier l’abonnement après l’essai ; consultez les conditions avant de confirmer.",
       "extra": "Enterprise inclut 5 comptes autorisés. Chaque compte supplémentaire coûte 19,99 €/mois.",
       "keywords": [
         "gratuit essai carte",
@@ -1518,7 +1518,7 @@ window.VinbotHelpData={
       "guide": "Anleitung lesen",
       "library": "Alle Anleitungen (EN)",
       "choose": "Tarif finden",
-      "go": "7 Tage kostenlos testen",
+      "go": "3 Tage kostenlos testen",
       "more": "Partnerprogramm ansehen",
       "fallback": "Ich habe keine ausreichend klare Antwort gefunden. Lies die Anleitungen oder kontaktiere das Vinbot-Team.",
       "privacy": "Keine persönlichen Daten, Passwörter oder Codes eingeben. Die Suche läuft in deinem Browser.",
@@ -1526,7 +1526,7 @@ window.VinbotHelpData={
       "month": "/Monat",
       "year": "/Jahr",
       "english": "Anleitung auf Englisch",
-      "trialAnswer": "Teste Vinbot 7 Tage. Zum Aktivieren des Testzeitraums ist eine Zahlungskarte erforderlich. Prüfe vor der Bestätigung die Abo-Bedingungen.",
+      "trialAnswer": "Teste Vinbot 3 Tage. Zum Aktivieren des Testzeitraums ist eine Zahlungskarte erforderlich. Du kannst dein Abonnement nach dem Test kündigen; prüfe vor der Bestätigung die Bedingungen.",
       "extra": "Enterprise enthält 5 autorisierte Konten. Jedes weitere kostet 19,99 €/Monat.",
       "keywords": [
         "kostenlos test karte probe",
@@ -1610,7 +1610,7 @@ window.VinbotHelpData={
       "guide": "Leggi la guida",
       "library": "Tutte le guide (EN)",
       "choose": "Trova il mio piano",
-      "go": "Prova gratis 7 giorni",
+      "go": "Prova gratis 3 giorni",
       "more": "Vedi programma affiliati",
       "fallback": "Non ho trovato una risposta abbastanza chiara. Consulta le guide o contatta il team Vinbot.",
       "privacy": "Non inserire dati personali, password o codici. La ricerca avviene nel browser.",
@@ -1618,7 +1618,7 @@ window.VinbotHelpData={
       "month": "/mese",
       "year": "/anno",
       "english": "Guida in inglese",
-      "trialAnswer": "Prova Vinbot per 7 giorni. Per attivare la prova è necessaria una carta di pagamento. Consulta le condizioni dell’abbonamento prima di confermare.",
+      "trialAnswer": "Prova Vinbot per 3 giorni. Per attivare la prova è necessaria una carta di pagamento. Puoi annullare l’abbonamento dopo la prova; consulta le condizioni prima di confermare.",
       "extra": "Enterprise include 5 account autorizzati. Ogni account aggiuntivo costa 19,99 €/mese.",
       "keywords": [
         "gratis gratuita prova carta",
@@ -1702,7 +1702,7 @@ window.VinbotHelpData={
       "guide": "Ler guia",
       "library": "Todos os guias (EN)",
       "choose": "Encontrar o meu plano",
-      "go": "Experimentar 7 dias grátis",
+      "go": "Experimentar 3 dias grátis",
       "more": "Ver programa de afiliados",
       "fallback": "Não encontrei uma resposta suficientemente clara. Consulta os guias ou contacta a equipa Vinbot.",
       "privacy": "Não introduzas dados pessoais, palavras-passe nem códigos. A pesquisa funciona no navegador.",
@@ -1710,7 +1710,7 @@ window.VinbotHelpData={
       "month": "/mês",
       "year": "/ano",
       "english": "Guia em inglês",
-      "trialAnswer": "Experimenta a Vinbot durante 7 dias. Para ativar o período de teste é necessário um cartão de pagamento. Consulta as condições da subscrição antes de confirmar.",
+      "trialAnswer": "Experimenta a Vinbot durante 3 dias. Para ativar o período de teste é necessário um cartão de pagamento. Podes cancelar a subscrição após o período de teste; consulta as condições antes de confirmar.",
       "extra": "Enterprise inclui 5 contas autorizadas. Cada conta adicional custa 19,99 €/mês.",
       "keywords": [
         "gratis gratuito teste cartao",
