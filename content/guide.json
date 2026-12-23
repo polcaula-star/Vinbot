@@ -572,7 +572,7 @@
             },
             {
               "title": "Activa los 7 días gratuitos",
-              "body": "Inicia la prueba desde tu cuenta. No necesitas introducir una tarjeta y no se realiza un cargo automático al finalizar la prueba."
+              "body": "Inicia la prueba desde tu cuenta e introduce una tarjeta bancaria para activarla. Revisa las condiciones de la suscripción antes de confirmar."
             },
             {
               "title": "Conecta tu cuenta de Vinted",
@@ -611,7 +611,7 @@
             },
             {
               "title": "Activa els 7 dies gratuïts",
-              "body": "Inicia la prova des del compte. No cal introduir cap targeta i no es fa cap càrrec automàtic al final."
+              "body": "Inicia la prova des del compte i introdueix una targeta bancària per activar-la. Revisa les condicions de la subscripció abans de confirmar."
             },
             {
               "title": "Connecta el compte de Vinted",
@@ -650,7 +650,7 @@
             },
             {
               "title": "Start your free 7 days",
-              "body": "Start the trial from your account. No card is required and there is no automatic charge at the end of the trial."
+              "body": "Start the trial from your account and enter a payment card to activate it. Review the subscription terms before confirming."
             },
             {
               "title": "Connect your Vinted account",
@@ -689,7 +689,7 @@
             },
             {
               "title": "Activez les 7 jours gratuits",
-              "body": "Démarrez l’essai depuis votre compte. Aucune carte n’est requise et aucun prélèvement automatique n’a lieu à la fin de l’essai."
+              "body": "Démarrez l’essai depuis votre compte et saisissez une carte bancaire pour l’activer. Vérifiez les conditions de l’abonnement avant de confirmer."
             },
             {
               "title": "Connectez votre compte Vinted",
@@ -1892,7 +1892,7 @@
           "steps": [
             {
               "title": "Preparar",
-              "body": "La prueba anunciada dura siete días sin tarjeta. Consulta los planes en la web: Básico, Pro y Enterprise tienen límites y funciones diferentes."
+              "body": "La prueba anunciada dura siete días y requiere una tarjeta bancaria para activarla. Consulta los planes en la web: Básico, Pro y Enterprise tienen límites y funciones diferentes."
             },
             {
               "title": "Configurar o revisar",
@@ -1914,7 +1914,7 @@
           "steps": [
             {
               "title": "Preparar",
-              "body": "La prova anunciada dura set dies sense targeta. Consulta Bàsic, Pro i Enterprise: tenen límits i funcions diferents."
+              "body": "La prova anunciada dura set dies i requereix una targeta bancària per activar-la. Consulta Bàsic, Pro i Enterprise: tenen límits i funcions diferents."
             },
             {
               "title": "Configurar o revisar",
@@ -1936,7 +1936,7 @@
           "steps": [
             {
               "title": "Prepare",
-              "body": "The advertised trial lasts seven days without a card. Check Basic, Pro and Enterprise on the website; features and limits differ."
+              "body": "The advertised trial lasts seven days and requires a payment card for activation. Check Basic, Pro and Enterprise on the website; features and limits differ."
             },
             {
               "title": "Configure or review",
@@ -1958,7 +1958,7 @@
           "steps": [
             {
               "title": "Préparer",
-              "body": "L’essai annoncé dure sept jours sans carte. Consultez Basic, Pro et Enterprise : fonctions et limites diffèrent."
+              "body": "L’essai annoncé dure sept jours et nécessite une carte bancaire pour être activé. Consultez Basic, Pro et Enterprise : fonctions et limites diffèrent."
             },
             {
               "title": "Configurer ou vérifier",
