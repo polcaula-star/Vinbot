@@ -67,7 +67,7 @@ Vuelve a desplegar Pages. Comprueba en una ventana privada que `/admin` pide aut
 
 En `admin/config.yml`, reemplaza `TU_USUARIO_GITHUB` en `repo: TU_USUARIO_GITHUB/Vinbot`. Conserva `branch: main`, `base_url: https://vinbot.app` y `auth_endpoint: api/auth` si usas ese dominio.
 
-Cuando DNS, Pages, Access y OAuth estén configurados, abre <https://vinbot.app/admin>. Inicia sesión primero en Cloudflare Access con GitHub y después en Decap con la cuenta GitHub autorizada. En **Contenido de la landing → Página principal** puedes cambiar titulares, textos, botones, enlaces e imágenes. Si no subes imágenes propias, se muestran maquetas con datos ficticios y sin información personal.
+Cuando DNS, Pages, Access y OAuth estén configurados, abre <https://vinbot.app/admin>. Inicia sesión primero en Cloudflare Access con GitHub y después en Decap con la cuenta GitHub autorizada. Decap conserva la edición de los catálogos y bloques de guías usados en la landing. Las cadenas visibles de navegación, titulares, funciones, precios y botones se traducen en el objeto `copy` de `main.js`; los demás campos de `content/landing.json` no se reflejan automáticamente en la interfaz.
 
 ## Configuración manual necesaria
 

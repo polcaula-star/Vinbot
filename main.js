@@ -17,8 +17,8 @@ let selectedBillingPeriod = 'monthly';
 let selectedRecommendedPlan = null;
 
 const featureProfiles = [
-  { id: 'drafts', category: 'borradores-ia', catalogId: 'borradores-con-ia', blockId: 'borradores-con-ia', image: '/assets/vinbot/screenshots/01-borradores-ia.png', icon: 'sparkles' },
-  { id: 'renewals', category: 'renovacion-visibilidad', catalogId: 'renovaciones', blockId: 'renovaciones', image: '/assets/vinbot/screenshots/02-renovaciones.png', icon: 'refresh-cw' },
+  { id: 'drafts', category: 'borradores-ia', catalogId: 'borradores-con-ia', blockId: 'borradores-con-ia', image: '/assets/vinbot/screenshots/01-borradores-ia.webp', icon: 'sparkles' },
+  { id: 'renewals', category: 'renovacion-visibilidad', catalogId: 'renovaciones', blockId: 'renovaciones', image: '/assets/vinbot/screenshots/02-renovaciones.webp', icon: 'refresh-cw' },
   {
     id: 'event-messages',
     category: 'mensajes-automaticos',
@@ -35,18 +35,20 @@ const featureProfiles = [
     },
   },
   { id: 'likes', category: 'respuestas-likes', catalogId: 'respuestas-a-likes', blockId: 'respuestas-a-likes', image: '/assets/vinbot/screenshots/03-respuestas-likes.png', icon: 'heart' },
-  { id: 'negotiator', category: 'negociacion-reglas', catalogId: 'negociador-vinbot', blockId: 'negociador-vinbot', image: '/assets/vinbot/screenshots/04-negociador.png', icon: 'handshake' },
+  { id: 'negotiator', category: 'negociacion-reglas', catalogId: 'negociador-vinbot', blockId: 'negociador-vinbot', image: '/assets/vinbot/screenshots/04-negociador.webp', icon: 'handshake' },
   { id: 'strategy', category: 'estrategia-negociacion', catalogId: 'estrategia-de-negociacion', blockId: 'estrategia-de-negociacion', image: '/assets/vinbot/screenshots/05-estrategia-negociacion.png', icon: 'sliders-horizontal' },
-  { id: 'inventory', category: 'inventario-actividad', catalogId: 'inventario-y-actividad', blockId: 'inventario-y-actividad', image: '/assets/vinbot/screenshots/06-inventario-demo.png', icon: 'package-search' },
+  { id: 'inventory', category: 'inventario-actividad', catalogId: 'inventario-y-actividad', blockId: 'inventario-y-actividad', image: '/assets/vinbot/screenshots/06-inventario-demo.webp', icon: 'package-search' },
 ];
 
 const copy = {
   es: {
     title: 'Vinbot | Automatiza tus ventas en Vinted',
-    description: 'Automatiza tus ventas en Vinted con Vinbot. Gestiona tus anuncios, utiliza herramientas de inteligencia artificial y ahorra tiempo.',
+    description: 'Organiza tus ventas en Vinted con Vinbot: anuncios con IA, renovaciones, mensajes, ofertas e inventario. Prueba gratis durante 7 días.',
     skip: 'Saltar al contenido',
+    brandHome: 'Vinbot, inicio',
+    navAria: 'Navegación principal',
     navHow: 'Cómo funciona',
-    navFeatures: "Funciones y guías",
+    navFeatures: 'Funciones',
     navPlans: 'Planes',
     navGuides: 'Guías',
     navFaq: 'Preguntas',
@@ -56,13 +58,46 @@ const copy = {
     menuClose: 'Cerrar menú',
     language: 'Cambiar idioma',
     heroEyebrow: 'TU ASISTENTE PARA VINTED',
-    heroTitle: 'Automatiza tu Vinted. Incluso con el ordenador apagado.',
-    heroDescription: 'Vinbot trabaja por ti las 24 horas: renueva tus anuncios, negocia con compradores y automatiza tus ventas mientras tú te dedicas a lo que realmente importa.',
-    heroPrimary: 'Empieza con Vinbot',
+    heroTitle: 'Gestiona tu Vinted con más orden y menos tareas repetitivas.',
+    heroDescription: 'Prepara anuncios con IA, renueva artículos, gestiona ofertas y organiza tu inventario desde un mismo panel. Tú decides qué automatizar.',
+    heroPrimary: 'Prueba gratis 7 días',
+    trialCta: 'Prueba gratis 7 días',
     heroSecondary: 'Descubre cómo funciona',
-    mobileCta: 'Empieza con Vinbot',
-    heroNote: 'Tú decides qué automatizar y mantienes el control.',
+    mobileCta: 'Prueba gratis 7 días',
+    heroNote: 'Prueba Vinbot gratis durante 7 días. Tú marcas las reglas y mantienes el control.',
     statusActive: 'Vinbot listo para ayudarte',
+    heroProductAlt: 'Vista previa del inventario de Vinbot con artículos de demostración.',
+    previewWindowTitle: 'Inventario',
+    previewTagTitle: 'Todo a la vista',
+    previewTagText: 'Vista previa con datos de demostración',
+    featuresEyebrow: 'HERRAMIENTAS PARA TU OPERATIVA',
+    featuresTitle: 'Menos tareas repetidas. Más claridad para gestionar tus ventas.',
+    featuresDescription: 'Vinbot reúne funciones para preparar anuncios, atender compradores y mantener tu catálogo organizado. Activa lo que necesitas y define cómo quieres trabajar.',
+    featureRenewalLabel: 'VISIBILIDAD',
+    featureRenewalTitle: 'Renueva y republica con una rutina definida por ti',
+    featureRenewalText: 'Programa la renovación de tus anuncios y vuelve a publicar artículos desde el inventario. Ahorras recordatorios y revisiones uno a uno.',
+    featureAiLabel: 'PUBLICACIÓN CON IA',
+    featureAiTitle: 'Prepara títulos y descripciones con IA',
+    featureAiText: 'Genera un borrador a partir de las fotos y los datos del artículo. Revísalo y ajústalo antes de publicar, sin empezar cada texto desde cero.',
+    featureNegotiationLabel: 'OFERTAS Y NEGOCIACIÓN',
+    featureNegotiationTitle: 'Gestiona ofertas según tus límites',
+    featureNegotiationText: 'El bot responde a preguntas sobre productos y negocia ofertas con las condiciones que configuras. Mantén una estrategia coherente sin atender cada conversación manualmente.',
+    featureMessagesLabel: 'MENSAJES',
+    featureMessagesTitle: 'Automatiza mensajes en momentos clave',
+    featureMessagesText: 'Activa y personaliza mensajes para eventos de compra y cuando te comparten un producto. Mantén informados a tus compradores y reduce el seguimiento manual.',
+    featureInventoryLabel: 'INVENTARIO',
+    featureInventoryTitle: 'Controla el estado de cada artículo',
+    featureInventoryText: 'Consulta artículos activos, borradores, vendidos o reservados y encuentra lo que requiere atención. Una vista organizada evita saltar entre tareas.',
+    featureLotsLabel: 'LOTES Y RENTABILIDAD',
+    featureLotsTitle: 'Edita lotes y revisa tus compras',
+    featureLotsText: 'Registra y modifica lotes de compra para consultar su rentabilidad. Mantén el coste de adquisición junto a la gestión de tus artículos.',
+    featureAnalyticsLabel: 'ANALÍTICAS',
+    featureAnalyticsTitle: 'Consulta estadísticas de tus artículos',
+    featureAnalyticsText: 'Revisa las analíticas disponibles en tu panel para seguir la actividad del catálogo con más contexto y organizar mejor tus decisiones.',
+    featureAccountsLabel: 'VARIAS CUENTAS',
+    featureAccountsTitle: 'Gestiona más de una cuenta, según tu plan',
+    featureAccountsText: 'Enterprise incluye dos cuentas de Vinted. Básico y Pro incluyen una; consulta los planes para ver las condiciones de cuentas adicionales.',
+    upcomingNote: 'Los mensajes automáticos por likes figuran como próximamente y no se anuncian como una función disponible.',
     plannerEyebrow: "ENCUENTRA TU PLAN",
     plannerTitle: 'Cuéntanos cómo vendes.',
     plannerDescription: 'Responde cuatro preguntas y te recomendaremos uno de los planes de Vinbot que cubre tus necesidades.',
@@ -80,20 +115,17 @@ const copy = {
     plannerAutomation: '¿Qué nivel de automatización necesitas?',
     automationBasic: 'Herramientas básicas',
     automationSales: 'Automatizar mis ventas',
-    automationExclusive: 'Mensajes por favoritos o posicionamiento avanzado',
+    automationExclusive: 'Funciones avanzadas de automatización',
     plannerAction: 'Ver mi recomendación',
     resultEmptyLabel: 'TU CONFIGURACIÓN',
     resultEmptyTitle: 'Encuentra el plan que cubre tus necesidades.',
     resultEmptyText: 'Responde las preguntas para ver una recomendación personalizada.',
     basicVolumeNote: 'Has indicado {volume} anuncios. Básico cubre hasta 150; Pro admite anuncios ilimitados.',
     basicAutomationNote: "Si quieres el bot negociador y las herramientas avanzadas de automatización, consulta también el plan Pro.",
-    blackFridayHero: "BLACK FRIDAY · 50 % de descuento para los 50 primeros usuarios. Sin código: se aplica automáticamente.",
-    blackFridayOffer: "OFERTA BLACK FRIDAY: 50 % de descuento en los planes para los 50 primeros usuarios. Descuento aplicado automáticamente, sin introducir ningún código.",
-    blackFridayBadge: "BLACK FRIDAY · −50 %",
-    newFeatures: "NOVEDADES: mensaje automático cuando te envían un producto y editor de lotes para comprobar la rentabilidad de todas tus compras.",
     pricingEyebrow: 'PLANES VINBOT',
     pricingTitle: 'El plan adecuado para cada forma de vender.',
-    pricingDescription: 'Básico para organizarte, Pro para automatizar y Enterprise para vendedores profesionales.',
+    pricingDescription: 'Básico para organizarte, Pro para automatizar y Enterprise para vendedores que gestionan más de una cuenta.',
+    trialPricingNote: 'Prueba Vinbot gratis durante 7 días. El acceso y la suscripción se gestionan desde la aplicación.',
     pricingNote: "Los botones abren Vinbot para consultar o gestionar tu suscripción; esta web no activa cargos ni modifica planes.",
     choosePlan: "Elegir",
     morePopular: "Más popular",
@@ -111,7 +143,7 @@ const copy = {
     included: 'Incluida',
     notIncluded: 'No incluida',
     vatIncluded: 'IVA incluido',
-    comparisonAccountLabel: 'Enterprise incluye dos cuentas por 35,00 €/mes durante la oferta Black Friday (antes 69,99 €/mes), IVA incluido. Puedes añadir una tercera cuenta por 29,99 €/mes. La integración del cargo adicional se realizará más adelante.',
+    comparisonAccountLabel: 'Enterprise incluye dos cuentas por 69,99 €/mes, IVA incluido. Puedes añadir una tercera cuenta por 29,99 €/mes; la integración de ese cargo adicional se realizará más adelante.',
     comparisonGroups: [
       { title: 'Cuenta y gestión', rows: [
         { label: 'Cuentas de Vinted incluidas', values: ['1', '1', '2'] },
@@ -219,11 +251,15 @@ const copy = {
     faqs: [
       [
         '¿Qué es Vinbot?',
-        'Vinbot es un asistente para organizar y automatizar tareas repetitivas de tu operativa en Vinted, como preparar publicaciones, renovar anuncios, responder a likes y gestionar negociaciones según las reglas que defines.'
+        'Vinbot es un asistente para organizar y automatizar tareas repetitivas de tu operativa en Vinted, como preparar publicaciones, renovar anuncios, informar a compradores y gestionar negociaciones según las reglas que defines.'
       ],
       [
         '¿Cómo funciona?',
         'Configuras las funciones que necesitas, defines sus reglas y activas las automatizaciones disponibles. Las guías explican cómo configurar cada función paso a paso.'
+      ],
+      [
+        '¿La prueba de Vinbot es gratuita?',
+        'Sí. Puedes probar Vinbot gratis durante 7 días. Consulta en la aplicación las condiciones de la prueba y las funciones disponibles para tu cuenta.'
       ],
       [
         '¿Funciona aunque apague el ordenador?',
@@ -249,10 +285,12 @@ const copy = {
   },
   ca: {
     title: 'Vinbot | Automatitza les teves vendes a Vinted',
-    description: 'Automatitza les vendes a Vinted amb Vinbot. Gestiona els anuncis, utilitza eines d’intel·ligència artificial i estalvia temps.',
+    description: 'Organitza les vendes a Vinted amb Vinbot: anuncis amb IA, renovacions, missatges, ofertes i inventari. Prova’l gratis durant 7 dies.',
     skip: 'Salta al contingut',
+    brandHome: 'Vinbot, inici',
+    navAria: 'Navegació principal',
     navHow: 'Com funciona',
-    navFeatures: "Funcions i guies",
+    navFeatures: 'Funcions',
     navPlans: 'Plans',
     navGuides: 'Guies',
     navFaq: 'Preguntes',
@@ -262,13 +300,46 @@ const copy = {
     menuClose: 'Tanca el menú',
     language: 'Canvia l’idioma',
     heroEyebrow: 'EL TEU ASSISTENT PER A VINTED',
-    heroTitle: 'Automatitza el teu Vinted. Fins i tot amb l’ordinador apagat.',
-    heroDescription: 'Vinbot treballa per tu les 24 hores: renova els teus anuncis, negocia amb compradors i automatitza les vendes mentre tu et dediques al que realment importa.',
-    heroPrimary: 'Comença amb Vinbot',
+    heroTitle: 'Gestiona la teva botiga de Vinted amb més ordre i menys tasques repetitives.',
+    heroDescription: 'Prepara anuncis amb IA, renova articles, gestiona ofertes i organitza l’inventari des d’un mateix tauler. Tu decideixes què automatitzar.',
+    heroPrimary: 'Prova gratis durant 7 dies',
+    trialCta: 'Prova gratis durant 7 dies',
     heroSecondary: 'Descobreix com funciona',
-    mobileCta: 'Comença amb Vinbot',
-    heroNote: 'Tu decideixes què automatitzar i en mantens el control.',
+    mobileCta: 'Prova gratis durant 7 dies',
+    heroNote: 'Prova Vinbot gratis durant 7 dies. Tu marques les regles i en mantens el control.',
     statusActive: 'Vinbot està preparat per ajudar-te',
+    heroProductAlt: 'Vista prèvia de l’inventari de Vinbot amb articles de demostració.',
+    previewWindowTitle: 'Inventari',
+    previewTagTitle: 'Tot a la vista',
+    previewTagText: 'Vista prèvia amb dades de demostració',
+    featuresEyebrow: 'EINES PER A LA TEVA OPERATIVA',
+    featuresTitle: 'Menys tasques repetides. Més claredat per gestionar les vendes.',
+    featuresDescription: 'Vinbot reuneix funcions per preparar anuncis, atendre compradors i mantenir el catàleg organitzat. Activa el que necessites i defineix com vols treballar.',
+    featureRenewalLabel: 'VISIBILITAT',
+    featureRenewalTitle: 'Renova i republica amb una rutina definida per tu',
+    featureRenewalText: 'Programa la renovació dels anuncis i torna a publicar articles des de l’inventari. Estalvia recordatoris i revisions una per una.',
+    featureAiLabel: 'PUBLICACIÓ AMB IA',
+    featureAiTitle: 'Prepara títols i descripcions amb IA',
+    featureAiText: 'Genera un esborrany a partir de les fotos i les dades de l’article. Revisa’l i ajusta’l abans de publicar, sense començar cada text des de zero.',
+    featureNegotiationLabel: 'OFERTES I NEGOCIACIÓ',
+    featureNegotiationTitle: 'Gestiona ofertes segons els teus límits',
+    featureNegotiationText: 'El bot respon preguntes sobre productes i negocia ofertes amb les condicions que configures. Mantén una estratègia coherent sense atendre cada conversa manualment.',
+    featureMessagesLabel: 'MISSATGES',
+    featureMessagesTitle: 'Automatitza missatges en moments clau',
+    featureMessagesText: 'Activa i personalitza missatges per als esdeveniments de compra i quan et comparteixen un producte. Mantén informats els compradors i redueix el seguiment manual.',
+    featureInventoryLabel: 'INVENTARI',
+    featureInventoryTitle: 'Controla l’estat de cada article',
+    featureInventoryText: 'Consulta els articles actius, esborranys, venuts o reservats i troba què requereix atenció. Una vista organitzada evita saltar entre tasques.',
+    featureLotsLabel: 'LOTS I RENDIBILITAT',
+    featureLotsTitle: 'Edita lots i revisa les compres',
+    featureLotsText: 'Registra i modifica lots de compra per consultar-ne la rendibilitat. Mantén el cost d’adquisició al costat de la gestió dels articles.',
+    featureAnalyticsLabel: 'ANÀLISI',
+    featureAnalyticsTitle: 'Consulta les estadístiques dels articles',
+    featureAnalyticsText: 'Revisa les analítiques disponibles al tauler per seguir l’activitat del catàleg amb més context i organitzar millor les decisions.',
+    featureAccountsLabel: 'DIVERSOS COMPTES',
+    featureAccountsTitle: 'Gestiona més d’un compte, segons el pla',
+    featureAccountsText: 'Enterprise inclou dos comptes de Vinted. Básico i Pro n’inclouen un; consulta els plans per veure les condicions dels comptes addicionals.',
+    upcomingNote: 'Els missatges automàtics per likes figuren com a pròximament i no s’anuncien com una funció disponible.',
     plannerEyebrow: "TROBA EL TEU PLA",
     plannerTitle: 'Explica’ns com vens.',
     plannerDescription: 'Respon quatre preguntes i et recomanarem un dels plans de Vinbot que cobreix les teves necessitats.',
@@ -286,20 +357,17 @@ const copy = {
     plannerAutomation: 'Quin nivell d’automatització necessites?',
     automationBasic: 'Eines bàsiques',
     automationSales: 'Automatitzar les vendes',
-    automationExclusive: 'Missatges per likes o posicionament avançat',
+    automationExclusive: 'Funcions avançades d’automatització',
     plannerAction: 'Veure la meva recomanació',
     resultEmptyLabel: 'LA TEVA CONFIGURACIÓ',
     resultEmptyTitle: 'Troba el pla que cobreix les teves necessitats.',
     resultEmptyText: 'Respon les preguntes per veure una recomanació personalitzada.',
     basicVolumeNote: 'Has indicat {volume} anuncis. Básico en cobreix fins a 150; Pro admet anuncis il·limitats.',
     basicAutomationNote: "Si vols el bot negociador i les eines avançades d’automatització, consulta també el pla Pro.",
-    blackFridayHero: "BLACK FRIDAY · 50 % de descompte per als 50 primers usuaris. Sense codi: s'aplica automàticament.",
-    blackFridayOffer: "OFERTA BLACK FRIDAY: 50 % de descompte en els plans per als 50 primers usuaris. Descompte aplicat automàticament, sense introduir cap codi.",
-    blackFridayBadge: "BLACK FRIDAY · −50 %",
-    newFeatures: "NOVETATS: missatge automàtic quan t'envien un producte i editor de lots per comprovar la rendibilitat de totes les compres.",
     pricingEyebrow: 'PLANS VINBOT',
     pricingTitle: 'El pla adequat per a cada manera de vendre.',
-    pricingDescription: 'Básico per organitzar-te, Pro per automatitzar i Enterprise per a venedors professionals.',
+    pricingDescription: 'Básico per organitzar-te, Pro per automatitzar i Enterprise per a venedors que gestionen més d’un compte.',
+    trialPricingNote: 'Prova Vinbot gratis durant 7 dies. L’accés i la subscripció es gestionen des de l’aplicació.',
     pricingNote: "Els botons obren Vinbot per consultar o gestionar la subscripció; aquest web no activa càrrecs ni modifica plans.",
     choosePlan: "Tria",
     morePopular: "Més popular",
@@ -317,7 +385,7 @@ const copy = {
     included: 'Inclosa',
     notIncluded: 'No inclosa',
     vatIncluded: 'IVA inclòs',
-    comparisonAccountLabel: 'Enterprise inclou dos comptes per 35,00 €/mes durant l'oferta Black Friday (abans 69,99 €/mes), IVA inclòs. Pots afegir-hi un tercer compte per 29,99 €/mes. La integració del càrrec addicional es farà més endavant.',
+    comparisonAccountLabel: "Enterprise inclou dos comptes per 69,99 €/mes, IVA inclòs. Pots afegir-hi un tercer compte per 29,99 €/mes; la integració d’aquest càrrec addicional es farà més endavant.",
     comparisonGroups: [
       { title: 'Compte i gestió', rows: [
         { label: 'Comptes de Vinted inclosos', values: ['1', '1', '2'] },
@@ -425,11 +493,15 @@ const copy = {
     faqs: [
       [
         'Què és Vinbot?',
-        'Vinbot és un assistent per organitzar i automatitzar tasques repetitives de la teva operativa a Vinted, com preparar publicacions, renovar anuncis, respondre a likes i gestionar negociacions segons les regles que defineixes.'
+        'Vinbot és un assistent per organitzar i automatitzar tasques repetitives de la teva operativa a Vinted, com preparar publicacions, renovar anuncis, informar els compradors i gestionar negociacions segons les regles que defineixes.'
       ],
       [
         'Com funciona?',
         'Configures les funcions que necessites, en defineixes les regles i actives les automatitzacions disponibles. Les guies expliquen com configurar cada funció pas a pas.'
+      ],
+      [
+        'La prova de Vinbot és gratuïta?',
+        'Sí. Pots provar Vinbot gratis durant 7 dies. Consulta a l’aplicació les condicions de la prova i les funcions disponibles per al teu compte.'
       ],
       [
         'Funciona encara que apagui l’ordinador?',
@@ -455,10 +527,12 @@ const copy = {
   },
   en: {
     title: 'Vinbot | Automate your Vinted sales',
-    description: 'Automate your Vinted sales with Vinbot. Manage listings, use AI tools and save time.',
+    description: 'Organise your Vinted sales with Vinbot: AI listings, renewals, messages, offers and inventory. Try it free for 7 days.',
     skip: 'Skip to content',
+    brandHome: 'Vinbot home',
+    navAria: 'Main navigation',
     navHow: 'How it works',
-    navFeatures: "Features and guides",
+    navFeatures: 'Features',
     navPlans: 'Plans',
     navGuides: 'Guides',
     navFaq: 'Questions',
@@ -468,13 +542,46 @@ const copy = {
     menuClose: 'Close menu',
     language: 'Change language',
     heroEyebrow: 'YOUR ASSISTANT FOR VINTED',
-    heroTitle: 'Automate your Vinted shop. Even when your computer is off.',
-    heroDescription: 'Vinbot works for you around the clock: renewing listings, negotiating with buyers and automating sales while you focus on what matters most.',
-    heroPrimary: 'Get started with Vinbot',
+    heroTitle: 'Manage your Vinted shop more efficiently, with fewer repetitive tasks.',
+    heroDescription: 'Prepare listings with AI, renew items, manage offers and organise your inventory from one dashboard. You decide what to automate.',
+    heroPrimary: 'Try free for 7 days',
+    trialCta: 'Try free for 7 days',
     heroSecondary: 'Discover how it works',
-    mobileCta: 'Get started with Vinbot',
-    heroNote: 'You choose what to automate and stay in control.',
+    mobileCta: 'Try free for 7 days',
+    heroNote: 'Try Vinbot free for 7 days. Set your own rules and stay in control.',
     statusActive: 'Vinbot is ready to help',
+    heroProductAlt: 'Preview of Vinbot inventory with demonstration items.',
+    previewWindowTitle: 'Inventory',
+    previewTagTitle: 'Everything in view',
+    previewTagText: 'Preview with demonstration data',
+    featuresEyebrow: 'TOOLS FOR YOUR WORKFLOW',
+    featuresTitle: 'Fewer repetitive tasks. More clarity for managing sales.',
+    featuresDescription: 'Vinbot brings together tools to prepare listings, support buyers and keep your catalogue organised. Activate what you need and choose how it works.',
+    featureRenewalLabel: 'VISIBILITY',
+    featureRenewalTitle: 'Renew and relist on a schedule you define',
+    featureRenewalText: 'Schedule listing renewals and relist items from your inventory. Spend less time on reminders and checking listings one by one.',
+    featureAiLabel: 'AI LISTING PREPARATION',
+    featureAiTitle: 'Prepare titles and descriptions with AI',
+    featureAiText: 'Generate a draft from an item’s photos and details. Review and edit it before publishing, instead of writing every listing from scratch.',
+    featureNegotiationLabel: 'OFFERS AND NEGOTIATION',
+    featureNegotiationTitle: 'Manage offers within your limits',
+    featureNegotiationText: 'The bot answers product questions and negotiates offers using the conditions you set. Keep a consistent approach without handling every conversation manually.',
+    featureMessagesLabel: 'MESSAGES',
+    featureMessagesTitle: 'Automate messages at key moments',
+    featureMessagesText: 'Activate and customise messages for purchase events and when buyers share an item. Keep buyers informed and reduce manual follow-up.',
+    featureInventoryLabel: 'INVENTORY',
+    featureInventoryTitle: 'See the status of every item',
+    featureInventoryText: 'Review active, draft, sold and reserved items, and spot what needs attention. One organised view means less switching between tasks.',
+    featureLotsLabel: 'PURCHASE LOTS AND PROFITABILITY',
+    featureLotsTitle: 'Edit purchase lots and review costs',
+    featureLotsText: 'Record and edit purchase lots to check their profitability. Keep acquisition costs alongside your item management.',
+    featureAnalyticsLabel: 'ANALYTICS',
+    featureAnalyticsTitle: 'Review item statistics',
+    featureAnalyticsText: 'Check the analytics available in your dashboard to follow catalogue activity with more context and organise decisions.',
+    featureAccountsLabel: 'MULTIPLE ACCOUNTS',
+    featureAccountsTitle: 'Manage more than one account, depending on your plan',
+    featureAccountsText: 'Enterprise includes two Vinted accounts. Básico and Pro include one; see the plans for the terms on additional accounts.',
+    upcomingNote: 'Automatic messages for likes are marked as coming soon and are not presented as an available feature.',
     plannerEyebrow: "FIND YOUR PLAN",
     plannerTitle: 'Tell us how you sell.',
     plannerDescription: 'Answer four questions and we will recommend a Vinbot plan that covers your needs.',
@@ -492,20 +599,17 @@ const copy = {
     plannerAutomation: 'What level of automation do you need?',
     automationBasic: 'Basic tools',
     automationSales: 'Automate my sales',
-    automationExclusive: 'Automatic like messages or advanced listing positioning',
+    automationExclusive: 'Advanced automation features',
     plannerAction: 'See my recommendation',
     resultEmptyLabel: 'YOUR SETUP',
     resultEmptyTitle: 'Find the plan that covers your needs.',
     resultEmptyText: 'Answer the questions to see a tailored recommendation.',
     basicVolumeNote: 'You indicated {volume} listings. Básico covers up to 150; Pro supports unlimited listings.',
     basicAutomationNote: "For the negotiation bot and advanced automation tools, also consider Pro.",
-    blackFridayHero: "BLACK FRIDAY · 50% off for the first 50 users. No code needed: the discount is applied automatically.",
-    blackFridayOffer: "BLACK FRIDAY OFFER: 50% off plans for the first 50 users. Applied automatically, with no promo code required.",
-    blackFridayBadge: "BLACK FRIDAY · −50%",
-    newFeatures: "NEW: automatic messages when someone sends you a product, plus a lot editor to check the profitability of all your purchases.",
     pricingEyebrow: 'VINBOT PLANS',
     pricingTitle: 'The right plan for the way you sell.',
-    pricingDescription: 'Básico to get organised, Pro to automate, and Enterprise for professional sellers.',
+    pricingDescription: 'Básico to get organised, Pro to automate, and Enterprise for sellers managing more than one account.',
+    trialPricingNote: 'Try Vinbot free for 7 days. Access and subscriptions are managed in the app.',
     pricingNote: "The buttons open Vinbot to review or manage your subscription; this website does not charge or change plans.",
     choosePlan: "Choose",
     morePopular: "Most popular",
@@ -523,7 +627,7 @@ const copy = {
     included: 'Included',
     notIncluded: 'Not included',
     vatIncluded: 'VAT included',
-    comparisonAccountLabel: 'Enterprise includes two accounts for €35.00/month during Black Friday (previously €69.99/month), VAT included. Add a third account for €29.99/month. Integration of the additional charge will be handled later.',
+    comparisonAccountLabel: 'Enterprise includes two accounts for €69.99/month, VAT included. A third account can be added for €29.99/month; integration of that additional charge will be handled later.',
     comparisonGroups: [
       { title: 'Account and management', rows: [
         { label: 'Included Vinted accounts', values: ['1', '1', '2'] },
@@ -631,11 +735,15 @@ const copy = {
     faqs: [
       [
         'What is Vinbot?',
-        'Vinbot helps organise and automate repetitive parts of your Vinted workflow, including preparing listings, renewing items, replying to likes and handling negotiations using rules you define.'
+        'Vinbot helps organise and automate repetitive parts of your Vinted workflow, including preparing listings, renewing items, keeping buyers informed and handling negotiations using rules you define.'
       ],
       [
         'How does it work?',
         'Configure the features you need, set their rules and activate the available automations. The guides explain how to configure each feature step by step.'
+      ],
+      [
+        'Is the Vinbot trial free?',
+        'Yes. You can try Vinbot free for 7 days. Check the app for the trial terms and the features available to your account.'
       ],
       [
         'Does it work when my computer is off?',
@@ -661,10 +769,12 @@ const copy = {
   },
   fr: {
     title: 'Vinbot | Automatisez vos ventes sur Vinted',
-    description: 'Automatisez vos ventes sur Vinted avec Vinbot. Gérez vos annonces, utilisez des outils d’IA et gagnez du temps.',
+    description: 'Organisez vos ventes sur Vinted avec Vinbot : annonces avec IA, renouvellements, messages, offres et inventaire. Essai gratuit de 7 jours.',
     skip: 'Aller au contenu',
+    brandHome: 'Vinbot, accueil',
+    navAria: 'Navigation principale',
     navHow: 'Comment ça marche',
-    navFeatures: "Fonctions et guides",
+    navFeatures: 'Fonctionnalités',
     navPlans: 'Offres',
     navGuides: 'Guides',
     navFaq: 'Questions',
@@ -674,13 +784,46 @@ const copy = {
     menuClose: 'Fermer le menu',
     language: 'Changer de langue',
     heroEyebrow: 'VOTRE ASSISTANT POUR VINTED',
-    heroTitle: 'Automatisez votre activité Vinted. Même ordinateur éteint.',
-    heroDescription: 'Vinbot travaille pour vous 24 h/24 : renouvellement des annonces, négociation avec les acheteurs et automatisation des ventes, pendant que vous vous consacrez à l’essentiel.',
-    heroPrimary: 'Commencer avec Vinbot',
+    heroTitle: 'Gérez votre activité Vinted avec plus d’ordre et moins de tâches répétitives.',
+    heroDescription: 'Préparez vos annonces avec l’IA, renouvelez vos articles, gérez les offres et organisez votre inventaire depuis un seul tableau de bord. Vous choisissez quoi automatiser.',
+    heroPrimary: 'Essai gratuit de 7 jours',
+    trialCta: 'Essai gratuit de 7 jours',
     heroSecondary: 'Découvrez comment ça marche',
-    mobileCta: 'Commencer avec Vinbot',
-    heroNote: 'Vous choisissez quoi automatiser et gardez le contrôle.',
+    mobileCta: 'Essai gratuit de 7 jours',
+    heroNote: 'Essayez Vinbot gratuitement pendant 7 jours. Vous définissez les règles et gardez le contrôle.',
     statusActive: 'Vinbot est prêt à vous aider',
+    heroProductAlt: 'Aperçu de l’inventaire Vinbot avec des articles de démonstration.',
+    previewWindowTitle: 'Inventaire',
+    previewTagTitle: 'Tout en un coup d’œil',
+    previewTagText: 'Aperçu avec des données de démonstration',
+    featuresEyebrow: 'DES OUTILS POUR VOTRE ACTIVITÉ',
+    featuresTitle: 'Moins de tâches répétitives. Plus de clarté pour gérer vos ventes.',
+    featuresDescription: 'Vinbot réunit des outils pour préparer les annonces, accompagner les acheteurs et organiser votre catalogue. Activez les fonctions utiles et définissez votre façon de travailler.',
+    featureRenewalLabel: 'VISIBILITÉ',
+    featureRenewalTitle: 'Renouvelez et republiez selon votre propre rythme',
+    featureRenewalText: 'Programmez le renouvellement des annonces et republiez des articles depuis l’inventaire. Passez moins de temps sur les rappels et les vérifications une par une.',
+    featureAiLabel: 'ANNONCES AVEC IA',
+    featureAiTitle: 'Préparez titres et descriptions avec l’IA',
+    featureAiText: 'Générez un brouillon à partir des photos et des informations de l’article. Relisez-le et ajustez-le avant publication, sans repartir de zéro.',
+    featureNegotiationLabel: 'OFFRES ET NÉGOCIATION',
+    featureNegotiationTitle: 'Gérez les offres selon vos limites',
+    featureNegotiationText: 'Le bot répond aux questions sur les articles et négocie les offres selon les conditions que vous définissez. Gardez une approche cohérente sans gérer chaque conversation manuellement.',
+    featureMessagesLabel: 'MESSAGES',
+    featureMessagesTitle: 'Automatisez les messages aux moments clés',
+    featureMessagesText: 'Activez et personnalisez les messages liés aux événements d’achat et au partage d’un article. Informez vos acheteurs et réduisez le suivi manuel.',
+    featureInventoryLabel: 'INVENTAIRE',
+    featureInventoryTitle: 'Suivez le statut de chaque article',
+    featureInventoryText: 'Consultez les articles actifs, en brouillon, vendus ou réservés et repérez ceux qui demandent votre attention. Une vue organisée limite les changements de tâche.',
+    featureLotsLabel: 'LOTS ET RENTABILITÉ',
+    featureLotsTitle: 'Modifiez vos lots et suivez vos achats',
+    featureLotsText: 'Enregistrez et modifiez vos lots d’achat pour en consulter la rentabilité. Gardez le coût d’acquisition à côté de la gestion des articles.',
+    featureAnalyticsLabel: 'ANALYSES',
+    featureAnalyticsTitle: 'Consultez les statistiques de vos articles',
+    featureAnalyticsText: 'Consultez les analyses disponibles dans votre tableau de bord pour suivre l’activité du catalogue et mieux organiser vos décisions.',
+    featureAccountsLabel: 'PLUSIEURS COMPTES',
+    featureAccountsTitle: 'Gérez plusieurs comptes selon votre formule',
+    featureAccountsText: 'Enterprise comprend deux comptes Vinted. Básico et Pro en comprennent un ; consultez les offres pour connaître les conditions des comptes supplémentaires.',
+    upcomingNote: 'Les messages automatiques pour les likes sont indiqués comme prochainement disponibles et ne sont pas présentés comme une fonction active.',
     plannerEyebrow: "TROUVEZ VOTRE OFFRE",
     plannerTitle: 'Dites-nous comment vous vendez.',
     plannerDescription: 'Répondez à quatre questions et nous vous recommanderons une formule Vinbot adaptée à vos besoins.',
@@ -698,20 +841,17 @@ const copy = {
     plannerAutomation: 'Quel niveau d’automatisation vous faut-il ?',
     automationBasic: 'Outils de base',
     automationSales: 'Automatiser mes ventes',
-    automationExclusive: 'Messages automatiques pour les likes ou positionnement avancé',
+    automationExclusive: 'Fonctions d’automatisation avancées',
     plannerAction: 'Voir ma recommandation',
     resultEmptyLabel: 'VOTRE CONFIGURATION',
     resultEmptyTitle: 'Trouvez la formule adaptée à vos besoins.',
     resultEmptyText: 'Répondez aux questions pour obtenir une recommandation personnalisée.',
     basicVolumeNote: 'Vous avez indiqué {volume} annonces. Básico en couvre jusqu’à 150 ; Pro accepte un nombre illimité d’annonces.',
     basicAutomationNote: "Pour le bot négociateur et les outils d’automatisation avancés, consultez aussi Pro.",
-    blackFridayHero: "BLACK FRIDAY · −50 % pour les 50 premiers utilisateurs. Sans code : remise appliquée automatiquement.",
-    blackFridayOffer: "OFFRE BLACK FRIDAY : −50 % sur les formules pour les 50 premiers utilisateurs. Remise appliquée automatiquement, sans code promo.",
-    blackFridayBadge: "BLACK FRIDAY · −50 %",
-    newFeatures: "NOUVEAUTÉS : message automatique quand on vous envoie un produit et éditeur de lots pour suivre la rentabilité de tous vos achats.",
     pricingEyebrow: 'FORMULES VINBOT',
     pricingTitle: 'La formule adaptée à votre façon de vendre.',
-    pricingDescription: 'Básico pour vous organiser, Pro pour automatiser et Enterprise pour les vendeurs professionnels.',
+    pricingDescription: 'Básico pour vous organiser, Pro pour automatiser et Enterprise pour gérer plusieurs comptes.',
+    trialPricingNote: 'Essayez Vinbot gratuitement pendant 7 jours. L’accès et l’abonnement se gèrent depuis l’application.',
     pricingNote: "Les boutons ouvrent Vinbot pour consulter ou gérer votre abonnement ; ce site ne facture rien et ne modifie aucun forfait.",
     choosePlan: "Choisir",
     morePopular: "Le plus populaire",
@@ -729,7 +869,7 @@ const copy = {
     included: 'Incluse',
     notIncluded: 'Non incluse',
     vatIncluded: 'TVA incluse',
-    comparisonAccountLabel: 'Enterprise inclut deux comptes pour 35,00 €/mois pendant l'offre Black Friday (au lieu de 69,99 €/mois), TVA incluse. Vous pouvez ajouter un troisième compte pour 29,99 €/mois. L’intégration de la facturation supplémentaire sera réalisée ultérieurement.',
+    comparisonAccountLabel: 'Enterprise comprend deux comptes pour 69,99 €/mois, TVA incluse. Un troisième compte peut être ajouté pour 29,99 €/mois ; l’intégration de cette facturation supplémentaire sera réalisée ultérieurement.',
     comparisonGroups: [
       { title: 'Compte et gestion', rows: [
         { label: 'Comptes Vinted inclus', values: ['1', '1', '2'] },
@@ -837,11 +977,15 @@ const copy = {
     faqs: [
       [
         'Qu’est-ce que Vinbot ?',
-        'Vinbot aide à organiser et automatiser les tâches répétitives de votre activité Vinted : préparer des annonces, renouveler des articles, répondre aux likes et gérer les négociations selon les règles que vous définissez.'
+        'Vinbot aide à organiser et automatiser les tâches répétitives de votre activité Vinted : préparer des annonces, renouveler des articles, informer les acheteurs et gérer les négociations selon les règles que vous définissez.'
       ],
       [
         'Comment ça marche ?',
         'Configurez les fonctions dont vous avez besoin, définissez leurs règles et activez les automatisations disponibles. Les guides expliquent comment configurer chaque fonction étape par étape.'
+      ],
+      [
+        'L’essai Vinbot est-il gratuit ?',
+        'Oui. Vous pouvez essayer Vinbot gratuitement pendant 7 jours. Consultez l’application pour connaître les conditions de l’essai et les fonctions disponibles pour votre compte.'
       ],
       [
         'Le service fonctionne-t-il lorsque mon ordinateur est éteint ?',
@@ -900,6 +1044,14 @@ function applyCopy(pageCopy) {
     if (typeof value !== 'string') return;
     if (element.matches('a.button, button.button')) setLabel(element, value);
     else setText(element, value);
+  });
+  document.querySelectorAll('[data-copy-alt]').forEach(element => {
+    const value = pageCopy[element.dataset.copyAlt];
+    if (typeof value === 'string') element.setAttribute('alt', value);
+  });
+  document.querySelectorAll('[data-copy-aria-label]').forEach(element => {
+    const value = pageCopy[element.dataset.copyAriaLabel];
+    if (typeof value === 'string') element.setAttribute('aria-label', value);
   });
 
   document.querySelector('.menu-toggle')?.setAttribute('aria-label', pageCopy.menuOpen);
@@ -1005,11 +1157,6 @@ function screenshotButton(src, alt, copy) {
   return button;
 }
 
-function blackFridayPrice(regularPrice) {
-  const cents = Math.round(Number(regularPrice.replace(',', '.')) * 100);
-  return (Math.round(cents / 2) / 100).toFixed(2).replace('.', ',');
-}
-
 function renderPricing(pageCopy, recommendedPlanId = selectedRecommendedPlan) {
   const grid = document.querySelector('#pricing-grid');
   if (!grid) return;
@@ -1020,16 +1167,6 @@ function renderPricing(pageCopy, recommendedPlanId = selectedRecommendedPlan) {
     card.dataset.planId = plan.id;
     const badges = document.createElement('div');
     badges.className = 'pricing-badges';
-    const blackFridayBadge = document.createElement('p');
-    blackFridayBadge.className = 'pricing-badge pricing-badge--black-friday';
-    blackFridayBadge.textContent = pageCopy.blackFridayBadge;
-    badges.append(blackFridayBadge);
-    if (plan.id === 'pro') {
-      const badge = document.createElement('p');
-      badge.className = 'pricing-badge pricing-badge--popular';
-      badge.textContent = pageCopy.morePopular;
-      badges.append(badge);
-    }
     if (plan.id === recommendedPlanId) {
       const badge = document.createElement('p');
       badge.className = 'pricing-badge pricing-badge--recommended';
@@ -1045,10 +1182,7 @@ function renderPricing(pageCopy, recommendedPlanId = selectedRecommendedPlan) {
     price.className = 'pricing-price';
     const isAnnual = selectedBillingPeriod === 'annual';
     const regularPrice = isAnnual ? plan.annualPrice : plan.price;
-    const originalPrice = document.createElement('del');
-    originalPrice.className = 'pricing-original-price';
-    originalPrice.textContent = `${regularPrice} €`;
-    price.append(document.createTextNode(`${blackFridayPrice(regularPrice)} €`));
+    price.append(document.createTextNode(`${regularPrice} €`));
     const cadence = document.createElement('span');
     cadence.textContent = isAnnual ? pageCopy.annual : pageCopy.monthly;
     price.append(cadence);
@@ -1083,7 +1217,7 @@ function renderPricing(pageCopy, recommendedPlanId = selectedRecommendedPlan) {
     choose.dataset.planId = plan.id;
     choose.setAttribute('aria-label', `${pageCopy.choosePlan}: ${plan.name}`);
     choose.append(document.createTextNode(`${pageCopy.choosePlan} ${plan.name}`), makeIcon('arrow-right'));
-    card.append(badges, title, description, originalPrice, price, taxNote, priceNote, features, choose);
+    card.append(badges, title, description, price, taxNote, priceNote, features, choose);
     return card;
   }));
 }
@@ -1172,7 +1306,7 @@ function setUpBillingToggle(pageCopy) {
       if (recommendationPlan && recommendationPrice) {
         const price = selectedBillingPeriod === 'annual' ? recommendationPlan.annualPrice : recommendationPlan.price;
         const cadence = selectedBillingPeriod === 'annual' ? pageCopy.annual : pageCopy.monthly;
-        recommendationPrice.textContent = `${blackFridayPrice(price)} €${cadence}`;
+        recommendationPrice.textContent = `${price} €${cadence}`;
       }
       window.lucide?.createIcons();
     });
@@ -1410,7 +1544,7 @@ function setUpPlanner(pageCopy) {
     title.textContent = `Plan ${plan.name}`;
     const price = document.createElement('p');
     price.className = 'result-price';
-    price.textContent = `${blackFridayPrice(selectedBillingPeriod === 'annual' ? plan.annualPrice : plan.price)} €${selectedBillingPeriod === 'annual' ? pageCopy.annual : pageCopy.monthly}`;
+    price.textContent = `${selectedBillingPeriod === 'annual' ? plan.annualPrice : plan.price} €${selectedBillingPeriod === 'annual' ? pageCopy.annual : pageCopy.monthly}`;
     const description = document.createElement('p');
     description.className = 'result-why';
     const explanation = [reason];
